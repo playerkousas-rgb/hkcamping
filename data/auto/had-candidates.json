@@ -1,9 +1,23 @@
 {
-  "fetchedAt": "2026-11-01T21:10:53.215Z",
+  "fetchedAt": "2026-12-02T14:25:51.639Z",
   "note": "持牌賓館中與戶外/渡假相關的鄉郊候選（已剔除大型酒店），審閱後可提升入 data.csv（type=民宿，座標已備）",
-  "premisesCount": 50,
-  "operatorCount": 27,
+  "premisesCount": 108,
+  "operatorCount": 69,
   "operators": [
+    {
+      "name": "香港女童軍總會賽馬會碧溪莊",
+      "area": "北區",
+      "district": "北區",
+      "units": 1,
+      "phones": [
+        "2145 0456"
+      ],
+      "licences": [
+        "H/4117"
+      ],
+      "sampleLat": 22.49828256,
+      "sampleLng": 114.10334014
+    },
     {
       "name": "香港青年協會領袖學院營舍",
       "area": "北區",
@@ -19,6 +33,92 @@
       "sampleLng": 114.14006699
     },
     {
+      "name": "世外桃源",
+      "area": "北區",
+      "district": "北區",
+      "units": 1,
+      "phones": [
+        "9690 7171"
+      ],
+      "licences": [
+        "H/6756"
+      ],
+      "sampleLat": 22.55493095,
+      "sampleLng": 114.15812186
+    },
+    {
+      "name": "歸田園居",
+      "area": "大澳",
+      "district": "離島",
+      "units": 2,
+      "phones": [
+        "2985 7002"
+      ],
+      "licences": [
+        "H/4528",
+        "H/4266"
+      ],
+      "sampleLat": 22.25481705,
+      "sampleLng": 113.8628426
+    },
+    {
+      "name": "海悠居",
+      "area": "大澳",
+      "district": "離島",
+      "units": 2,
+      "phones": [
+        "6024 9935"
+      ],
+      "licences": [
+        "H/6689",
+        "H/6689"
+      ],
+      "sampleLat": 22.25573799,
+      "sampleLng": 113.85749388
+    },
+    {
+      "name": "大澳文物酒店",
+      "area": "大澳",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "2985 8383"
+      ],
+      "licences": [
+        "H/4616"
+      ],
+      "sampleLat": 22.25319973,
+      "sampleLng": 113.85349883
+    },
+    {
+      "name": "賽馬會匡智居",
+      "area": "大埔",
+      "district": "大埔",
+      "units": 1,
+      "phones": [
+        "2689 1328"
+      ],
+      "licences": [
+        "H/6348"
+      ],
+      "sampleLat": 22.46211169,
+      "sampleLng": 114.1727364
+    },
+    {
+      "name": "香港青年獎勵計劃賽馬會愛丁堡公爵訓練營",
+      "area": "大埔",
+      "district": "大埔",
+      "units": 1,
+      "phones": [
+        "2627 2000"
+      ],
+      "licences": [
+        "H/6656"
+      ],
+      "sampleLat": 22.45805456,
+      "sampleLng": 114.14184397
+    },
+    {
       "name": "梁紹榮度假村",
       "area": "大嶼山其他",
       "district": "離島",
@@ -31,6 +131,90 @@
       ],
       "sampleLat": 22.23792207,
       "sampleLng": 113.96439148
+    },
+    {
+      "name": "香港遊樂場協會東涌營",
+      "area": "東涌",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "2988 1389"
+      ],
+      "licences": [
+        "H/2181"
+      ],
+      "sampleLat": 22.27987842,
+      "sampleLng": 113.92998472
+    },
+    {
+      "name": "城市綠洲",
+      "area": "東涌",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "9657 0749"
+      ],
+      "licences": [
+        "H/5714"
+      ],
+      "sampleLat": 22.27662244,
+      "sampleLng": 113.92713001
+    },
+    {
+      "name": "太陽村莊",
+      "area": "馬灣",
+      "district": "荃灣",
+      "units": 10,
+      "phones": [
+        "8201 1122"
+      ],
+      "licences": [
+        "H/6699",
+        "H/6699",
+        "H/6387",
+        "H/6699",
+        "H/6699",
+        "H/4612",
+        "H/5307",
+        "H/6699",
+        "H/6699",
+        "H/6699"
+      ],
+      "sampleLat": 22.34866904,
+      "sampleLng": 114.05764549
+    },
+    {
+      "name": "MA WAN 1868 RESORT",
+      "area": "馬灣",
+      "district": "荃灣",
+      "units": 6,
+      "phones": [
+        "9013 0277"
+      ],
+      "licences": [
+        "H/6805",
+        "H/6806",
+        "H/6810",
+        "H/6811",
+        "H/6796",
+        "H/6807"
+      ],
+      "sampleLat": 22.34870289,
+      "sampleLng": 114.05639472
+    },
+    {
+      "name": "救世軍馬灣青年營",
+      "area": "馬灣",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "2986 5244"
+      ],
+      "licences": [
+        "H/2168"
+      ],
+      "sampleLat": 22.3488676,
+      "sampleLng": 114.05484477
     },
     {
       "name": "銀景渡假中心",
@@ -50,6 +234,20 @@
       "sampleLng": 113.99675798
     },
     {
+      "name": "BANYAN",
+      "area": "梅窩／銀礦灣",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "9850 6709"
+      ],
+      "licences": [
+        "H/6710"
+      ],
+      "sampleLat": 22.27169041,
+      "sampleLng": 113.99099583
+    },
+    {
       "name": "海景渡假樂園",
       "area": "梅窩／銀礦灣",
       "district": "離島",
@@ -62,6 +260,20 @@
       ],
       "sampleLat": 22.27158506,
       "sampleLng": 113.99937396
+    },
+    {
+      "name": "香港遊樂場協會賽馬會銀礦灣營",
+      "area": "梅窩／銀礦灣",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "2984 7847"
+      ],
+      "licences": [
+        "H/6330"
+      ],
+      "sampleLat": 22.27276433,
+      "sampleLng": 114.00263945
     },
     {
       "name": "優閒渡假屋",
@@ -81,6 +293,34 @@
       "sampleLng": 114.11134965
     },
     {
+      "name": "華軒",
+      "area": "南丫島",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "5573 3839"
+      ],
+      "licences": [
+        "H/3837"
+      ],
+      "sampleLat": 22.22614449,
+      "sampleLng": 114.11182051
+    },
+    {
+      "name": "浪濤軒",
+      "area": "南丫島",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "2982 1668"
+      ],
+      "licences": [
+        "H/1979"
+      ],
+      "sampleLat": 22.2192939,
+      "sampleLng": 114.11926187
+    },
+    {
       "name": "文麗華度假屋",
       "area": "南丫島",
       "district": "離島",
@@ -95,6 +335,34 @@
       "sampleLng": 114.1100499
     },
     {
+      "name": "碧海軒",
+      "area": "南丫島",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "2982 1668"
+      ],
+      "licences": [
+        "H/3537"
+      ],
+      "sampleLat": 22.2193798,
+      "sampleLng": 114.11956348
+    },
+    {
+      "name": "南丫青年營",
+      "area": "南丫島",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "2982 1929"
+      ],
+      "licences": [
+        "H/2187"
+      ],
+      "sampleLat": 22.21416924,
+      "sampleLng": 114.12545853
+    },
+    {
       "name": "輝煌渡假屋有限公司",
       "area": "南丫島",
       "district": "離島",
@@ -107,6 +375,158 @@
       ],
       "sampleLat": 22.22690052,
       "sampleLng": 114.11149426
+    },
+    {
+      "name": "天青",
+      "area": "南丫島",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "5372 3712"
+      ],
+      "licences": [
+        "H/6696"
+      ],
+      "sampleLat": 22.22021477,
+      "sampleLng": 114.11948963
+    },
+    {
+      "name": "BAYSHORE INN",
+      "area": "南丫島",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "2982 1668"
+      ],
+      "licences": [
+        "H/6124"
+      ],
+      "sampleLat": 22.21941561,
+      "sampleLng": 114.12009449
+    },
+    {
+      "name": "獅子會-青年會將軍澳青年營",
+      "area": "其他",
+      "district": "西貢",
+      "units": 1,
+      "phones": [
+        "2702 7292"
+      ],
+      "licences": [
+        "H/2222"
+      ],
+      "sampleLat": 22.31771029,
+      "sampleLng": 114.25501615
+    },
+    {
+      "name": "香港佛教聯合會陳馬美玉紀念康樂營",
+      "area": "其他",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "2988 8411"
+      ],
+      "licences": [
+        "H/6622"
+      ],
+      "sampleLat": 22.28809367,
+      "sampleLng": 113.94660383
+    },
+    {
+      "name": "荔枝窩客家生活體驗村--271 & 272",
+      "area": "沙頭角／荔枝窩",
+      "district": "新界",
+      "units": 1,
+      "phones": [
+        "2698 0455"
+      ],
+      "licences": [],
+      "sampleLat": 22.52655154,
+      "sampleLng": 114.2589245
+    },
+    {
+      "name": "荔枝窩客家生活體驗村--228C",
+      "area": "沙頭角／荔枝窩",
+      "district": "新界",
+      "units": 1,
+      "phones": [
+        "2698 0455"
+      ],
+      "licences": [
+        "H/6737"
+      ],
+      "sampleLat": 22.5262573,
+      "sampleLng": 114.25883329
+    },
+    {
+      "name": "荔枝窩客家生活體驗村--285",
+      "area": "沙頭角／荔枝窩",
+      "district": "新界",
+      "units": 1,
+      "phones": [
+        "2698 0455"
+      ],
+      "licences": [
+        "H/6777"
+      ],
+      "sampleLat": 22.52647157,
+      "sampleLng": 114.25892412
+    },
+    {
+      "name": "荔枝窩客家生活體驗村--228A",
+      "area": "沙頭角／荔枝窩",
+      "district": "新界",
+      "units": 1,
+      "phones": [
+        "2698 0455"
+      ],
+      "licences": [
+        "H/6727"
+      ],
+      "sampleLat": 22.52624897,
+      "sampleLng": 114.25881014
+    },
+    {
+      "name": "荔枝窩客家生活體驗村--210-213",
+      "area": "沙頭角／荔枝窩",
+      "district": "新界",
+      "units": 1,
+      "phones": [
+        "2698 0455"
+      ],
+      "licences": [
+        "H/6717"
+      ],
+      "sampleLat": 22.52626437,
+      "sampleLng": 114.25876884
+    },
+    {
+      "name": "荔枝窩客家生活體驗村--2201 & 240 EXT THERETO",
+      "area": "沙頭角／荔枝窩",
+      "district": "新界",
+      "units": 1,
+      "phones": [
+        "2698 0455"
+      ],
+      "licences": [
+        "H/6747"
+      ],
+      "sampleLat": 22.52648702,
+      "sampleLng": 114.2589389
+    },
+    {
+      "name": "LANTAU LODGE",
+      "area": "水口",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "6113 2043"
+      ],
+      "licences": [
+        "H/6205"
+      ],
+      "sampleLat": 22.22217554,
+      "sampleLng": 113.91496866
     },
     {
       "name": "新輝渡假屋",
@@ -125,6 +545,18 @@
       "sampleLng": 113.93051906
     },
     {
+      "name": "雅景渡假公司",
+      "area": "塘福",
+      "district": "離島",
+      "units": 1,
+      "phones": [],
+      "licences": [
+        "H/1918"
+      ],
+      "sampleLat": 22.2279176,
+      "sampleLng": 113.9308372
+    },
+    {
       "name": "好好渡假屋",
       "area": "塘福",
       "district": "離島",
@@ -139,30 +571,46 @@
       "sampleLng": 113.93280976
     },
     {
-      "name": "雅景渡假公司",
-      "area": "塘福",
-      "district": "離島",
-      "units": 1,
-      "phones": [],
-      "licences": [
-        "H/1918"
-      ],
-      "sampleLat": 22.2279176,
-      "sampleLng": 113.9308372
-    },
-    {
-      "name": "保良局賽馬會北潭涌度假營",
+      "name": "明愛小塘營",
       "area": "西貢",
       "district": "西貢",
       "units": 1,
       "phones": [
-        "2792 4302"
+        "2981 0445"
       ],
       "licences": [
-        "H/2215"
+        "H/2192"
       ],
-      "sampleLat": 22.39540009,
-      "sampleLng": 114.32042425
+      "sampleLat": 22.45776627,
+      "sampleLng": 114.3046147
+    },
+    {
+      "name": "香港小童群益會白普理營",
+      "area": "西貢",
+      "district": "西貢",
+      "units": 1,
+      "phones": [
+        "2792 1409"
+      ],
+      "licences": [
+        "H/2183"
+      ],
+      "sampleLat": 22.39095929,
+      "sampleLng": 114.31827509
+    },
+    {
+      "name": "聯青社-青年會黃宜洲青年營",
+      "area": "西貢",
+      "district": "西貢",
+      "units": 1,
+      "phones": [
+        "2792 4516"
+      ],
+      "licences": [
+        "H/2185"
+      ],
+      "sampleLat": 22.38543254,
+      "sampleLng": 114.31628467
     },
     {
       "name": "伸手助人協會樟木頭老人度假中心",
@@ -177,6 +625,62 @@
       ],
       "sampleLat": 22.43236404,
       "sampleLng": 114.25037874
+    },
+    {
+      "name": "萬宜訓練營",
+      "area": "西貢",
+      "district": "西貢",
+      "units": 1,
+      "phones": [
+        "2792 6486"
+      ],
+      "licences": [
+        "H/6496"
+      ],
+      "sampleLat": 22.38291409,
+      "sampleLng": 114.33363736
+    },
+    {
+      "name": "香港青年協會賽馬會西貢戶外訓練營",
+      "area": "西貢",
+      "district": "西貢",
+      "units": 1,
+      "phones": [
+        "2792 2727"
+      ],
+      "licences": [
+        "H/5366"
+      ],
+      "sampleLat": 22.38765469,
+      "sampleLng": 114.30264241
+    },
+    {
+      "name": "靈風雅舍",
+      "area": "西貢",
+      "district": "西貢",
+      "units": 1,
+      "phones": [
+        "6250 5030"
+      ],
+      "licences": [
+        "H/6466"
+      ],
+      "sampleLat": 22.3095662,
+      "sampleLng": 114.25219599
+    },
+    {
+      "name": "保良局賽馬會北潭涌度假營",
+      "area": "西貢",
+      "district": "西貢",
+      "units": 1,
+      "phones": [
+        "2792 4302"
+      ],
+      "licences": [
+        "H/2215"
+      ],
+      "sampleLat": 22.39540009,
+      "sampleLng": 114.32042425
     },
     {
       "name": "保良局賽馬會大棠渡假村(第三期)",
@@ -217,14 +721,14 @@
       "licences": [
         "H/3202",
         "H/5484",
-        "H/5484",
         "H/3822",
         "H/3328",
         "H/3264",
         "H/4382",
         "H/1523",
         "H/3430",
-        "H/3204"
+        "H/3204",
+        "H/5484"
       ],
       "sampleLat": 22.21229319,
       "sampleLng": 114.02894871
@@ -293,6 +797,20 @@
       "sampleLng": 114.02890376
     },
     {
+      "name": "銀浪小屋",
+      "area": "長洲",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "9208 2383"
+      ],
+      "licences": [
+        "H/1583"
+      ],
+      "sampleLat": 22.21282413,
+      "sampleLng": 114.02887735
+    },
+    {
       "name": "住得好(維也納)渡假旅館",
       "area": "長洲",
       "district": "離島",
@@ -333,6 +851,20 @@
       "sampleLng": 114.02890935
     },
     {
+      "name": "救世軍白普理營",
+      "area": "長洲",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "2981 0358"
+      ],
+      "licences": [
+        "H/2169"
+      ],
+      "sampleLat": 22.20521492,
+      "sampleLng": 114.03768064
+    },
+    {
       "name": "住得好長洲花園渡假屋",
       "area": "長洲",
       "district": "離島",
@@ -345,6 +877,20 @@
       ],
       "sampleLat": 22.20861238,
       "sampleLng": 114.03004848
+    },
+    {
+      "name": "明愛愛暉營",
+      "area": "長洲",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "2981 0445"
+      ],
+      "licences": [
+        "H/2189"
+      ],
+      "sampleLat": 22.20638126,
+      "sampleLng": 114.03556517
     },
     {
       "name": "晴天旅舍",
@@ -401,491 +947,230 @@
       ],
       "sampleLat": 22.21156238,
       "sampleLng": 114.02900895
+    },
+    {
+      "name": "明愛明暉營",
+      "area": "長洲",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "2981 0445"
+      ],
+      "licences": [
+        "H/2190"
+      ],
+      "sampleLat": 22.20644754,
+      "sampleLng": 114.03702661
+    },
+    {
+      "name": "B & B PAK SHE LODGE",
+      "area": "長洲",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "2986 9990"
+      ],
+      "licences": [
+        "H/6173"
+      ],
+      "sampleLat": 22.21193918,
+      "sampleLng": 114.02794334
+    },
+    {
+      "name": "藍浪小屋",
+      "area": "長洲",
+      "district": "離島",
+      "units": 1,
+      "phones": [
+        "9100 0902"
+      ],
+      "licences": [
+        "H/6135"
+      ],
+      "sampleLat": 22.21342111,
+      "sampleLng": 114.02893104
+    },
+    {
+      "name": "WAH KING HOLIDAY RESORT COMPANY",
+      "area": "長洲",
+      "district": "離島",
+      "units": 1,
+      "phones": [],
+      "licences": [
+        "H/1455"
+      ],
+      "sampleLat": 22.21271938,
+      "sampleLng": 114.02889461
     }
   ],
   "premises": [
     {
+      "objectId": 25,
+      "name": "獅子會-青年會將軍澳青年營",
+      "nameEn": "LIONS - YMCA JUNK BAY YOUTH CAMP",
+      "address": "寶琳南路9號",
+      "district": "西貢",
+      "area": "其他",
+      "phone": "2702 7292",
+      "fax": "2701 9989",
+      "email": "jbcamp@ymca.org.hk",
+      "lat": 22.31771029,
+      "lng": 114.25501615,
+      "licenceNo": "H/2222",
+      "lastUpdate": "14/10/2026 17:38:11"
+    },
+    {
       "objectId": 38,
-      "name": "住得好(維也納)渡假旅館",
-      "nameEn": "B&B VIENNA GUEST HOUSE (CHEUNG CHAU)",
-      "address": "長洲東灣路85號1-2字樓",
+      "name": "香港遊樂場協會東涌營",
+      "nameEn": "HONG KONG PLAYGROUND ASSOCIATION TUNG CHUNG CAMP",
+      "address": "大嶼山東涌牛凹38號",
       "district": "離島",
-      "area": "長洲",
-      "phone": "2986 9990",
-      "fax": "2986 9980",
-      "email": "info@ibnb.com.hk",
-      "lat": 22.20869656,
-      "lng": 114.0302666,
-      "licenceNo": "H/6153",
-      "lastUpdate": "2025-12-24 11:29:46"
+      "area": "東涌",
+      "phone": "2988 1389",
+      "fax": "2957 8965",
+      "email": "camp@hkpa.hk",
+      "lat": 22.27987842,
+      "lng": 113.92998472,
+      "licenceNo": "H/2181",
+      "lastUpdate": "05/10/2026 09:39:35"
     },
     {
-      "objectId": 69,
-      "name": "日與夜渡假屋",
-      "nameEn": "DAY & NIGHT RESORT",
-      "address": "長洲北社七里1號後座地下",
+      "objectId": 43,
+      "name": "香港佛教聯合會陳馬美玉紀念康樂營",
+      "nameEn": "THE HONG KONG BUDDHIST ASSOCIATION CHAN MA MEE YORK MEMORIAL CAMP",
+      "address": "2/F of Dormitory Block 1, 1/F & 3/F of Dormitory Block 2, No.22 Cheung Tung Road, Tung Chung, Lantau Island.",
       "district": "離島",
-      "area": "長洲",
-      "phone": "9520 5300",
+      "area": "其他",
+      "phone": "2988 8411",
       "fax": "",
-      "email": "falconyeung@yahoo.com.hk",
-      "lat": 22.21097772,
-      "lng": 114.02777066,
-      "licenceNo": "H/5667",
-      "lastUpdate": "2025-12-24 11:26:00"
+      "email": "camp@hkbuddhist.org",
+      "lat": 22.28809367,
+      "lng": 113.94660383,
+      "licenceNo": "H/6622",
+      "lastUpdate": "02/10/2026 10:05:03"
     },
     {
-      "objectId": 101,
-      "name": "海景渡假屋",
-      "nameEn": "SEAVIEW HOLIDAY HOUSE",
-      "address": "長洲長洲地段第1491號東堤小築11座地下B室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "2986 9368",
-      "fax": "",
-      "email": "",
-      "lat": 22.21171085,
-      "lng": 114.02909286,
-      "licenceNo": "H/3744",
-      "lastUpdate": "2025-12-24 11:15:49"
+      "objectId": 60,
+      "name": "MA WAN 1868 RESORT",
+      "nameEn": "MA WAN 1868 RESORT",
+      "address": "新界馬灣馬灣大街36號1-2字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "9013 0277",
+      "fax": "NA",
+      "email": "resort@mawanpark.com",
+      "lat": 22.34870289,
+      "lng": 114.05639472,
+      "licenceNo": "H/6805",
+      "lastUpdate": "16/09/2026 11:24:30"
     },
     {
-      "objectId": 157,
-      "name": "富記度假村",
-      "nameEn": "FU KEE HORIZON RESORT",
-      "address": "長洲長洲地段第1491號東堤小築7座1-2字樓C室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "2981 0093",
-      "fax": "2981 0603",
-      "email": "ccfukee@gmail.com",
-      "lat": 22.21229319,
-      "lng": 114.02894871,
-      "licenceNo": "H/3202",
-      "lastUpdate": "2025-12-24 11:01:02"
+      "objectId": 61,
+      "name": "MA WAN 1868 RESORT",
+      "nameEn": "MA WAN 1868 RESORT",
+      "address": "新界馬灣馬灣大街48號1字樓及2字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "9013 0277",
+      "fax": "NA",
+      "email": "resort@mawanpark.com",
+      "lat": 22.34827207,
+      "lng": 114.05700487,
+      "licenceNo": "H/6806",
+      "lastUpdate": "16/09/2026 09:43:55"
     },
     {
-      "objectId": 172,
-      "name": "芳姐可口渡假屋",
-      "nameEn": "FONG CHE HO HAU SUMMER HOUSE",
-      "address": "長洲長洲地段第1491號東堤小築9座地下B室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "2981 7170",
-      "fax": "",
-      "email": "brendafung182838@yahoo.com.hk",
-      "lat": 22.21203492,
-      "lng": 114.0289548,
-      "licenceNo": "H/5079",
-      "lastUpdate": "2025-12-24 10:55:43"
+      "objectId": 63,
+      "name": "MA WAN 1868 RESORT",
+      "nameEn": "MA WAN 1868 RESORT",
+      "address": "新界馬灣馬灣大街51號1字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "9013 0277",
+      "fax": "NA",
+      "email": "resort@mawanpark.com",
+      "lat": 22.34829231,
+      "lng": 114.05744224,
+      "licenceNo": "H/6810",
+      "lastUpdate": "15/09/2026 15:00:51"
     },
     {
-      "objectId": 176,
-      "name": "有利渡假屋",
-      "nameEn": "YAU LEE HOLIDAY CENTRE",
-      "address": "長洲長洲地段第1491號東堤小築12座1字樓E室、11座地下C&D室&2字樓A&B室&10座地下D室&1字樓C室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "",
-      "fax": "",
-      "email": "",
-      "lat": 22.21190755,
-      "lng": 114.02890935,
-      "licenceNo": "H/1643",
-      "lastUpdate": "2025-12-24 10:54:09"
+      "objectId": 64,
+      "name": "MA WAN 1868 RESORT",
+      "nameEn": "MA WAN 1868 RESORT",
+      "address": "新界馬灣馬灣大街52A號1字樓及2字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "9013 0277",
+      "fax": "NA",
+      "email": "resort@mawanpark.com",
+      "lat": 22.34832086,
+      "lng": 114.0575458,
+      "licenceNo": "H/6811",
+      "lastUpdate": "15/09/2026 14:03:17"
     },
     {
-      "objectId": 246,
-      "name": "新輝渡假屋",
-      "nameEn": "SUN FAI RESORT HOUSE",
-      "address": "大嶼山1866地段塘福村149號地下-2字樓",
-      "district": "離島",
-      "area": "塘福",
-      "phone": "2886 2891",
-      "fax": "2915 9592",
-      "email": "sunfaitrans@yahoo.com.hk",
-      "lat": 22.2279099,
-      "lng": 113.93051906,
-      "licenceNo": "H/1944",
-      "lastUpdate": "2025-12-24 10:45:16"
+      "objectId": 65,
+      "name": "MA WAN 1868 RESORT",
+      "nameEn": "MA WAN 1868 RESORT",
+      "address": "新界馬灣馬灣大街45及46號1字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "9013 0277",
+      "fax": "NA",
+      "email": "resort@mawanpark.com",
+      "lat": 22.34834734,
+      "lng": 114.05689504,
+      "licenceNo": "H/6796",
+      "lastUpdate": "15/09/2026 11:43:57"
     },
     {
-      "objectId": 279,
-      "name": "住得好長洲北帝廟渡假屋",
-      "nameEn": "B & B PAK TAI TEMPLE HOLIDAY FLAT",
-      "address": "長洲北社街2J號地下",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "2986 9990",
-      "fax": "2986 9980",
-      "email": "info@ibnb.com.hk",
-      "lat": 22.21210464,
-      "lng": 114.02815945,
-      "licenceNo": "H/4536",
-      "lastUpdate": "2025-12-24 10:37:48"
+      "objectId": 66,
+      "name": "MA WAN 1868 RESORT",
+      "nameEn": "MA WAN 1868 RESORT",
+      "address": "新界馬灣馬灣大街49號1字樓及2字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "9013 0277",
+      "fax": "NA",
+      "email": "resort@mawanpark.com",
+      "lat": 22.34824788,
+      "lng": 114.05729803,
+      "licenceNo": "H/6807",
+      "lastUpdate": "15/09/2026 09:43:47"
     },
     {
-      "objectId": 293,
-      "name": "文麗華度假屋",
-      "nameEn": "MAN LAI WAH RESORT",
-      "address": "南丫島榕樹灣寶華園2號",
+      "objectId": 96,
+      "name": "華軒",
+      "nameEn": "WAH HIN",
+      "address": "南丫島榕樹灣大街33號1-2字樓",
       "district": "離島",
       "area": "南丫島",
-      "phone": "2982 0220",
-      "fax": "",
-      "email": "manlaiwahhotel@gmail.com",
-      "lat": 22.22707574,
-      "lng": 114.1100499,
-      "licenceNo": "H/1787",
-      "lastUpdate": "2025-12-24 10:34:10"
-    },
-    {
-      "objectId": 329,
-      "name": "海靖旅舍",
-      "nameEn": "HOI CHING",
-      "address": "長洲長洲地段第1491號東堤小築第5座1字樓D室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "9668 5116",
+      "phone": "5573 3839",
       "fax": "",
       "email": "",
-      "lat": 22.21261194,
-      "lng": 114.02890376,
-      "licenceNo": "H/4179",
-      "lastUpdate": "2025-12-24 10:27:12"
+      "lat": 22.22614449,
+      "lng": 114.11182051,
+      "licenceNo": "H/3837",
+      "lastUpdate": "17/08/2026 10:27:28"
     },
     {
-      "objectId": 484,
-      "name": "富記度假村",
-      "nameEn": "FU KEE HORIZON RESORT",
-      "address": "長洲長洲地段第1491號東堤小築11座1字樓H4室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "2981 0093",
-      "fax": "2981 0603",
-      "email": "ccfukee@gmail.com",
-      "lat": 22.2114924,
-      "lng": 114.02919686,
-      "licenceNo": "H/5484",
-      "lastUpdate": "2025-12-24 09:21:49"
+      "objectId": 121,
+      "name": "賽馬會匡智居",
+      "nameEn": "THE JOCKEY CLUB HONG CHI LODGE",
+      "address": "新界大埔南坑頌雅路松嶺村匡智會訓練中心(賽馬會匡智居)1-3字樓",
+      "district": "大埔",
+      "area": "大埔",
+      "phone": "2689 1328",
+      "fax": "2664 6030",
+      "email": "seo@hongchi.org.hk",
+      "lat": 22.46211169,
+      "lng": 114.1727364,
+      "licenceNo": "H/6348",
+      "lastUpdate": "16/07/2026 10:42:33"
     },
     {
-      "objectId": 547,
-      "name": "優閒渡假屋",
-      "nameEn": "BALI HOLIDAY RESORT",
-      "address": "南丫島榕樹灣大街8號2字樓",
-      "district": "離島",
-      "area": "南丫島",
-      "phone": "2982 4580",
-      "fax": "2982 1044",
-      "email": "bali@netvigator.com",
-      "lat": 22.22707718,
-      "lng": 114.11134965,
-      "licenceNo": "H/3177",
-      "lastUpdate": "2025-12-24 09:08:31"
-    },
-    {
-      "objectId": 557,
-      "name": "保良局賽馬會大棠渡假村(第三期)",
-      "nameEn": "PO LEUNG KUK JOCKEY CLUB TAI TONG HOLIDAY CAMP (PHASE III)",
-      "address": "新界元朗大棠山道31號",
-      "district": "元朗",
-      "area": "元朗",
-      "phone": "2478 1332",
-      "fax": "2442 3869",
-      "email": "tt@poleungkuk.org.hk",
-      "lat": 22.41191334,
-      "lng": 114.0330341,
-      "licenceNo": "H/5133",
-      "lastUpdate": "2025-12-24 09:05:37"
-    },
-    {
-      "objectId": 559,
-      "name": "保良局賽馬會北潭涌度假營",
-      "nameEn": "PO LEUNG KUK JOCKEY CLUB PAK TAM CHUNG HOLIDAY CAMP",
-      "address": "新界西貢約257, 地段 675",
-      "district": "西貢",
-      "area": "西貢",
-      "phone": "2792 4302",
-      "fax": "2792 0917",
-      "email": "ptc@poleungkuk.org.hk",
-      "lat": 22.39540009,
-      "lng": 114.32042425,
-      "licenceNo": "H/2215",
-      "lastUpdate": "2025-12-23 12:19:16"
-    },
-    {
-      "objectId": 623,
-      "name": "銀景渡假中心",
-      "nameEn": "SILVERVIEW RESORT HOLIDAY",
-      "address": "大嶼山梅窩銀礦灣路8號銀景中心第19座1&2字樓",
-      "district": "離島",
-      "area": "梅窩／銀礦灣",
-      "phone": "2984 8081",
-      "fax": "2984 8112",
-      "email": "",
-      "lat": 22.26563913,
-      "lng": 113.99675798,
-      "licenceNo": "H/3752",
-      "lastUpdate": "2025-12-24 08:52:45"
-    },
-    {
-      "objectId": 628,
-      "name": "住得好長洲北帝廟渡假屋",
-      "nameEn": "B & B PAK TAI TEMPLE HOLIDAY FLAT",
-      "address": "長洲北社街2H號地下",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "2986 9990",
-      "fax": "2986 9980",
-      "email": "info@ibnb.com.hk",
-      "lat": 22.21214885,
-      "lng": 114.02812352,
-      "licenceNo": "H/4531",
-      "lastUpdate": "2025-12-24 08:49:30"
-    },
-    {
-      "objectId": 646,
-      "name": "海靖旅舍",
-      "nameEn": "HOI CHING",
-      "address": "長洲長洲地段第1491號東堤小築第5座地下A室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "",
-      "fax": "",
-      "email": "",
-      "lat": 22.21294241,
-      "lng": 114.02884619,
-      "licenceNo": "H/4393",
-      "lastUpdate": "2025-12-24 08:44:16"
-    },
-    {
-      "objectId": 661,
-      "name": "銀景渡假中心",
-      "nameEn": "SILVERVIEW RESORT HOLIDAY",
-      "address": "大嶼山梅窩銀礦灣路8號銀景中心第18座1&2字樓",
-      "district": "離島",
-      "area": "梅窩／銀礦灣",
-      "phone": "2984 8081",
-      "fax": "2984 8112",
-      "email": "",
-      "lat": 22.26559477,
-      "lng": 113.99665519,
-      "licenceNo": "H/4016",
-      "lastUpdate": "2025-12-24 08:41:20"
-    },
-    {
-      "objectId": 708,
-      "name": "輝煌渡假屋有限公司",
-      "nameEn": "SUN RISE HOLIDAY RESORT LIMITED",
-      "address": "南丫島榕樹灣大街15 號1字樓及2字樓",
-      "district": "離島",
-      "area": "南丫島",
-      "phone": "2982 2626",
-      "fax": "2982 0636",
-      "email": "",
-      "lat": 22.22690052,
-      "lng": 114.11149426,
-      "licenceNo": "H/6187",
-      "lastUpdate": "2025-12-23 12:22:36"
-    },
-    {
-      "objectId": 709,
-      "name": "住得好長洲花園渡假屋",
-      "nameEn": "B & B GARDEN HOLIDAY FLAT (CHEUNG CHAU)",
-      "address": "長洲東灣路84號1-2字樓",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "2986 9990",
-      "fax": "2986 9980",
-      "email": "info@ibnb.com.hk",
-      "lat": 22.20861238,
-      "lng": 114.03004848,
-      "licenceNo": "H/4051",
-      "lastUpdate": "2025-12-24 08:34:56"
-    },
-    {
-      "objectId": 790,
-      "name": "銀景渡假中心",
-      "nameEn": "SILVERVIEW RESORT HOLIDAY",
-      "address": "大嶼山梅窩銀礦灣路8號銀景中心第17座1&2字樓",
-      "district": "離島",
-      "area": "梅窩／銀礦灣",
-      "phone": "2984 8081",
-      "fax": "2984 8112",
-      "email": "",
-      "lat": 22.26559477,
-      "lng": 113.99665519,
-      "licenceNo": "H/4012",
-      "lastUpdate": "2025-12-24 08:20:27"
-    },
-    {
-      "objectId": 818,
-      "name": "伸手助人協會樟木頭老人度假中心",
-      "nameEn": "HELPING HAND CHEUNG MUK TAU HOLIDAY CENTRE FOR THE ELDERLY",
-      "address": "新界西貢樟木頭北年華路",
-      "district": "西貢",
-      "area": "西貢",
-      "phone": "2640 8810",
-      "fax": "2640 7990",
-      "email": "holidaycentre@helpinghand.org.hk",
-      "lat": 22.43236404,
-      "lng": 114.25037874,
-      "licenceNo": "H/2801",
-      "lastUpdate": "2025-12-24 08:18:31"
-    },
-    {
-      "objectId": 852,
-      "name": "優閒渡假屋",
-      "nameEn": "BALI HOLIDAY RESORT",
-      "address": "南丫島榕樹灣大街7號1字樓",
-      "district": "離島",
-      "area": "南丫島",
-      "phone": "2982 4580",
-      "fax": "2982 1044",
-      "email": "bali@netvigator.com",
-      "lat": 22.22710332,
-      "lng": 114.11123809,
-      "licenceNo": "H/3467",
-      "lastUpdate": "2025-12-24 08:10:01"
-    },
-    {
-      "objectId": 866,
-      "name": "新輝渡假屋",
-      "nameEn": "SUN FAI RESORT HOUSE",
-      "address": "大嶼山塘福村149A號地下-2字樓",
-      "district": "離島",
-      "area": "塘福",
-      "phone": "2886 2891",
-      "fax": "2915 9592",
-      "email": "sunfaitrams@yahoo.com.hk",
-      "lat": 22.22780137,
-      "lng": 113.93041256,
-      "licenceNo": "H/3387",
-      "lastUpdate": "2025-12-24 08:07:35"
-    },
-    {
-      "objectId": 898,
-      "name": "富記度假村",
-      "nameEn": "FU KEE HORIZON RESORT",
-      "address": "長洲長洲地段第1491號 東堤小築16座1字樓B室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "2981 0093",
-      "fax": "2981 0603",
-      "email": "ccfukee@gmail.com",
-      "lat": 22.2112249,
-      "lng": 114.02927717,
-      "licenceNo": "H/5484",
-      "lastUpdate": "2025-12-23 12:23:05"
-    },
-    {
-      "objectId": 906,
-      "name": "好好渡假屋",
-      "nameEn": "HO HO HOLIDAY RESORT",
-      "address": "大嶼山塘福村14號地下-2字樓",
-      "district": "離島",
-      "area": "塘福",
-      "phone": "9668 4787",
-      "fax": "",
-      "email": "",
-      "lat": 22.22866922,
-      "lng": 113.93280976,
-      "licenceNo": "H/2085",
-      "lastUpdate": "2025-12-24 08:05:08"
-    },
-    {
-      "objectId": 908,
-      "name": "梁紹榮度假村",
-      "nameEn": "SYDNEY LEONG HOLIDAY LODGE",
-      "address": "大嶼山南區䃟石灣10A號",
-      "district": "離島",
-      "area": "大嶼山其他",
-      "phone": "2980 2321",
-      "fax": "2980 2163",
-      "email": "cmp@ywca.org.hk",
-      "lat": 22.23792207,
-      "lng": 113.96439148,
-      "licenceNo": "H/4069",
-      "lastUpdate": "2025-12-24 14:14:36"
-    },
-    {
-      "objectId": 938,
-      "name": "富記度假村",
-      "nameEn": "FU KEE HORIZON RESORT",
-      "address": "長洲長洲地段第1491號東堤小築第11座地下-2字樓E室、地下-2字樓F室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "2981 0093",
-      "fax": "2981 0603",
-      "email": "ccfukee@gmail.com",
-      "lat": 22.21159349,
-      "lng": 114.02914535,
-      "licenceNo": "H/3822",
-      "lastUpdate": "2025-12-23 17:56:24"
-    },
-    {
-      "objectId": 952,
-      "name": "晴天旅舍",
-      "nameEn": "SUNBEAM HOSTEL",
-      "address": "長洲長洲地段1491號東堤小築7座1字樓B室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "9125 5095",
-      "fax": "",
-      "email": "",
-      "lat": 22.2123415,
-      "lng": 114.02895823,
-      "licenceNo": "H/6224",
-      "lastUpdate": "2025-12-23 17:51:25"
-    },
-    {
-      "objectId": 992,
-      "name": "海景渡假屋",
-      "nameEn": "SEA VIEW RESORT",
-      "address": "長洲中學路2號海景樓地下",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "9271 5501",
-      "fax": "2512 2493",
-      "email": "",
-      "lat": 22.20535449,
-      "lng": 114.02680919,
-      "licenceNo": "H/4556",
-      "lastUpdate": "2025-12-23 17:45:18"
-    },
-    {
-      "objectId": 1041,
-      "name": "新輝渡假屋",
-      "nameEn": "SUN FAI RESORT HOUSE",
-      "address": "大嶼山塘福村148號地下-2字樓",
-      "district": "離島",
-      "area": "塘福",
-      "phone": "2886 2891",
-      "fax": "2915 9592",
-      "email": "sunfaitrans@yahoo.com.hk",
-      "lat": 22.22794047,
-      "lng": 113.93042977,
-      "licenceNo": "H/1943",
-      "lastUpdate": "2025-12-23 17:28:16"
-    },
-    {
-      "objectId": 1080,
-      "name": "富記度假村",
-      "nameEn": "FU KEE HORIZON RESORT",
-      "address": "長洲長洲地段第1491號東堤小築13座1字樓C室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "2981 0093",
-      "fax": "2981 0603",
-      "email": "ccfukee@gmail.com",
-      "lat": 22.21134793,
-      "lng": 114.02922514,
-      "licenceNo": "H/3328",
-      "lastUpdate": "2025-12-23 17:23:08"
-    },
-    {
-      "objectId": 1101,
+      "objectId": 213,
       "name": "雅景渡假公司",
       "nameEn": "FAIR VIEW HOLIDAY RESORT COMPANY",
       "address": "大嶼山塘福第328約1407地段",
@@ -897,10 +1182,760 @@
       "lat": 22.2279176,
       "lng": 113.9308372,
       "licenceNo": "H/1918",
-      "lastUpdate": "2026-05-06 11:47:01"
+      "lastUpdate": "06/05/2026 11:47:01"
     },
     {
-      "objectId": 1165,
+      "objectId": 221,
+      "name": "荔枝窩客家生活體驗村--271 & 272",
+      "nameEn": "HAKKA LIFE EXPERIENCE VILLAGE @ LAI CHI WO 271 & 272",
+      "address": "新界沙頭角丈量約份145, 地段271及272",
+      "district": "新界",
+      "area": "沙頭角／荔枝窩",
+      "phone": "2698 0455",
+      "fax": "",
+      "email": "hkcf2017@gmail.com",
+      "lat": 22.52655154,
+      "lng": 114.2589245,
+      "licenceNo": "",
+      "lastUpdate": "04/05/2026 10:07:01"
+    },
+    {
+      "objectId": 229,
+      "name": "歸田園居",
+      "nameEn": "ESPACE ELASTIQUE",
+      "address": "大嶼山大澳吉慶街57號1字樓",
+      "district": "離島",
+      "area": "大澳",
+      "phone": "2985 7002",
+      "fax": "",
+      "email": "info@espaceelastique.com.hk",
+      "lat": 22.25481705,
+      "lng": 113.8628426,
+      "licenceNo": "H/4528",
+      "lastUpdate": "28/04/2026 12:15:21"
+    },
+    {
+      "objectId": 354,
+      "name": "BANYAN",
+      "nameEn": "BANYAN",
+      "address": "大嶼山梅窩第1約94號地段地下",
+      "district": "離島",
+      "area": "梅窩／銀礦灣",
+      "phone": "9850 6709",
+      "fax": "",
+      "email": "",
+      "lat": 22.27169041,
+      "lng": 113.99099583,
+      "licenceNo": "H/6710",
+      "lastUpdate": "24/12/2025 15:24:50"
+    },
+    {
+      "objectId": 405,
+      "name": "明愛小塘營",
+      "nameEn": "CARITAS SIU TONG CAMP",
+      "address": "新界西貢吐露港荔枝莊",
+      "district": "西貢",
+      "area": "西貢",
+      "phone": "2981 0445",
+      "fax": "2981 8554",
+      "email": "",
+      "lat": 22.45776627,
+      "lng": 114.3046147,
+      "licenceNo": "H/2192",
+      "lastUpdate": "24/12/2025 14:49:42"
+    },
+    {
+      "objectId": 449,
+      "name": "太陽村莊",
+      "nameEn": "SOLAR VILLAS",
+      "address": "新界馬灣體育路6A號屋地下",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "8201 1122",
+      "fax": "2907 1107",
+      "email": "info@solarvillas.com.hk",
+      "lat": 22.34866904,
+      "lng": 114.05764549,
+      "licenceNo": "H/6699",
+      "lastUpdate": "24/12/2025 14:24:40"
+    },
+    {
+      "objectId": 471,
+      "name": "梁紹榮度假村",
+      "nameEn": "SYDNEY LEONG HOLIDAY LODGE",
+      "address": "大嶼山南區䃟石灣10A號",
+      "district": "離島",
+      "area": "大嶼山其他",
+      "phone": "2980 2321",
+      "fax": "2980 2163",
+      "email": "cmp@ywca.org.hk",
+      "lat": 22.23792207,
+      "lng": 113.96439148,
+      "licenceNo": "H/4069",
+      "lastUpdate": "24/12/2025 14:14:36"
+    },
+    {
+      "objectId": 515,
+      "name": "浪濤軒",
+      "nameEn": "CONCERTO INN",
+      "address": "南丫島榕樹灣洪聖爺灣28號",
+      "district": "離島",
+      "area": "南丫島",
+      "phone": "2982 1668",
+      "fax": "2982 0022",
+      "email": "booking@concertoinn.com.hk",
+      "lat": 22.2192939,
+      "lng": 114.11926187,
+      "licenceNo": "H/1979",
+      "lastUpdate": "24/12/2025 13:50:07"
+    },
+    {
+      "objectId": 555,
+      "name": "銀浪小屋",
+      "nameEn": "SILVER WAVE COTTAGE",
+      "address": "長洲長洲地段第1491號東堤小築5座2字樓B室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "9208 2383",
+      "fax": "",
+      "email": "kankinyuen@yahoo.com.hk",
+      "lat": 22.21282413,
+      "lng": 114.02887735,
+      "licenceNo": "H/1583",
+      "lastUpdate": "24/12/2025 12:17:11"
+    },
+    {
+      "objectId": 588,
+      "name": "香港小童群益會白普理營",
+      "nameEn": "BGCA BRADBURY CAMP",
+      "address": "新界西貢黃宜洲257約676地段",
+      "district": "西貢",
+      "area": "西貢",
+      "phone": "2792 1409",
+      "fax": "2792 6516",
+      "email": "camp.info@bgca.org.hk",
+      "lat": 22.39095929,
+      "lng": 114.31827509,
+      "licenceNo": "H/2183",
+      "lastUpdate": "24/12/2025 11:53:17"
+    },
+    {
+      "objectId": 627,
+      "name": "太陽村莊",
+      "nameEn": "SOLAR VILLAS",
+      "address": "新界馬灣體育路5號屋7號A屋地下至2字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "8201 1122",
+      "fax": "2907 1107",
+      "email": "info@solarvillas.com.hk",
+      "lat": 22.34885802,
+      "lng": 114.05774553,
+      "licenceNo": "H/6699",
+      "lastUpdate": "24/12/2025 11:30:32"
+    },
+    {
+      "objectId": 629,
+      "name": "住得好(維也納)渡假旅館",
+      "nameEn": "B&B VIENNA GUEST HOUSE (CHEUNG CHAU)",
+      "address": "長洲東灣路85號1-2字樓",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2986 9990",
+      "fax": "2986 9980",
+      "email": "info@ibnb.com.hk",
+      "lat": 22.20869656,
+      "lng": 114.0302666,
+      "licenceNo": "H/6153",
+      "lastUpdate": "24/12/2025 11:29:46"
+    },
+    {
+      "objectId": 638,
+      "name": "日與夜渡假屋",
+      "nameEn": "DAY & NIGHT RESORT",
+      "address": "長洲北社七里1號後座地下",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "9520 5300",
+      "fax": "",
+      "email": "falconyeung@yahoo.com.hk",
+      "lat": 22.21097772,
+      "lng": 114.02777066,
+      "licenceNo": "H/5667",
+      "lastUpdate": "24/12/2025 11:26:00"
+    },
+    {
+      "objectId": 645,
+      "name": "香港女童軍總會賽馬會碧溪莊",
+      "nameEn": "THE HONG KONG GIRL GUIDES ASSOCIATION JOCKEY CLUB BEAS RIVER LODGE",
+      "address": "新界上水坑頭路110號",
+      "district": "北區",
+      "area": "北區",
+      "phone": "2145 0456",
+      "fax": "2145 0656",
+      "email": "jacky.so@hkgga.org.hk",
+      "lat": 22.49828256,
+      "lng": 114.10334014,
+      "licenceNo": "H/4117",
+      "lastUpdate": "24/12/2025 11:23:44"
+    },
+    {
+      "objectId": 661,
+      "name": "海景渡假屋",
+      "nameEn": "SEAVIEW HOLIDAY HOUSE",
+      "address": "長洲長洲地段第1491號東堤小築11座地下B室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2986 9368",
+      "fax": "",
+      "email": "",
+      "lat": 22.21171085,
+      "lng": 114.02909286,
+      "licenceNo": "H/3744",
+      "lastUpdate": "24/12/2025 11:15:49"
+    },
+    {
+      "objectId": 686,
+      "name": "富記度假村",
+      "nameEn": "FU KEE HORIZON RESORT",
+      "address": "長洲長洲地段第1491號東堤小築7座1-2字樓C室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2981 0093",
+      "fax": "2981 0603",
+      "email": "ccfukee@gmail.com",
+      "lat": 22.21229319,
+      "lng": 114.02894871,
+      "licenceNo": "H/3202",
+      "lastUpdate": "24/12/2025 11:01:02"
+    },
+    {
+      "objectId": 691,
+      "name": "芳姐可口渡假屋",
+      "nameEn": "FONG CHE HO HAU SUMMER HOUSE",
+      "address": "長洲長洲地段第1491號東堤小築9座地下B室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2981 7170",
+      "fax": "",
+      "email": "brendafung182838@yahoo.com.hk",
+      "lat": 22.21203492,
+      "lng": 114.0289548,
+      "licenceNo": "H/5079",
+      "lastUpdate": "24/12/2025 10:55:43"
+    },
+    {
+      "objectId": 695,
+      "name": "有利渡假屋",
+      "nameEn": "YAU LEE HOLIDAY CENTRE",
+      "address": "長洲長洲地段第1491號東堤小築12座1字樓E室、11座地下C&D室&2字樓A&B室&10座地下D室&1字樓C室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "",
+      "fax": "",
+      "email": "",
+      "lat": 22.21190755,
+      "lng": 114.02890935,
+      "licenceNo": "H/1643",
+      "lastUpdate": "24/12/2025 10:54:09"
+    },
+    {
+      "objectId": 725,
+      "name": "新輝渡假屋",
+      "nameEn": "SUN FAI RESORT HOUSE",
+      "address": "大嶼山1866地段塘福村149號地下-2字樓",
+      "district": "離島",
+      "area": "塘福",
+      "phone": "2886 2891",
+      "fax": "2915 9592",
+      "email": "sunfaitrans@yahoo.com.hk",
+      "lat": 22.2279099,
+      "lng": 113.93051906,
+      "licenceNo": "H/1944",
+      "lastUpdate": "24/12/2025 10:45:16"
+    },
+    {
+      "objectId": 745,
+      "name": "住得好長洲北帝廟渡假屋",
+      "nameEn": "B & B PAK TAI TEMPLE HOLIDAY FLAT",
+      "address": "長洲北社街2J號地下",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2986 9990",
+      "fax": "2986 9980",
+      "email": "info@ibnb.com.hk",
+      "lat": 22.21210464,
+      "lng": 114.02815945,
+      "licenceNo": "H/4536",
+      "lastUpdate": "24/12/2025 10:37:48"
+    },
+    {
+      "objectId": 750,
+      "name": "文麗華度假屋",
+      "nameEn": "MAN LAI WAH RESORT",
+      "address": "南丫島榕樹灣寶華園2號",
+      "district": "離島",
+      "area": "南丫島",
+      "phone": "2982 0220",
+      "fax": "",
+      "email": "manlaiwahhotel@gmail.com",
+      "lat": 22.22707574,
+      "lng": 114.1100499,
+      "licenceNo": "H/1787",
+      "lastUpdate": "24/12/2025 10:34:10"
+    },
+    {
+      "objectId": 753,
+      "name": "太陽村莊",
+      "nameEn": "SOLAR VILLAS",
+      "address": "新界馬灣體育路7B號屋地下至2字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "8201 1122",
+      "fax": "2907 1107",
+      "email": "info@solarvillas.com.hk",
+      "lat": 22.34885346,
+      "lng": 114.05768922,
+      "licenceNo": "H/6387",
+      "lastUpdate": "24/12/2025 10:32:36"
+    },
+    {
+      "objectId": 768,
+      "name": "海靖旅舍",
+      "nameEn": "HOI CHING",
+      "address": "長洲長洲地段第1491號東堤小築第5座1字樓D室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "9668 5116",
+      "fax": "",
+      "email": "",
+      "lat": 22.21261194,
+      "lng": 114.02890376,
+      "licenceNo": "H/4179",
+      "lastUpdate": "24/12/2025 10:27:12"
+    },
+    {
+      "objectId": 783,
+      "name": "太陽村莊",
+      "nameEn": "SOLAR VILLAS",
+      "address": "新界馬灣體育路5號屋7號D屋地下至2字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "8201 1122",
+      "fax": "2907 1107",
+      "email": "info@solarvillas.com.hk",
+      "lat": 22.34885979,
+      "lng": 114.05768922,
+      "licenceNo": "H/6699",
+      "lastUpdate": "24/12/2025 10:22:28"
+    },
+    {
+      "objectId": 840,
+      "name": "救世軍白普理營",
+      "nameEn": "THE SALVATION ARMY BRADBURY CAMP",
+      "address": "長洲明暉路6號",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2981 0358",
+      "fax": "2986 8250",
+      "email": "bc.yfc@hkm.salvationarmy.org",
+      "lat": 22.20521492,
+      "lng": 114.03768064,
+      "licenceNo": "H/2169",
+      "lastUpdate": "24/12/2025 09:24:23"
+    },
+    {
+      "objectId": 846,
+      "name": "富記度假村",
+      "nameEn": "FU KEE HORIZON RESORT",
+      "address": "長洲長洲地段第1491號東堤小築11座1字樓H4室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2981 0093",
+      "fax": "2981 0603",
+      "email": "ccfukee@gmail.com",
+      "lat": 22.2114924,
+      "lng": 114.02919686,
+      "licenceNo": "H/5484",
+      "lastUpdate": "24/12/2025 09:21:49"
+    },
+    {
+      "objectId": 875,
+      "name": "優閒渡假屋",
+      "nameEn": "BALI HOLIDAY RESORT",
+      "address": "南丫島榕樹灣大街8號2字樓",
+      "district": "離島",
+      "area": "南丫島",
+      "phone": "2982 4580",
+      "fax": "2982 1044",
+      "email": "bali@netvigator.com",
+      "lat": 22.22707718,
+      "lng": 114.11134965,
+      "licenceNo": "H/3177",
+      "lastUpdate": "24/12/2025 09:08:31"
+    },
+    {
+      "objectId": 882,
+      "name": "保良局賽馬會大棠渡假村(第三期)",
+      "nameEn": "PO LEUNG KUK JOCKEY CLUB TAI TONG HOLIDAY CAMP (PHASE III)",
+      "address": "新界元朗大棠山道31號",
+      "district": "元朗",
+      "area": "元朗",
+      "phone": "2478 1332",
+      "fax": "2442 3869",
+      "email": "tt@poleungkuk.org.hk",
+      "lat": 22.41191334,
+      "lng": 114.0330341,
+      "licenceNo": "H/5133",
+      "lastUpdate": "24/12/2025 09:05:37"
+    },
+    {
+      "objectId": 910,
+      "name": "銀景渡假中心",
+      "nameEn": "SILVERVIEW RESORT HOLIDAY",
+      "address": "大嶼山梅窩銀礦灣路8號銀景中心第19座1&2字樓",
+      "district": "離島",
+      "area": "梅窩／銀礦灣",
+      "phone": "2984 8081",
+      "fax": "2984 8112",
+      "email": "",
+      "lat": 22.26563913,
+      "lng": 113.99675798,
+      "licenceNo": "H/3752",
+      "lastUpdate": "24/12/2025 08:52:45"
+    },
+    {
+      "objectId": 923,
+      "name": "住得好長洲北帝廟渡假屋",
+      "nameEn": "B & B PAK TAI TEMPLE HOLIDAY FLAT",
+      "address": "長洲北社街2H號地下",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2986 9990",
+      "fax": "2986 9980",
+      "email": "info@ibnb.com.hk",
+      "lat": 22.21214885,
+      "lng": 114.02812352,
+      "licenceNo": "H/4531",
+      "lastUpdate": "24/12/2025 08:49:30"
+    },
+    {
+      "objectId": 928,
+      "name": "海靖旅舍",
+      "nameEn": "HOI CHING",
+      "address": "長洲長洲地段第1491號東堤小築第5座地下A室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "",
+      "fax": "",
+      "email": "",
+      "lat": 22.21294241,
+      "lng": 114.02884619,
+      "licenceNo": "H/4393",
+      "lastUpdate": "24/12/2025 08:44:16"
+    },
+    {
+      "objectId": 930,
+      "name": "太陽村莊",
+      "nameEn": "SOLAR VILLAS",
+      "address": "新界馬灣體育路5號屋8號屋1字樓 & 9號屋1-2字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "8201 1122",
+      "fax": "2907 1107",
+      "email": "info@solarvillas.com.hk",
+      "lat": 22.34881635,
+      "lng": 114.05757082,
+      "licenceNo": "H/6699",
+      "lastUpdate": "24/12/2025 08:41:41"
+    },
+    {
+      "objectId": 931,
+      "name": "銀景渡假中心",
+      "nameEn": "SILVERVIEW RESORT HOLIDAY",
+      "address": "大嶼山梅窩銀礦灣路8號銀景中心第18座1&2字樓",
+      "district": "離島",
+      "area": "梅窩／銀礦灣",
+      "phone": "2984 8081",
+      "fax": "2984 8112",
+      "email": "",
+      "lat": 22.26559477,
+      "lng": 113.99665519,
+      "licenceNo": "H/4016",
+      "lastUpdate": "24/12/2025 08:41:20"
+    },
+    {
+      "objectId": 932,
+      "name": "碧海軒",
+      "nameEn": "BELLAGIO PET FRIENDLY RESORT",
+      "address": "南丫島榕樹灣洪聖爺灣泳灘26號",
+      "district": "離島",
+      "area": "南丫島",
+      "phone": "2982 1668",
+      "fax": "2982 0022",
+      "email": "booking@concertoinn.com.hk",
+      "lat": 22.2193798,
+      "lng": 114.11956348,
+      "licenceNo": "H/3537",
+      "lastUpdate": "24/12/2025 08:41:09"
+    },
+    {
+      "objectId": 940,
+      "name": "聯青社-青年會黃宜洲青年營",
+      "nameEn": "Y'S MEN - YMCA WONG YI CHAU YOUTH CAMP",
+      "address": "新界西貢黃宜洲75地段254約",
+      "district": "西貢",
+      "area": "西貢",
+      "phone": "2792 4516",
+      "fax": "2792 3085",
+      "email": "wyccamp@ymca.org.hk",
+      "lat": 22.38543254,
+      "lng": 114.31628467,
+      "licenceNo": "H/2185",
+      "lastUpdate": "24/12/2025 08:38:49"
+    },
+    {
+      "objectId": 955,
+      "name": "住得好長洲花園渡假屋",
+      "nameEn": "B & B GARDEN HOLIDAY FLAT (CHEUNG CHAU)",
+      "address": "長洲東灣路84號1-2字樓",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2986 9990",
+      "fax": "2986 9980",
+      "email": "info@ibnb.com.hk",
+      "lat": 22.20861238,
+      "lng": 114.03004848,
+      "licenceNo": "H/4051",
+      "lastUpdate": "24/12/2025 08:34:56"
+    },
+    {
+      "objectId": 971,
+      "name": "明愛愛暉營",
+      "nameEn": "CARITAS OI FAI CAMP",
+      "address": "長洲明暉路4號",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2981 0445",
+      "fax": "2981 8554",
+      "email": "",
+      "lat": 22.20638126,
+      "lng": 114.03556517,
+      "licenceNo": "H/2189",
+      "lastUpdate": "24/12/2025 08:28:05"
+    },
+    {
+      "objectId": 973,
+      "name": "太陽村莊",
+      "nameEn": "SOLAR VILLAS",
+      "address": "新界馬灣體育路5號屋地下及1字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "8201 1122",
+      "fax": "2907 1107",
+      "email": "info@solarvillas.com.hk",
+      "lat": 22.34870268,
+      "lng": 114.05772721,
+      "licenceNo": "H/4612",
+      "lastUpdate": "24/12/2025 08:27:19"
+    },
+    {
+      "objectId": 994,
+      "name": "銀景渡假中心",
+      "nameEn": "SILVERVIEW RESORT HOLIDAY",
+      "address": "大嶼山梅窩銀礦灣路8號銀景中心第17座1&2字樓",
+      "district": "離島",
+      "area": "梅窩／銀礦灣",
+      "phone": "2984 8081",
+      "fax": "2984 8112",
+      "email": "",
+      "lat": 22.26559477,
+      "lng": 113.99665519,
+      "licenceNo": "H/4012",
+      "lastUpdate": "24/12/2025 08:20:27"
+    },
+    {
+      "objectId": 997,
+      "name": "伸手助人協會樟木頭老人度假中心",
+      "nameEn": "HELPING HAND CHEUNG MUK TAU HOLIDAY CENTRE FOR THE ELDERLY",
+      "address": "新界西貢樟木頭北年華路",
+      "district": "西貢",
+      "area": "西貢",
+      "phone": "2640 8810",
+      "fax": "2640 7990",
+      "email": "holidaycentre@helpinghand.org.hk",
+      "lat": 22.43236404,
+      "lng": 114.25037874,
+      "licenceNo": "H/2801",
+      "lastUpdate": "24/12/2025 08:18:31"
+    },
+    {
+      "objectId": 1027,
+      "name": "優閒渡假屋",
+      "nameEn": "BALI HOLIDAY RESORT",
+      "address": "南丫島榕樹灣大街7號1字樓",
+      "district": "離島",
+      "area": "南丫島",
+      "phone": "2982 4580",
+      "fax": "2982 1044",
+      "email": "bali@netvigator.com",
+      "lat": 22.22710332,
+      "lng": 114.11123809,
+      "licenceNo": "H/3467",
+      "lastUpdate": "24/12/2025 08:10:01"
+    },
+    {
+      "objectId": 1034,
+      "name": "新輝渡假屋",
+      "nameEn": "SUN FAI RESORT HOUSE",
+      "address": "大嶼山塘福村149A號地下-2字樓",
+      "district": "離島",
+      "area": "塘福",
+      "phone": "2886 2891",
+      "fax": "2915 9592",
+      "email": "sunfaitrams@yahoo.com.hk",
+      "lat": 22.22780137,
+      "lng": 113.93041256,
+      "licenceNo": "H/3387",
+      "lastUpdate": "24/12/2025 08:07:35"
+    },
+    {
+      "objectId": 1046,
+      "name": "好好渡假屋",
+      "nameEn": "HO HO HOLIDAY RESORT",
+      "address": "大嶼山塘福村14號地下-2字樓",
+      "district": "離島",
+      "area": "塘福",
+      "phone": "9668 4787",
+      "fax": "",
+      "email": "",
+      "lat": 22.22866922,
+      "lng": 113.93280976,
+      "licenceNo": "H/2085",
+      "lastUpdate": "24/12/2025 08:05:08"
+    },
+    {
+      "objectId": 1067,
+      "name": "富記度假村",
+      "nameEn": "FU KEE HORIZON RESORT",
+      "address": "長洲長洲地段第1491號東堤小築第11座地下-2字樓E室、地下-2字樓F室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2981 0093",
+      "fax": "2981 0603",
+      "email": "ccfukee@gmail.com",
+      "lat": 22.21159349,
+      "lng": 114.02914535,
+      "licenceNo": "H/3822",
+      "lastUpdate": "23/12/2025 17:56:24"
+    },
+    {
+      "objectId": 1078,
+      "name": "大澳文物酒店",
+      "nameEn": "TAI O HERITAGE HOTEL",
+      "address": "大嶼山大澳石仔埗街舊大澳警署",
+      "district": "離島",
+      "area": "大澳",
+      "phone": "2985 8383",
+      "fax": "2985 8881",
+      "email": "info@taioheritagehotel.com",
+      "lat": 22.25319973,
+      "lng": 113.85349883,
+      "licenceNo": "H/4616",
+      "lastUpdate": "23/12/2025 17:53:36"
+    },
+    {
+      "objectId": 1084,
+      "name": "晴天旅舍",
+      "nameEn": "SUNBEAM HOSTEL",
+      "address": "長洲長洲地段1491號東堤小築7座1字樓B室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "9125 5095",
+      "fax": "",
+      "email": "",
+      "lat": 22.2123415,
+      "lng": 114.02895823,
+      "licenceNo": "H/6224",
+      "lastUpdate": "23/12/2025 17:51:25"
+    },
+    {
+      "objectId": 1099,
+      "name": "海景渡假屋",
+      "nameEn": "SEA VIEW RESORT",
+      "address": "長洲中學路2號海景樓地下",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "9271 5501",
+      "fax": "2512 2493",
+      "email": "",
+      "lat": 22.20535449,
+      "lng": 114.02680919,
+      "licenceNo": "H/4556",
+      "lastUpdate": "23/12/2025 17:45:18"
+    },
+    {
+      "objectId": 1137,
+      "name": "新輝渡假屋",
+      "nameEn": "SUN FAI RESORT HOUSE",
+      "address": "大嶼山塘福村148號地下-2字樓",
+      "district": "離島",
+      "area": "塘福",
+      "phone": "2886 2891",
+      "fax": "2915 9592",
+      "email": "sunfaitrans@yahoo.com.hk",
+      "lat": 22.22794047,
+      "lng": 113.93042977,
+      "licenceNo": "H/1943",
+      "lastUpdate": "23/12/2025 17:28:16"
+    },
+    {
+      "objectId": 1144,
+      "name": "太陽村莊",
+      "nameEn": "SOLAR VILLAS",
+      "address": "新界馬灣體育路3號屋地下至2字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "8201 1122",
+      "fax": "2907 1107",
+      "email": "info@solarvillas.com.hk",
+      "lat": 22.3487516,
+      "lng": 114.05793783,
+      "licenceNo": "H/5307",
+      "lastUpdate": "23/12/2025 17:25:31"
+    },
+    {
+      "objectId": 1149,
+      "name": "富記度假村",
+      "nameEn": "FU KEE HORIZON RESORT",
+      "address": "長洲長洲地段第1491號東堤小築13座1字樓C室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2981 0093",
+      "fax": "2981 0603",
+      "email": "ccfukee@gmail.com",
+      "lat": 22.21134793,
+      "lng": 114.02922514,
+      "licenceNo": "H/3328",
+      "lastUpdate": "23/12/2025 17:23:08"
+    },
+    {
+      "objectId": 1161,
+      "name": "LANTAU LODGE",
+      "nameEn": "LANTAU LODGE",
+      "address": "大嶼山水口村47A號2字樓",
+      "district": "離島",
+      "area": "水口",
+      "phone": "6113 2043",
+      "fax": "",
+      "email": "michael@ppc-hk.com",
+      "lat": 22.22217554,
+      "lng": 113.91496866,
+      "licenceNo": "H/6205",
+      "lastUpdate": "23/12/2025 16:24:12"
+    },
+    {
+      "objectId": 1192,
       "name": "海景渡假屋",
       "nameEn": "SEA VIEW HOLIDAY HOUSE",
       "address": "長洲長洲地段第1491號東堤小築13座地下C室、1字樓D室& 2字樓C&D室",
@@ -912,10 +1947,10 @@
       "lat": 22.21135065,
       "lng": 114.02923483,
       "licenceNo": "H/3017",
-      "lastUpdate": "2025-12-23 16:11:44"
+      "lastUpdate": "23/12/2025 16:11:44"
     },
     {
-      "objectId": 1172,
+      "objectId": 1193,
       "name": "海天渡假屋",
       "nameEn": "OCEAN SKY RESORT",
       "address": "長洲中興新街22號地下",
@@ -927,10 +1962,10 @@
       "lat": 22.20530728,
       "lng": 114.02722104,
       "licenceNo": "H/4928",
-      "lastUpdate": "2025-12-23 16:11:21"
+      "lastUpdate": "23/12/2025 16:11:21"
     },
     {
-      "objectId": 1227,
+      "objectId": 1220,
       "name": "銀景渡假中心",
       "nameEn": "SILVERVIEW RESORT HOLIDAY",
       "address": "大嶼山梅窩銀礦灣路8號銀景中心第20座1&2字樓",
@@ -942,10 +1977,25 @@
       "lat": 22.26559477,
       "lng": 113.99665519,
       "licenceNo": "H/3756",
-      "lastUpdate": "2025-12-23 15:46:33"
+      "lastUpdate": "23/12/2025 15:46:33"
     },
     {
-      "objectId": 1273,
+      "objectId": 1224,
+      "name": "南丫青年營",
+      "nameEn": "LAMMA YOUTH CAMP",
+      "address": "南丫島",
+      "district": "離島",
+      "area": "南丫島",
+      "phone": "2982 1929",
+      "fax": "2664 4776",
+      "email": "lyc@hkfyg.org.hk",
+      "lat": 22.21416924,
+      "lng": 114.12545853,
+      "licenceNo": "H/2187",
+      "lastUpdate": "23/12/2025 15:45:14"
+    },
+    {
+      "objectId": 1247,
       "name": "富記度假村",
       "nameEn": "FU KEE HORIZON RESORT",
       "address": "長洲長洲地段第1491號東堤小築第9座2字樓B室",
@@ -957,10 +2007,10 @@
       "lat": 22.21204308,
       "lng": 114.02898777,
       "licenceNo": "H/3264",
-      "lastUpdate": "2025-12-23 15:38:40"
+      "lastUpdate": "23/12/2025 15:38:40"
     },
     {
-      "objectId": 1274,
+      "objectId": 1248,
       "name": "偉記渡假屋",
       "nameEn": "WAI KEE RESORT HOUSE",
       "address": "長洲中興新街7號1字樓",
@@ -972,115 +2022,10 @@
       "lat": 22.20546739,
       "lng": 114.02751085,
       "licenceNo": "H/3400",
-      "lastUpdate": "2025-12-23 15:37:58"
+      "lastUpdate": "23/12/2025 15:37:58"
     },
     {
-      "objectId": 1289,
-      "name": "優閒渡假屋",
-      "nameEn": "BALI HOLIDAY RESORT",
-      "address": "南丫島榕樹灣大街7號2字樓",
-      "district": "離島",
-      "area": "南丫島",
-      "phone": "2982 4580",
-      "fax": "2982 1044",
-      "email": "bali@netvigator.com",
-      "lat": 22.22710332,
-      "lng": 114.11123906,
-      "licenceNo": "H/3183",
-      "lastUpdate": "2025-12-23 15:11:05"
-    },
-    {
-      "objectId": 1299,
-      "name": "富記度假村",
-      "nameEn": "FU KEE HORIZON RESORT",
-      "address": "長洲長洲地段第1491號東堤小築第9座地下C室及1字樓C室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "2981 0093",
-      "fax": "2981 0603",
-      "email": "ccfukee@gmail.com",
-      "lat": 22.21199522,
-      "lng": 114.02898685,
-      "licenceNo": "H/4382",
-      "lastUpdate": "2025-12-23 15:09:01"
-    },
-    {
-      "objectId": 1307,
-      "name": "德盛渡假屋",
-      "nameEn": "TAK SHING RESORT HOUSE",
-      "address": "長洲長洲地段第1491號 東堤小築12座2字樓F室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "9194 6710",
-      "fax": "",
-      "email": "cctakshing@gmail.com",
-      "lat": 22.21156238,
-      "lng": 114.02900895,
-      "licenceNo": "H/6126",
-      "lastUpdate": "2025-12-23 15:14:31"
-    },
-    {
-      "objectId": 1365,
-      "name": "富記度假村",
-      "nameEn": "FU KEE HORIZON RESORT",
-      "address": "長洲長洲地段第1491號東堤小築第11座地下A室&第9座地下D室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "2981 0093",
-      "fax": "2981 0603",
-      "email": "ccfukee@gmail.com",
-      "lat": 22.2117605,
-      "lng": 114.02907341,
-      "licenceNo": "H/1523",
-      "lastUpdate": "2025-12-23 14:53:11"
-    },
-    {
-      "objectId": 1449,
-      "name": "保良局賽馬會大棠渡假村",
-      "nameEn": "PO LEUNG KUK JOCKEY CLUB TAI TONG HOLIDAY CAMP",
-      "address": "新界元朗大棠山路31號",
-      "district": "元朗",
-      "area": "元朗",
-      "phone": "2478 1332",
-      "fax": "2442 3869",
-      "email": "tt@poleungkuk.org.hk",
-      "lat": 22.41156672,
-      "lng": 114.03115991,
-      "licenceNo": "H/2535",
-      "lastUpdate": "2025-12-23 14:37:39"
-    },
-    {
-      "objectId": 1464,
-      "name": "優閒渡假屋",
-      "nameEn": "BALI HOLIDAY RESORT",
-      "address": "南丫島榕樹灣大街8號1字樓",
-      "district": "離島",
-      "area": "南丫島",
-      "phone": "2982 4580",
-      "fax": "2982 1044",
-      "email": "bali@netvigator.com",
-      "lat": 22.22707537,
-      "lng": 114.11134383,
-      "licenceNo": "H/3702",
-      "lastUpdate": "2025-12-23 14:29:19"
-    },
-    {
-      "objectId": 1509,
-      "name": "芳姐可口渡假屋",
-      "nameEn": "FONG CHE HO HAU SUMMER HOUSE",
-      "address": "長洲長洲地段第1491號東堤小築12座1字樓D室",
-      "district": "離島",
-      "area": "長洲",
-      "phone": "",
-      "fax": "",
-      "email": "",
-      "lat": 22.21166109,
-      "lng": 114.02899302,
-      "licenceNo": "H/3731",
-      "lastUpdate": "2025-12-23 14:15:04"
-    },
-    {
-      "objectId": 1582,
+      "objectId": 1252,
       "name": "香港青年協會領袖學院營舍",
       "nameEn": "THE HKFYG LEADERSHIP INSTITUTE LODGE",
       "address": "新界粉嶺馬會道302號, Hostel Block, 地下(部份)，1字樓及天台",
@@ -1092,10 +2037,190 @@
       "lat": 22.49497112,
       "lng": 114.14006699,
       "licenceNo": "H/6461",
-      "lastUpdate": "2025-12-23 15:35:47"
+      "lastUpdate": "23/12/2025 15:35:47"
     },
     {
-      "objectId": 1731,
+      "objectId": 1261,
+      "name": "城市綠洲",
+      "nameEn": "CITY OASIS",
+      "address": "大嶼山東涌牛凹村 東涌仗量約份第1約地段第3071號1樓及2樓",
+      "district": "離島",
+      "area": "東涌",
+      "phone": "9657 0749",
+      "fax": "",
+      "email": "hkcityoasis@gmail.com",
+      "lat": 22.27662244,
+      "lng": 113.92713001,
+      "licenceNo": "H/5714",
+      "lastUpdate": "23/12/2025 15:15:06"
+    },
+    {
+      "objectId": 1262,
+      "name": "德盛渡假屋",
+      "nameEn": "TAK SHING RESORT HOUSE",
+      "address": "長洲長洲地段第1491號 東堤小築12座2字樓F室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "9194 6710",
+      "fax": "",
+      "email": "cctakshing@gmail.com",
+      "lat": 22.21156238,
+      "lng": 114.02900895,
+      "licenceNo": "H/6126",
+      "lastUpdate": "23/12/2025 15:14:31"
+    },
+    {
+      "objectId": 1263,
+      "name": "優閒渡假屋",
+      "nameEn": "BALI HOLIDAY RESORT",
+      "address": "南丫島榕樹灣大街7號2字樓",
+      "district": "離島",
+      "area": "南丫島",
+      "phone": "2982 4580",
+      "fax": "2982 1044",
+      "email": "bali@netvigator.com",
+      "lat": 22.22710332,
+      "lng": 114.11123906,
+      "licenceNo": "H/3183",
+      "lastUpdate": "23/12/2025 15:11:05"
+    },
+    {
+      "objectId": 1268,
+      "name": "富記度假村",
+      "nameEn": "FU KEE HORIZON RESORT",
+      "address": "長洲長洲地段第1491號東堤小築第9座地下C室及1字樓C室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2981 0093",
+      "fax": "2981 0603",
+      "email": "ccfukee@gmail.com",
+      "lat": 22.21199522,
+      "lng": 114.02898685,
+      "licenceNo": "H/4382",
+      "lastUpdate": "23/12/2025 15:09:01"
+    },
+    {
+      "objectId": 1276,
+      "name": "救世軍馬灣青年營",
+      "nameEn": "THE SALVATION ARMY MA WAN YOUTH CAMP",
+      "address": "新界馬灣島CLL W5023 Off Chun Hoi Road",
+      "district": "離島",
+      "area": "馬灣",
+      "phone": "2986 5244",
+      "fax": "2986 3787",
+      "email": "mwyc.yfc@hkm.salvationarmy.org",
+      "lat": 22.3488676,
+      "lng": 114.05484477,
+      "licenceNo": "H/2168",
+      "lastUpdate": "23/12/2025 15:05:46"
+    },
+    {
+      "objectId": 1291,
+      "name": "海悠居",
+      "nameEn": "TAI O INN, BY THE SEA",
+      "address": "大嶼山大澳石仔埗街2字樓B室 丈量約份302約地段第430號",
+      "district": "離島",
+      "area": "大澳",
+      "phone": "6024 9935",
+      "fax": "",
+      "email": "taioinn@gmail.com",
+      "lat": 22.25573799,
+      "lng": 113.85749388,
+      "licenceNo": "H/6689",
+      "lastUpdate": "23/12/2025 14:58:59"
+    },
+    {
+      "objectId": 1302,
+      "name": "富記度假村",
+      "nameEn": "FU KEE HORIZON RESORT",
+      "address": "長洲長洲地段第1491號東堤小築第11座地下A室&第9座地下D室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2981 0093",
+      "fax": "2981 0603",
+      "email": "ccfukee@gmail.com",
+      "lat": 22.2117605,
+      "lng": 114.02907341,
+      "licenceNo": "H/1523",
+      "lastUpdate": "23/12/2025 14:53:11"
+    },
+    {
+      "objectId": 1334,
+      "name": "保良局賽馬會大棠渡假村",
+      "nameEn": "PO LEUNG KUK JOCKEY CLUB TAI TONG HOLIDAY CAMP",
+      "address": "新界元朗大棠山路31號",
+      "district": "元朗",
+      "area": "元朗",
+      "phone": "2478 1332",
+      "fax": "2442 3869",
+      "email": "tt@poleungkuk.org.hk",
+      "lat": 22.41156672,
+      "lng": 114.03115991,
+      "licenceNo": "H/2535",
+      "lastUpdate": "23/12/2025 14:37:39"
+    },
+    {
+      "objectId": 1341,
+      "name": "優閒渡假屋",
+      "nameEn": "BALI HOLIDAY RESORT",
+      "address": "南丫島榕樹灣大街8號1字樓",
+      "district": "離島",
+      "area": "南丫島",
+      "phone": "2982 4580",
+      "fax": "2982 1044",
+      "email": "bali@netvigator.com",
+      "lat": 22.22707537,
+      "lng": 114.11134383,
+      "licenceNo": "H/3702",
+      "lastUpdate": "23/12/2025 14:29:19"
+    },
+    {
+      "objectId": 1366,
+      "name": "芳姐可口渡假屋",
+      "nameEn": "FONG CHE HO HAU SUMMER HOUSE",
+      "address": "長洲長洲地段第1491號東堤小築12座1字樓D室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "",
+      "fax": "",
+      "email": "",
+      "lat": 22.21166109,
+      "lng": 114.02899302,
+      "licenceNo": "H/3731",
+      "lastUpdate": "23/12/2025 14:15:04"
+    },
+    {
+      "objectId": 1424,
+      "name": "明愛明暉營",
+      "nameEn": "CARITAS MING FAI CAMP",
+      "address": "長洲明暉路5號",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2981 0445",
+      "fax": "2981 8554",
+      "email": "",
+      "lat": 22.20644754,
+      "lng": 114.03702661,
+      "licenceNo": "H/2190",
+      "lastUpdate": "23/12/2025 13:54:09"
+    },
+    {
+      "objectId": 1464,
+      "name": "太陽村莊",
+      "nameEn": "SOLAR VILLAS",
+      "address": "新界馬灣體育路7C號屋 地下至2字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "8201 1122",
+      "fax": "2907 1107",
+      "email": "info@solarvillas.com.hk",
+      "lat": 22.34883179,
+      "lng": 114.05768924,
+      "licenceNo": "H/6699",
+      "lastUpdate": "23/12/2025 13:41:26"
+    },
+    {
+      "objectId": 1482,
       "name": "富記度假村",
       "nameEn": "FU KEE HORIZON RESORT",
       "address": "長洲長洲地段第1491號東堤小築7座1字樓D室",
@@ -1107,10 +2232,10 @@
       "lat": 22.21224713,
       "lng": 114.02894197,
       "licenceNo": "H/3430",
-      "lastUpdate": "2025-12-23 12:41:30"
+      "lastUpdate": "23/12/2025 12:41:30"
     },
     {
-      "objectId": 1742,
+      "objectId": 1486,
       "name": "富記度假村",
       "nameEn": "FU KEE HORIZON RESORT",
       "address": "長洲長洲地段第1491號東堤小築11座1字樓H3室& 2字樓G&H室",
@@ -1122,25 +2247,25 @@
       "lat": 22.2114707,
       "lng": 114.02917555,
       "licenceNo": "H/3204",
-      "lastUpdate": "2025-12-23 12:40:45"
+      "lastUpdate": "23/12/2025 12:40:45"
     },
     {
-      "objectId": 1762,
-      "name": "芳姐可口渡假屋",
-      "nameEn": "FONG CHE HO HAU SUMMER HOUSE",
-      "address": "長洲長洲地段1491號東堤小築11座1字樓D室",
+      "objectId": 1499,
+      "name": "B & B PAK SHE LODGE",
+      "nameEn": "B & B PAK SHE LODGE",
+      "address": "長洲北社街10號2字樓",
       "district": "離島",
       "area": "長洲",
-      "phone": "2981 7170",
-      "fax": "",
-      "email": "brendafung182838@yahoo.com.hk",
-      "lat": 22.21162416,
-      "lng": 114.0291075,
-      "licenceNo": "H/5084",
-      "lastUpdate": "2025-12-23 12:33:29"
+      "phone": "2986 9990",
+      "fax": "2986 9980",
+      "email": "info@ibnb.com.hk",
+      "lat": 22.21193918,
+      "lng": 114.02794334,
+      "licenceNo": "H/6173",
+      "lastUpdate": "23/12/2025 12:37:29"
     },
     {
-      "objectId": 1782,
+      "objectId": 1500,
       "name": "海景渡假樂園",
       "nameEn": "SEAVIEW HOLIDAY RESORT",
       "address": "大嶼山梅窩東灣頭路11號1-3字樓",
@@ -1152,7 +2277,352 @@
       "lat": 22.27158506,
       "lng": 113.99937396,
       "licenceNo": "H/2900",
-      "lastUpdate": "2025-12-23 12:37:21"
+      "lastUpdate": "23/12/2025 12:37:21"
+    },
+    {
+      "objectId": 1516,
+      "name": "芳姐可口渡假屋",
+      "nameEn": "FONG CHE HO HAU SUMMER HOUSE",
+      "address": "長洲長洲地段1491號東堤小築11座1字樓D室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2981 7170",
+      "fax": "",
+      "email": "brendafung182838@yahoo.com.hk",
+      "lat": 22.21162416,
+      "lng": 114.0291075,
+      "licenceNo": "H/5084",
+      "lastUpdate": "23/12/2025 12:33:29"
+    },
+    {
+      "objectId": 1527,
+      "name": "藍浪小屋",
+      "nameEn": "BLUE WAVE COTTAGE",
+      "address": "長洲長洲地段第1491號 東堤小築1座地下D室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "9100 0902",
+      "fax": "",
+      "email": "",
+      "lat": 22.21342111,
+      "lng": 114.02893104,
+      "licenceNo": "H/6135",
+      "lastUpdate": "23/12/2025 12:30:40"
+    },
+    {
+      "objectId": 1529,
+      "name": "歸田園居",
+      "nameEn": "ESPACE ELASTIQUE",
+      "address": "大嶼山大澳吉慶街57號2字樓",
+      "district": "離島",
+      "area": "大澳",
+      "phone": "2985 7002",
+      "fax": "2985 7002",
+      "email": "info@espaceelastique.com.hk",
+      "lat": 22.25478943,
+      "lng": 113.86287643,
+      "licenceNo": "H/4266",
+      "lastUpdate": "23/12/2025 12:30:02"
+    },
+    {
+      "objectId": 1542,
+      "name": "荔枝窩客家生活體驗村--228C",
+      "nameEn": "HAKKA LIFE EXPERIENCE VILLAGE @ LAI CHI WO 228C",
+      "address": "新界沙頭角丈量約份145, 地段228s.A",
+      "district": "新界",
+      "area": "沙頭角／荔枝窩",
+      "phone": "2698 0455",
+      "fax": "",
+      "email": "hkcf2017@gmail.com",
+      "lat": 22.5262573,
+      "lng": 114.25883329,
+      "licenceNo": "H/6737",
+      "lastUpdate": "23/12/2025 12:25:05"
+    },
+    {
+      "objectId": 1558,
+      "name": "荔枝窩客家生活體驗村--285",
+      "nameEn": "HAKKA LIFE EXPERIENCE VILLAGE @ LAI CHI WO 285",
+      "address": "新界沙頭角 丈量約份145, 地段285",
+      "district": "新界",
+      "area": "沙頭角／荔枝窩",
+      "phone": "2698 0455",
+      "fax": "",
+      "email": "hkcf2017@gmail.com",
+      "lat": 22.52647157,
+      "lng": 114.25892412,
+      "licenceNo": "H/6777",
+      "lastUpdate": "23/12/2025 12:24:43"
+    },
+    {
+      "objectId": 1569,
+      "name": "太陽村莊",
+      "nameEn": "SOLAR VILLAS",
+      "address": "新界馬灣體育路 7號E屋地下至2字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "8201 1122",
+      "fax": "2907 1107",
+      "email": "info@solarvillas.com.hk",
+      "lat": 22.34884974,
+      "lng": 114.05771116,
+      "licenceNo": "H/6699",
+      "lastUpdate": "23/12/2025 12:24:28"
+    },
+    {
+      "objectId": 1574,
+      "name": "荔枝窩客家生活體驗村--228A",
+      "nameEn": "HAKKA LIFE EXPERIENCE VILLAGE @ LAI CHI WO 228A",
+      "address": "新界沙頭角丈量約份145, 地段228RP",
+      "district": "新界",
+      "area": "沙頭角／荔枝窩",
+      "phone": "2698 0455",
+      "fax": "",
+      "email": "hkcf2017@gmail.com",
+      "lat": 22.52624897,
+      "lng": 114.25881014,
+      "licenceNo": "H/6727",
+      "lastUpdate": "23/12/2025 12:24:23"
+    },
+    {
+      "objectId": 1575,
+      "name": "香港青年獎勵計劃賽馬會愛丁堡公爵訓練營",
+      "nameEn": "THE HONG KONG AWARD FOR YOUNG PEOPLE JOCKEY CLUB DUKE OF EDINBURGH TRAINING CAMP",
+      "address": "新界大埔林村坑下莆90號 2字樓(部份)",
+      "district": "大埔",
+      "area": "大埔",
+      "phone": "2627 2000",
+      "fax": "2627 2000",
+      "email": "campservice@ayp.org.hk",
+      "lat": 22.45805456,
+      "lng": 114.14184397,
+      "licenceNo": "H/6656",
+      "lastUpdate": "23/12/2025 12:24:22"
+    },
+    {
+      "objectId": 1630,
+      "name": "富記度假村",
+      "nameEn": "FU KEE HORIZON RESORT",
+      "address": "長洲長洲地段第1491號 東堤小築16座1字樓B室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "2981 0093",
+      "fax": "2981 0603",
+      "email": "ccfukee@gmail.com",
+      "lat": 22.2112249,
+      "lng": 114.02927717,
+      "licenceNo": "H/5484",
+      "lastUpdate": "23/12/2025 12:23:05"
+    },
+    {
+      "objectId": 1638,
+      "name": "荔枝窩客家生活體驗村--210-213",
+      "nameEn": "HAKKA LIFE EXPERIENCE VILLAGE @ LAI CHI WO 210-213",
+      "address": "新界沙頭角丈量約份145, 地段210-213",
+      "district": "新界",
+      "area": "沙頭角／荔枝窩",
+      "phone": "2698 0455",
+      "fax": "",
+      "email": "hkcf2017@gmail.com",
+      "lat": 22.52626437,
+      "lng": 114.25876884,
+      "licenceNo": "H/6717",
+      "lastUpdate": "23/12/2025 12:22:44"
+    },
+    {
+      "objectId": 1642,
+      "name": "輝煌渡假屋有限公司",
+      "nameEn": "SUN RISE HOLIDAY RESORT LIMITED",
+      "address": "南丫島榕樹灣大街15 號1字樓及2字樓",
+      "district": "離島",
+      "area": "南丫島",
+      "phone": "2982 2626",
+      "fax": "2982 0636",
+      "email": "",
+      "lat": 22.22690052,
+      "lng": 114.11149426,
+      "licenceNo": "H/6187",
+      "lastUpdate": "23/12/2025 12:22:36"
+    },
+    {
+      "objectId": 1646,
+      "name": "萬宜訓練營",
+      "nameEn": "HIGH ISLAND TRAINING CAMP",
+      "address": "新界西貢西貢萬宜路萬宜訓練營 1座,4-7座,11-12座及泵房",
+      "district": "西貢",
+      "area": "西貢",
+      "phone": "2792 6486",
+      "fax": "2792 8510",
+      "email": "achq@hkac.org",
+      "lat": 22.38291409,
+      "lng": 114.33363736,
+      "licenceNo": "H/6496",
+      "lastUpdate": "23/12/2025 12:22:29"
+    },
+    {
+      "objectId": 1652,
+      "name": "太陽村莊",
+      "nameEn": "SOLAR VILLAS",
+      "address": "新界馬灣體育路6號1-2字樓& 6A號1-2字樓",
+      "district": "荃灣",
+      "area": "馬灣",
+      "phone": "8201 1122",
+      "fax": "2907 1107",
+      "email": "info@solarvillas.com.hk",
+      "lat": 22.34881897,
+      "lng": 114.05761722,
+      "licenceNo": "H/6699",
+      "lastUpdate": "23/12/2025 12:22:13"
+    },
+    {
+      "objectId": 1670,
+      "name": "荔枝窩客家生活體驗村--2201 & 240 EXT THERETO",
+      "nameEn": "HAKKA LIFE EXPERIENCE VILLAGE @ LAI CHI WO 2201 & 240 EXT THERETO",
+      "address": "新界沙頭角 丈量約份145, 地段2201及240 Ext thereto",
+      "district": "新界",
+      "area": "沙頭角／荔枝窩",
+      "phone": "2698 0455",
+      "fax": "",
+      "email": "hkcf2017@gmail.com",
+      "lat": 22.52648702,
+      "lng": 114.2589389,
+      "licenceNo": "H/6747",
+      "lastUpdate": "23/12/2025 12:21:56"
+    },
+    {
+      "objectId": 1705,
+      "name": "香港青年協會賽馬會西貢戶外訓練營",
+      "nameEn": "HKFYG JOCKEY CLUB SAI KUNG OUTDOOR TRAINING CAMP",
+      "address": "新界西貢大網仔道短期租約第SX1557號",
+      "district": "西貢",
+      "area": "西貢",
+      "phone": "2792 2727",
+      "fax": "",
+      "email": "otc@hkfyg.org.hk",
+      "lat": 22.38765469,
+      "lng": 114.30264241,
+      "licenceNo": "H/5366",
+      "lastUpdate": "23/12/2025 12:21:13"
+    },
+    {
+      "objectId": 1724,
+      "name": "WAH KING HOLIDAY RESORT COMPANY",
+      "nameEn": "WAH KING HOLIDAY RESORT COMPANY",
+      "address": "長洲長洲地段第1491號東堤小築第5座地下C室",
+      "district": "離島",
+      "area": "長洲",
+      "phone": "",
+      "fax": "",
+      "email": "",
+      "lat": 22.21271938,
+      "lng": 114.02889461,
+      "licenceNo": "H/1455",
+      "lastUpdate": "23/12/2025 12:20:50"
+    },
+    {
+      "objectId": 1731,
+      "name": "靈風雅舍",
+      "nameEn": "INNSPIRED HERITAGE",
+      "address": "新界將軍澳寶琳南路158號",
+      "district": "西貢",
+      "area": "西貢",
+      "phone": "6250 5030",
+      "fax": "",
+      "email": "innspiredheritage@hohcs.org.hk",
+      "lat": 22.3095662,
+      "lng": 114.25219599,
+      "licenceNo": "H/6466",
+      "lastUpdate": "23/12/2025 12:20:40"
+    },
+    {
+      "objectId": 1755,
+      "name": "天青",
+      "nameEn": "RE.LAMMA",
+      "address": "南丫島洪聖爺8號丈量約份第4約地段第345號地下B室",
+      "district": "離島",
+      "area": "南丫島",
+      "phone": "5372 3712",
+      "fax": "",
+      "email": "",
+      "lat": 22.22021477,
+      "lng": 114.11948963,
+      "licenceNo": "H/6696",
+      "lastUpdate": "23/12/2025 12:20:00"
+    },
+    {
+      "objectId": 1759,
+      "name": "海悠居",
+      "nameEn": "TAI O INN, BY THE SEA",
+      "address": "大嶼山大澳石仔埗街B座地下大澳丈量約份302約地段第430號",
+      "district": "離島",
+      "area": "大澳",
+      "phone": "6024 9935",
+      "fax": "",
+      "email": "taioinn@gmail.com",
+      "lat": 22.25577781,
+      "lng": 113.85753294,
+      "licenceNo": "H/6689",
+      "lastUpdate": "23/12/2025 12:19:55"
+    },
+    {
+      "objectId": 1794,
+      "name": "香港遊樂場協會賽馬會銀礦灣營",
+      "nameEn": "HONG KONG PLAYGROUND ASSOCIATION JOCKEY CLUB SILVERMINE BAY CAMP",
+      "address": "大嶼山梅窩東灣頭30號A1座地下-1字樓,A2座地下-1字樓,B座地下-1字樓,C1座地下-1字樓,C2座地下-1字樓",
+      "district": "離島",
+      "area": "梅窩／銀礦灣",
+      "phone": "2984 7847",
+      "fax": "2984 7886",
+      "email": "camp@hkpa.hk",
+      "lat": 22.27276433,
+      "lng": 114.00263945,
+      "licenceNo": "H/6330",
+      "lastUpdate": "23/12/2025 12:19:26"
+    },
+    {
+      "objectId": 1795,
+      "name": "世外桃源",
+      "nameEn": "PARK NATURE HILLSIDE",
+      "address": "新界打鼓嶺丈量約份第80約地段第20號餘段, 23號, 24號, 25號, 28號及31號",
+      "district": "北區",
+      "area": "北區",
+      "phone": "9690 7171",
+      "fax": "",
+      "email": "parknaturehillside@gmail.com",
+      "lat": 22.55493095,
+      "lng": 114.15812186,
+      "licenceNo": "H/6756",
+      "lastUpdate": "23/12/2025 12:19:23"
+    },
+    {
+      "objectId": 1800,
+      "name": "BAYSHORE INN",
+      "nameEn": "BAYSHORE INN",
+      "address": "南丫島榕樹灣洪聖爺灣泳灘29號地下(部分), 1字樓, 2字樓",
+      "district": "離島",
+      "area": "南丫島",
+      "phone": "2982 1668",
+      "fax": "2982 0022",
+      "email": "booking@concertoinn.com.hk",
+      "lat": 22.21941561,
+      "lng": 114.12009449,
+      "licenceNo": "H/6124",
+      "lastUpdate": "23/12/2025 12:19:19"
+    },
+    {
+      "objectId": 1802,
+      "name": "保良局賽馬會北潭涌度假營",
+      "nameEn": "PO LEUNG KUK JOCKEY CLUB PAK TAM CHUNG HOLIDAY CAMP",
+      "address": "新界西貢約257, 地段 675",
+      "district": "西貢",
+      "area": "西貢",
+      "phone": "2792 4302",
+      "fax": "2792 0917",
+      "email": "ptc@poleungkuk.org.hk",
+      "lat": 22.39540009,
+      "lng": 114.32042425,
+      "licenceNo": "H/2215",
+      "lastUpdate": "23/12/2025 12:19:16"
     }
   ]
 }

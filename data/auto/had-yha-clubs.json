@@ -1,0 +1,92 @@
+{
+  "source": "https://portal.csdi.gov.hk/csdi-webpage/file-api?dataset_id=had_rcd_1639474881869_90085&format=geojson&layer_name=CLUB",
+  "fetchedAt": "2026-12-02T14:25:51.639Z",
+  "totalClubFeatures": 506,
+  "yhaMatchedCount": 7,
+  "clubs": [
+    {
+      "objectId": 99,
+      "certNo": "C/1021",
+      "name": "白普理賽馬會青年旅舍",
+      "nameEn": "BRADBURY JOCKEY CLUB YOUTH HOSTEL",
+      "address": "新界大埔大尾篤路66號",
+      "district": "大埔",
+      "phone": "2662 5123",
+      "lat": 22.4690525,
+      "lng": 114.23352078,
+      "lastUpdate": "24/12/2025 16:45:12"
+    },
+    {
+      "objectId": 107,
+      "certNo": "C/0238",
+      "name": "白沙澳青年旅舍",
+      "nameEn": "PAK SHA O YOUTH HOSTEL",
+      "address": "新界西貢北白沙澳290約",
+      "district": "西貢",
+      "phone": "2328 2327",
+      "lat": 22.45077347,
+      "lng": 114.32232857,
+      "lastUpdate": "24/12/2025 16:41:45"
+    },
+    {
+      "objectId": 108,
+      "certNo": "C/0237",
+      "name": "白普理堂",
+      "nameEn": "BRADBURY HALL",
+      "address": "新界西貢赤徑DD298 CLLT 18613 白普理堂",
+      "district": "西貢",
+      "phone": "2328 2458",
+      "lat": 22.42214401,
+      "lng": 114.35088137,
+      "lastUpdate": "24/12/2025 16:41:28"
+    },
+    {
+      "objectId": 118,
+      "certNo": "C/0234",
+      "name": "施樂園",
+      "nameEn": "SZE LOK YUEN",
+      "address": "新界荃灣大帽山GLL 9546",
+      "district": "荃灣",
+      "phone": "2488 8188",
+      "lat": 22.40582091,
+      "lng": 114.11843753,
+      "lastUpdate": "24/12/2025 16:36:03"
+    },
+    {
+      "objectId": 119,
+      "certNo": "C/1723",
+      "name": "香港賽馬會摩星嶺青年旅舍",
+      "nameEn": "JOCKEY CLUB MT. DAVIS YOUTH HOSTEL",
+      "address": "香港西區摩星嶺摩星嶺徑香港賽馬會摩星嶺青年旅舍C&D座1字樓及地下",
+      "district": "中西區",
+      "phone": "2817 5715",
+      "lat": 22.27727661,
+      "lng": 114.12215007,
+      "lastUpdate": "24/12/2025 16:35:59"
+    },
+    {
+      "objectId": 138,
+      "certNo": "C/0235",
+      "name": "賽馬會摩星嶺青年旅舍",
+      "nameEn": "JOCKEY CLUB MT. DAVIS YOUTH HOSTEL",
+      "address": "香港西區摩星嶺摩星嶺徑123號",
+      "district": "中西區",
+      "phone": "2817 5715",
+      "lat": 22.27727843,
+      "lng": 114.12219373,
+      "lastUpdate": "24/12/2025 16:35:52"
+    },
+    {
+      "objectId": 484,
+      "certNo": "C/0233",
+      "name": "YHA 昂坪戴維斯青年旅舍",
+      "nameEn": "YHA NGONG PING SG DAVIS YOUTH HOSTEL",
+      "address": "新界大嶼山丈量約份昂坪第240號",
+      "district": "離島",
+      "phone": "2985 5610",
+      "lat": 22.25490156,
+      "lng": 113.91032586,
+      "lastUpdate": "17/01/2022 15:22:14"
+    }
+  ]
+}
