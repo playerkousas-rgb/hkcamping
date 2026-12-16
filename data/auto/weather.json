@@ -1,20 +1,20 @@
 {
   "source": "香港天文台 open data (data.weather.gov.hk)",
-  "fetchedAt": "2026-12-16T07:44:26.109Z",
-  "hkoUpdateTime": "2026-12-16T11:30:00+08:00",
+  "fetchedAt": "2026-12-16T23:09:42.466Z",
+  "hkoUpdateTime": "2026-12-17T03:50:00+08:00",
   "activeWarnings": [],
   "forecast": [
     {
       "date": "20261217",
       "week": "星期四",
-      "weather": "大致多雲，有一兩陣雨。早上清涼。",
-      "minTemp": 16,
-      "maxTemp": 20,
+      "weather": "大致多雲，有一兩陣雨。",
+      "minTemp": 18,
+      "maxTemp": 21,
       "minRh": 70,
       "maxRh": 95,
       "icon": 62,
       "psr": "低",
-      "wind": "北至東北風4至5級。"
+      "wind": "東北風4至5級，離岸及高地間中6級。"
     },
     {
       "date": "20261218",
@@ -31,7 +31,7 @@
     {
       "date": "20261219",
       "week": "星期六",
-      "weather": "氣溫顯著下降。多雲，有幾陣雨。日間雨勢漸轉頻密。",
+      "weather": "多雲，有幾陣雨。日間氣溫顯著下降，雨勢漸轉頻密。",
       "minTemp": 13,
       "maxTemp": 20,
       "minRh": 75,
@@ -104,8 +104,8 @@
       "date": "20261225",
       "week": "星期五",
       "weather": "大致多雲。日間短暫時間有陽光。早上清涼。",
-      "minTemp": 16,
-      "maxTemp": 20,
+      "minTemp": 15,
+      "maxTemp": 19,
       "minRh": 65,
       "maxRh": 85,
       "icon": 52,
@@ -117,7 +117,7 @@
     {
       "date": "20261219",
       "week": "星期六",
-      "weather": "氣溫顯著下降。多雲，有幾陣雨。日間雨勢漸轉頻密。",
+      "weather": "多雲，有幾陣雨。日間氣溫顯著下降，雨勢漸轉頻密。",
       "minTemp": 13,
       "maxTemp": 20,
       "minRh": 75,
