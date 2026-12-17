@@ -1,12 +1,12 @@
 {
-  "fetchedAt": "2026-12-16T23:09:43.490Z",
+  "fetchedAt": "2026-12-17T20:40:37.157Z",
   "districtWeather": {
     "source": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=tc",
-    "updateTime": "2026-12-17T07:02:00+08:00",
-    "recordTime": "2026-12-17T07:00:00+08:00",
+    "updateTime": "2026-12-18T04:02:00+08:00",
+    "recordTime": "2026-12-18T04:00:00+08:00",
     "rainfallPeriod": {
-      "start": "2026-12-17T05:45:00+08:00",
-      "end": "2026-12-17T06:45:00+08:00"
+      "start": "2026-12-18T02:45:00+08:00",
+      "end": "2026-12-18T03:45:00+08:00"
     },
     "rainfall": [
       {
@@ -47,7 +47,7 @@
       },
       {
         "district": "荃灣",
-        "mm": 0
+        "mm": 1
       },
       {
         "district": "屯門",
@@ -85,47 +85,47 @@
     "temperature": [
       {
         "station": "京士柏",
-        "c": 19
-      },
-      {
-        "station": "香港天文台",
-        "c": 19
-      },
-      {
-        "station": "黃竹坑",
         "c": 20
       },
       {
-        "station": "打鼓嶺",
-        "c": 15
+        "station": "香港天文台",
+        "c": 20
       },
       {
-        "station": "流浮山",
+        "station": "黃竹坑",
+        "c": 21
+      },
+      {
+        "station": "打鼓嶺",
         "c": 16
       },
       {
+        "station": "流浮山",
+        "c": 18
+      },
+      {
         "station": "大埔",
-        "c": 17
+        "c": 20
       },
       {
         "station": "沙田",
-        "c": 18
+        "c": 20
       },
       {
         "station": "屯門",
-        "c": 17
-      },
-      {
-        "station": "將軍澳",
         "c": 18
       },
       {
-        "station": "西貢",
+        "station": "將軍澳",
         "c": 19
       },
       {
+        "station": "西貢",
+        "c": 20
+      },
+      {
         "station": "長洲",
-        "c": 19
+        "c": 21
       },
       {
         "station": "赤鱲角",
@@ -133,27 +133,27 @@
       },
       {
         "station": "青衣",
-        "c": 19
+        "c": 21
       },
       {
         "station": "石崗",
-        "c": 16
-      },
-      {
-        "station": "荃灣可觀",
         "c": 18
       },
       {
-        "station": "荃灣城門谷",
+        "station": "荃灣可觀",
         "c": 19
+      },
+      {
+        "station": "荃灣城門谷",
+        "c": 20
       },
       {
         "station": "香港公園",
-        "c": 19
+        "c": 20
       },
       {
         "station": "筲箕灣",
-        "c": 19
+        "c": 20
       },
       {
         "station": "九龍城",
@@ -161,52 +161,52 @@
       },
       {
         "station": "跑馬地",
-        "c": 20
+        "c": 21
       },
       {
         "station": "黃大仙",
-        "c": 19
+        "c": 20
       },
       {
         "station": "赤柱",
-        "c": 19
+        "c": 20
       },
       {
         "station": "觀塘",
-        "c": 18
+        "c": 19
       },
       {
         "station": "深水埗",
-        "c": 19
+        "c": 21
       },
       {
         "station": "啟德跑道公園",
-        "c": 19
+        "c": 21
       },
       {
         "station": "元朗公園",
-        "c": 16
+        "c": 18
       },
       {
         "station": "大美督",
-        "c": 17
+        "c": 19
       }
     ],
     "humidity": [
       {
         "station": "香港天文台",
-        "percent": 78
+        "percent": 91
       }
     ],
     "uv": [],
     "warningMessage": "",
     "icon": [
-      60
+      62
     ]
   },
   "tides": {
     "source": "https://data.weather.gov.hk/weatherAPI/opendata/opendata.php?dataType=HLT&station=<code>&year=<year>&month=<month>&rformat=json",
-    "fetchedAt": "2026-12-16T23:09:43.490Z",
+    "fetchedAt": "2026-12-17T20:40:37.157Z",
     "stations": {
       "QUB": {
         "name": "鰂魚涌",
