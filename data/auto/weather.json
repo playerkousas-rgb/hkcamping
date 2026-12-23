@@ -1,37 +1,25 @@
 {
   "source": "香港天文台 open data (data.weather.gov.hk)",
-  "fetchedAt": "2026-12-22T21:37:14.194Z",
-  "hkoUpdateTime": "2026-12-23T00:00:00+08:00",
+  "fetchedAt": "2026-12-23T21:26:06.101Z",
+  "hkoUpdateTime": "2026-12-24T01:50:00+08:00",
   "activeWarnings": [],
   "forecast": [
     {
-      "date": "20261223",
-      "week": "星期三",
-      "weather": "大致多雲，日間部分時間有陽光。",
-      "minTemp": 18,
-      "maxTemp": 23,
-      "minRh": 60,
-      "maxRh": 85,
-      "icon": 51,
-      "psr": "低",
-      "wind": "東至東北風4級，初時5級，離岸及高地間中6級。"
-    },
-    {
       "date": "20261224",
       "week": "星期四",
-      "weather": "大致多雲，日間部分時間有陽光。",
+      "weather": "早晚部分時間多雲，日間大致天晴。",
       "minTemp": 19,
       "maxTemp": 23,
       "minRh": 65,
-      "maxRh": 85,
+      "maxRh": 90,
       "icon": 51,
       "psr": "低",
-      "wind": "東至東北風4級。"
+      "wind": "東至東北風2至3級。"
     },
     {
       "date": "20261225",
       "week": "星期五",
-      "weather": "大致多雲，部分時間天色明朗。早晚有一兩陣微雨。稍後氣溫顯著下降。",
+      "weather": "大致多雲，部分時間天色明朗。早上有一兩陣微雨。稍後氣溫顯著下降。",
       "minTemp": 14,
       "maxTemp": 21,
       "minRh": 60,
@@ -43,10 +31,10 @@
     {
       "date": "20261226",
       "week": "星期六",
-      "weather": "早晚寒冷。初時有一兩陣微雨。漸轉天晴及乾燥。",
+      "weather": "早晚寒冷。初時有一兩陣微雨。漸轉天晴乾燥。",
       "minTemp": 12,
       "maxTemp": 16,
-      "minRh": 45,
+      "minRh": 40,
       "maxRh": 65,
       "icon": 93,
       "psr": "低",
@@ -59,22 +47,22 @@
       "minTemp": 10,
       "maxTemp": 16,
       "minRh": 35,
-      "maxRh": 60,
+      "maxRh": 55,
       "icon": 93,
       "psr": "低",
-      "wind": "北至東北風4至5級，初時高地間中6級。"
+      "wind": "北至東北風4至5級，初時離岸及高地間中6級。"
     },
     {
       "date": "20261228",
       "week": "星期一",
-      "weather": "大致多雲。早上相當清涼，日間短暫時間有陽光及乾燥。",
-      "minTemp": 13,
+      "weather": "初時天晴，天氣寒冷。日間乾燥。稍後漸轉多雲。",
+      "minTemp": 12,
       "maxTemp": 18,
       "minRh": 55,
       "maxRh": 75,
-      "icon": 52,
+      "icon": 93,
       "psr": "低",
-      "wind": "東北風4至5級。"
+      "wind": "東北風4級。"
     },
     {
       "date": "20261229",
@@ -91,36 +79,48 @@
     {
       "date": "20261230",
       "week": "星期三",
-      "weather": "大致多雲。初時有一兩陣微雨，日間短暫時間有陽光。",
-      "minTemp": 17,
+      "weather": "大致多雲。早晚有一兩陣微雨，日間部分時間天色明朗。",
+      "minTemp": 18,
+      "maxTemp": 21,
+      "minRh": 65,
+      "maxRh": 85,
+      "icon": 60,
+      "psr": "低",
+      "wind": "東至東北風4至5級。"
+    },
+    {
+      "date": "20261231",
+      "week": "星期四",
+      "weather": "大致多雲。初時有一兩陣微雨。日間短暫時間有陽光。晚上天氣轉涼。",
+      "minTemp": 16,
       "maxTemp": 21,
       "minRh": 60,
       "maxRh": 80,
       "icon": 52,
       "psr": "低",
-      "wind": "東北風4至5級。"
+      "wind": "北至東北風4至5級。"
     },
     {
-      "date": "20261231",
-      "week": "星期四",
-      "weather": "大致多雲。日間部分時間有陽光。",
-      "minTemp": 16,
-      "maxTemp": 21,
-      "minRh": 60,
-      "maxRh": 80,
-      "icon": 51,
+      "date": "20270101",
+      "week": "星期五",
+      "weather": "大致多雲。早上清涼。日間部分時間有陽光及乾燥。",
+      "minTemp": 15,
+      "maxTemp": 20,
+      "minRh": 55,
+      "maxRh": 75,
+      "icon": 92,
       "psr": "低",
-      "wind": "東北風4至5級。"
+      "wind": "北風4至5級。"
     }
   ],
   "weekendRainRisk": [
     {
       "date": "20261226",
       "week": "星期六",
-      "weather": "早晚寒冷。初時有一兩陣微雨。漸轉天晴及乾燥。",
+      "weather": "早晚寒冷。初時有一兩陣微雨。漸轉天晴乾燥。",
       "minTemp": 12,
       "maxTemp": 16,
-      "minRh": 45,
+      "minRh": 40,
       "maxRh": 65,
       "icon": 93,
       "psr": "低",
@@ -133,10 +133,10 @@
       "minTemp": 10,
       "maxTemp": 16,
       "minRh": 35,
-      "maxRh": 60,
+      "maxRh": 55,
       "icon": 93,
       "psr": "低",
-      "wind": "北至東北風4至5級，初時高地間中6級。"
+      "wind": "北至東北風4至5級，初時離岸及高地間中6級。"
     }
   ]
 }
