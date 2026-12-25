@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T21:23:01.480Z",
+  "fetchedAt": "2026-12-25T21:25:48.037Z",
   "source": "https://maps.weather.gov.hk/ocf/dat/<StationCode>.xml",
   "notes": "天文台自動分區天氣預報（ARWF）：多模型共識 + 本地觀測校正，每日更新兩次；電腦自動生成、未經人手修訂，可能同天文台正式預報唔同。PoP 只表示落雨機會，唔代表雨量／時間／持續時間。",
   "officialNotesUrl": "https://maps.weather.gov.hk/ocf/help_e.html",
@@ -10,31 +10,23 @@
       "name": "打鼓嶺",
       "lat": 22.529,
       "lng": 114.157,
-      "modelTime": 2026122400,
-      "lastModified": 20261225043212,
+      "modelTime": 2026122500,
+      "lastModified": 20261226043223,
       "daily": [
-        {
-          "date": "2026-12-25",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 60,
-          "max": 20.9,
-          "min": 10.9
-        },
         {
           "date": "2026-12-26",
           "rainPct": 5,
           "rainLabel": "< 10%",
-          "weather": 51,
-          "max": 14.7,
-          "min": 8.4
+          "weather": 50,
+          "max": 13.9,
+          "min": 7.5
         },
         {
           "date": "2026-12-27",
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 50,
-          "max": 14.8,
+          "max": 15,
           "min": 5
         },
         {
@@ -42,237 +34,245 @@
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 51,
-          "max": 17.1,
-          "min": 6.7
+          "max": 17.4,
+          "min": 6.4
         },
         {
           "date": "2026-12-29",
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 21.5,
-          "min": 12.2
+          "max": 21.3,
+          "min": 12.3
         },
         {
           "date": "2026-12-30",
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 22.4,
-          "min": 15.1
+          "max": 23,
+          "min": 15.5
         },
         {
           "date": "2026-12-31",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 51,
-          "max": 23.6,
-          "min": 14.6
+          "rainPct": 40,
+          "rainLabel": "40%",
+          "weather": 52,
+          "max": 24.5,
+          "min": 15.9
         },
         {
           "date": "2027-01-01",
           "rainPct": 20,
           "rainLabel": "20%",
           "weather": 52,
-          "max": 20.4,
-          "min": 12.4
+          "max": 20.8,
+          "min": 11.9
         },
         {
           "date": "2027-01-02",
-          "rainPct": 5,
-          "rainLabel": "< 10%",
+          "rainPct": 20,
+          "rainLabel": "20%",
           "weather": 51,
-          "max": 19.7,
-          "min": 10.8
+          "max": 19.2,
+          "min": 10
+        },
+        {
+          "date": "2027-01-03",
+          "rainPct": 20,
+          "rainLabel": "20%",
+          "weather": 50,
+          "max": 19.3,
+          "min": 9.5
         }
       ],
       "hourly": [
         {
-          "hour": "2026122508",
-          "temp": 16.9,
-          "rh": 80.1,
-          "wind": 8.3,
-          "weather": 60
-        },
-        {
-          "hour": "2026122514",
-          "temp": 17,
-          "rh": 64.5,
-          "wind": 14,
-          "weather": 60
-        },
-        {
-          "hour": "2026122520",
-          "temp": 12.7,
-          "rh": 65.3,
-          "wind": 13.7,
-          "weather": 60
-        },
-        {
           "hour": "2026122608",
-          "temp": 9.7,
-          "rh": 56.2,
-          "wind": 14,
-          "weather": 52
+          "temp": 10.2,
+          "rh": 51.3,
+          "wind": 14.8,
+          "weather": 60
         },
         {
           "hour": "2026122614",
-          "temp": 14.7,
-          "rh": 37.3,
-          "wind": 13.3,
-          "weather": 51
+          "temp": 13.9,
+          "rh": 37.1,
+          "wind": 13.7,
+          "weather": 50
         },
         {
           "hour": "2026122620",
-          "temp": 10.9,
-          "rh": 40.3,
+          "temp": 9.8,
+          "rh": 40.1,
           "wind": 12.2,
           "weather": 74
         },
         {
           "hour": "2026122708",
           "temp": 5.5,
-          "rh": 43.2,
-          "wind": 10.1,
+          "rh": 44.1,
+          "wind": 10.4,
           "weather": 50
         },
         {
           "hour": "2026122714",
-          "temp": 14.8,
-          "rh": 28.5,
+          "temp": 15,
+          "rh": 28,
           "wind": 9.7,
           "weather": 50
         },
         {
           "hour": "2026122720",
           "temp": 10.4,
-          "rh": 47.5,
-          "wind": 5,
+          "rh": 46.4,
+          "wind": 5.8,
           "weather": 74
         },
         {
           "hour": "2026122808",
-          "temp": 7.6,
-          "rh": 60.9,
-          "wind": 3.6,
+          "temp": 7.5,
+          "rh": 60.5,
+          "wind": 4,
           "weather": 50
         },
         {
           "hour": "2026122814",
-          "temp": 17.1,
-          "rh": 43.2,
+          "temp": 17.4,
+          "rh": 44.3,
           "wind": 6.8,
           "weather": 50
         },
         {
           "hour": "2026122820",
           "temp": 14.5,
-          "rh": 67,
-          "wind": 3.6,
-          "weather": 741
+          "rh": 69.3,
+          "wind": 4,
+          "weather": 742
         },
         {
           "hour": "2026122908",
           "temp": 13.1,
-          "rh": 71.7,
-          "wind": 4,
+          "rh": 75.2,
+          "wind": 4.3,
           "weather": 60
         },
         {
           "hour": "2026122914",
-          "temp": 21.5,
-          "rh": 55.3,
-          "wind": 7.6,
+          "temp": 21.3,
+          "rh": 59,
+          "wind": 7.9,
           "weather": 60
         },
         {
           "hour": "2026122920",
-          "temp": 17.1,
-          "rh": 77.1,
+          "temp": 17.2,
+          "rh": 78,
           "wind": 4,
           "weather": 60
         },
         {
           "hour": "2026123008",
-          "temp": 15.8,
-          "rh": 87.7,
-          "wind": 3.6,
+          "temp": 16.2,
+          "rh": 84,
+          "wind": 4,
           "weather": 60
         },
         {
           "hour": "2026123014",
-          "temp": 22.4,
-          "rh": 65.7,
-          "wind": 8.6,
+          "temp": 23,
+          "rh": 66.5,
+          "wind": 9,
           "weather": 60
         },
         {
           "hour": "2026123020",
-          "temp": 18.1,
-          "rh": 88.3,
-          "wind": 4.3,
+          "temp": 18.3,
+          "rh": 89.6,
+          "wind": 5.4,
           "weather": 60
         },
         {
           "hour": "2026123108",
-          "temp": 15.5,
-          "rh": 93.4,
-          "wind": 4.3,
-          "weather": 52
+          "temp": 17.7,
+          "rh": 97.4,
+          "wind": 2.9,
+          "weather": 60
         },
         {
           "hour": "2026123114",
-          "temp": 23.6,
-          "rh": 65.7,
-          "wind": 7.9,
-          "weather": 51
+          "temp": 24.5,
+          "rh": 70.3,
+          "wind": 7.6,
+          "weather": 52
         },
         {
           "hour": "2026123120",
-          "temp": 19,
-          "rh": 79.6,
-          "wind": 5,
-          "weather": 742
+          "temp": 20.1,
+          "rh": 88.4,
+          "wind": 4.3,
+          "weather": 741
         },
         {
           "hour": "2027010108",
-          "temp": 14.1,
-          "rh": 68,
-          "wind": 8.3,
+          "temp": 15.1,
+          "rh": 71,
+          "wind": 9.4,
           "weather": 52
         },
         {
           "hour": "2027010114",
-          "temp": 20.4,
-          "rh": 49.2,
-          "wind": 10.1,
-          "weather": 51
+          "temp": 20.8,
+          "rh": 48.3,
+          "wind": 10.8,
+          "weather": 52
         },
         {
           "hour": "2027010120",
-          "temp": 14.8,
-          "rh": 59.4,
-          "wind": 6.8,
+          "temp": 14.5,
+          "rh": 55.5,
+          "wind": 7.9,
           "weather": 741
         },
         {
           "hour": "2027010208",
-          "temp": 11.5,
+          "temp": 10.7,
           "rh": 59,
-          "wind": 6.8,
-          "weather": 51
+          "wind": 7.6,
+          "weather": 52
         },
         {
           "hour": "2027010214",
-          "temp": 19.7,
-          "rh": 40.9,
-          "wind": 9.7,
+          "temp": 19.2,
+          "rh": 42,
+          "wind": 10.1,
           "weather": 51
         },
         {
           "hour": "2027010220",
-          "temp": 14.3,
-          "rh": 61.8,
+          "temp": 14,
+          "rh": 54.3,
+          "wind": 7.6,
+          "weather": 752
+        },
+        {
+          "hour": "2027010308",
+          "temp": 10.1,
+          "rh": 58.2,
+          "wind": 7.2,
+          "weather": 50
+        },
+        {
+          "hour": "2027010314",
+          "temp": 19.3,
+          "rh": 38.1,
+          "wind": 10.1,
+          "weather": 50
+        },
+        {
+          "hour": "2027010320",
+          "temp": 14,
+          "rh": 61.4,
           "wind": 6.5,
           "weather": 75
         }
@@ -283,31 +283,23 @@
       "name": "大埔",
       "lat": 22.4482,
       "lng": 114.177,
-      "modelTime": 2026122400,
-      "lastModified": 20261225043212,
+      "modelTime": 2026122500,
+      "lastModified": 20261226043223,
       "daily": [
-        {
-          "date": "2026-12-25",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 60,
-          "max": 21.2,
-          "min": 12.2
-        },
         {
           "date": "2026-12-26",
           "rainPct": 5,
           "rainLabel": "< 10%",
-          "weather": 51,
-          "max": 15.1,
-          "min": 10
+          "weather": 50,
+          "max": 14.2,
+          "min": 9.1
         },
         {
           "date": "2026-12-27",
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 50,
-          "max": 15.1,
+          "max": 15.3,
           "min": 6.8
         },
         {
@@ -315,237 +307,245 @@
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 51,
-          "max": 17.2,
-          "min": 8.7
+          "max": 17.3,
+          "min": 8.5
         },
         {
           "date": "2026-12-29",
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 21.3,
-          "min": 13.6
+          "max": 21.1,
+          "min": 13.8
         },
         {
           "date": "2026-12-30",
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 22,
-          "min": 16.4
+          "max": 22.4,
+          "min": 16.9
         },
         {
           "date": "2026-12-31",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 51,
-          "max": 23.3,
-          "min": 15.9
+          "rainPct": 40,
+          "rainLabel": "40%",
+          "weather": 52,
+          "max": 23.9,
+          "min": 17.1
         },
         {
           "date": "2027-01-01",
           "rainPct": 20,
           "rainLabel": "20%",
           "weather": 52,
-          "max": 20.4,
-          "min": 13.9
+          "max": 20.7,
+          "min": 13.7
         },
         {
           "date": "2027-01-02",
-          "rainPct": 5,
-          "rainLabel": "< 10%",
+          "rainPct": 20,
+          "rainLabel": "20%",
+          "weather": 51,
+          "max": 19,
+          "min": 11.9
+        },
+        {
+          "date": "2027-01-03",
+          "rainPct": 20,
+          "rainLabel": "20%",
           "weather": 50,
-          "max": 19.6,
-          "min": 12.3
+          "max": 19.2,
+          "min": 11.1
         }
       ],
       "hourly": [
         {
-          "hour": "2026122508",
-          "temp": 17.4,
-          "rh": 77.5,
-          "wind": 13.3,
-          "weather": 60
-        },
-        {
-          "hour": "2026122514",
-          "temp": 16.9,
-          "rh": 67.5,
-          "wind": 15.8,
-          "weather": 60
-        },
-        {
-          "hour": "2026122520",
-          "temp": 13.5,
-          "rh": 61.5,
-          "wind": 15.8,
-          "weather": 60
-        },
-        {
           "hour": "2026122608",
-          "temp": 10.8,
-          "rh": 52.7,
-          "wind": 17.3,
-          "weather": 52
+          "temp": 11.2,
+          "rh": 50.7,
+          "wind": 12.2,
+          "weather": 60
         },
         {
           "hour": "2026122614",
-          "temp": 15.1,
+          "temp": 14.2,
           "rh": 43,
-          "wind": 15.1,
-          "weather": 51
+          "wind": 15.8,
+          "weather": 50
         },
         {
           "hour": "2026122620",
-          "temp": 12,
+          "temp": 11,
           "rh": 37.7,
-          "wind": 14,
+          "wind": 14.4,
           "weather": 74
         },
         {
           "hour": "2026122708",
-          "temp": 7,
-          "rh": 40,
+          "temp": 6.8,
+          "rh": 40.1,
           "wind": 12.6,
           "weather": 50
         },
         {
           "hour": "2026122714",
-          "temp": 15.1,
-          "rh": 33.5,
-          "wind": 10.4,
+          "temp": 15.3,
+          "rh": 33.1,
+          "wind": 10.8,
           "weather": 50
         },
         {
           "hour": "2026122720",
-          "temp": 11.8,
-          "rh": 43.8,
-          "wind": 5,
+          "temp": 11.7,
+          "rh": 42.9,
+          "wind": 6.1,
           "weather": 74
         },
         {
           "hour": "2026122808",
-          "temp": 9.4,
-          "rh": 55.9,
-          "wind": 6.1,
+          "temp": 9.5,
+          "rh": 55.7,
+          "wind": 5.8,
           "weather": 50
         },
         {
           "hour": "2026122814",
-          "temp": 17.2,
-          "rh": 48.1,
-          "wind": 7.9,
+          "temp": 17.3,
+          "rh": 50.2,
+          "wind": 8.6,
           "weather": 50
         },
         {
           "hour": "2026122820",
           "temp": 15.6,
-          "rh": 63.9,
-          "wind": 4,
-          "weather": 741
+          "rh": 66.9,
+          "wind": 4.7,
+          "weather": 742
         },
         {
           "hour": "2026122908",
-          "temp": 14.3,
-          "rh": 68.8,
+          "temp": 14.4,
+          "rh": 72.2,
           "wind": 6.5,
-          "weather": 60
+          "weather": 52
         },
         {
           "hour": "2026122914",
-          "temp": 21.3,
-          "rh": 59.4,
+          "temp": 21.1,
+          "rh": 64,
           "wind": 9,
           "weather": 60
         },
         {
           "hour": "2026122920",
-          "temp": 18.1,
-          "rh": 74.6,
+          "temp": 18.2,
+          "rh": 75.3,
           "wind": 4.7,
           "weather": 60
         },
         {
           "hour": "2026123008",
-          "temp": 16.9,
-          "rh": 84.6,
+          "temp": 17.3,
+          "rh": 81.9,
           "wind": 6.5,
           "weather": 60
         },
         {
           "hour": "2026123014",
-          "temp": 22,
-          "rh": 69.8,
-          "wind": 9.7,
+          "temp": 22.4,
+          "rh": 72.1,
+          "wind": 10.4,
           "weather": 60
         },
         {
           "hour": "2026123020",
-          "temp": 18.9,
-          "rh": 85.4,
-          "wind": 5,
+          "temp": 19.2,
+          "rh": 86.9,
+          "wind": 5.8,
           "weather": 60
         },
         {
           "hour": "2026123108",
-          "temp": 16.6,
-          "rh": 91.3,
-          "wind": 6.8,
-          "weather": 52
+          "temp": 17.7,
+          "rh": 95.3,
+          "wind": 5,
+          "weather": 60
         },
         {
           "hour": "2026123114",
-          "temp": 23.3,
-          "rh": 69.2,
-          "wind": 9.7,
-          "weather": 51
-        },
-        {
-          "hour": "2026123120",
-          "temp": 19.8,
-          "rh": 76.1,
-          "wind": 5.4,
-          "weather": 742
-        },
-        {
-          "hour": "2027010108",
-          "temp": 14.3,
-          "rh": 64.5,
-          "wind": 10.8,
+          "temp": 23.9,
+          "rh": 74.1,
+          "wind": 9,
           "weather": 52
         },
         {
-          "hour": "2027010114",
-          "temp": 20.4,
-          "rh": 53.2,
+          "hour": "2026123120",
+          "temp": 20.8,
+          "rh": 85.9,
+          "wind": 4.3,
+          "weather": 741
+        },
+        {
+          "hour": "2027010108",
+          "temp": 16.2,
+          "rh": 68.5,
           "wind": 11.5,
-          "weather": 51
+          "weather": 60
+        },
+        {
+          "hour": "2027010114",
+          "temp": 20.7,
+          "rh": 54.4,
+          "wind": 12.2,
+          "weather": 52
         },
         {
           "hour": "2027010120",
-          "temp": 16.1,
-          "rh": 55.7,
-          "wind": 7.6,
+          "temp": 15.8,
+          "rh": 52,
+          "wind": 9,
           "weather": 741
         },
         {
           "hour": "2027010208",
-          "temp": 12.8,
-          "rh": 56,
-          "wind": 9.4,
-          "weather": 51
+          "temp": 12.3,
+          "rh": 55.3,
+          "wind": 10.1,
+          "weather": 52
         },
         {
           "hour": "2027010214",
-          "temp": 19.6,
-          "rh": 44.7,
-          "wind": 11.2,
-          "weather": 50
+          "temp": 19,
+          "rh": 47.3,
+          "wind": 11.5,
+          "weather": 51
         },
         {
           "hour": "2027010220",
-          "temp": 15.5,
-          "rh": 58.6,
+          "temp": 15.1,
+          "rh": 51,
+          "wind": 8.3,
+          "weather": 752
+        },
+        {
+          "hour": "2027010308",
+          "temp": 11.6,
+          "rh": 55,
+          "wind": 9.4,
+          "weather": 50
+        },
+        {
+          "hour": "2027010314",
+          "temp": 19.2,
+          "rh": 42.8,
+          "wind": 11.5,
+          "weather": 50
+        },
+        {
+          "hour": "2027010320",
+          "temp": 15.1,
+          "rh": 58.5,
           "wind": 7.2,
           "weather": 75
         }
@@ -556,31 +556,23 @@
       "name": "西貢",
       "lat": 22.436,
       "lng": 114.085,
-      "modelTime": 2026122400,
-      "lastModified": 20261225043212,
+      "modelTime": 2026122500,
+      "lastModified": 20261226043223,
       "daily": [
-        {
-          "date": "2026-12-25",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 60,
-          "max": 20.6,
-          "min": 11.9
-        },
         {
           "date": "2026-12-26",
           "rainPct": 5,
           "rainLabel": "< 10%",
-          "weather": 51,
-          "max": 15.2,
-          "min": 9.7
+          "weather": 50,
+          "max": 14.3,
+          "min": 8.7
         },
         {
           "date": "2026-12-27",
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 50,
-          "max": 15.2,
+          "max": 15.3,
           "min": 6.4
         },
         {
@@ -588,238 +580,246 @@
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 51,
-          "max": 17.6,
-          "min": 8.4
+          "max": 17.8,
+          "min": 8.2
         },
         {
           "date": "2026-12-29",
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 21.9,
+          "max": 21.7,
           "min": 13.3
         },
         {
           "date": "2026-12-30",
-          "rainPct": 20,
-          "rainLabel": "20%",
+          "rainPct": 40,
+          "rainLabel": "40%",
           "weather": 60,
-          "max": 23,
-          "min": 16.1
+          "max": 23.5,
+          "min": 16.5
         },
         {
           "date": "2026-12-31",
           "rainPct": 20,
           "rainLabel": "20%",
-          "weather": 51,
-          "max": 24.2,
-          "min": 15.7
+          "weather": 52,
+          "max": 24.8,
+          "min": 16.8
         },
         {
           "date": "2027-01-01",
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 52,
-          "max": 21.1,
-          "min": 13.5
+          "max": 21.4,
+          "min": 13.2
         },
         {
           "date": "2027-01-02",
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 51,
-          "max": 20.1,
-          "min": 12
+          "max": 19.3,
+          "min": 11.3
+        },
+        {
+          "date": "2027-01-03",
+          "rainPct": 5,
+          "rainLabel": "< 10%",
+          "weather": 50,
+          "max": 19.4,
+          "min": 10.6
         }
       ],
       "hourly": [
         {
-          "hour": "2026122508",
-          "temp": 17.1,
-          "rh": 82.5,
-          "wind": 11.2,
-          "weather": 60
-        },
-        {
-          "hour": "2026122514",
-          "temp": 17.7,
-          "rh": 65.6,
-          "wind": 17.3,
-          "weather": 60
-        },
-        {
-          "hour": "2026122520",
-          "temp": 13.7,
-          "rh": 66,
-          "wind": 16.6,
-          "weather": 60
-        },
-        {
           "hour": "2026122608",
-          "temp": 10.5,
-          "rh": 55.8,
-          "wind": 18,
+          "temp": 10.9,
+          "rh": 51.4,
+          "wind": 19.1,
           "weather": 52
         },
         {
           "hour": "2026122614",
-          "temp": 15.2,
-          "rh": 38.9,
-          "wind": 16.2,
+          "temp": 14.3,
+          "rh": 38.3,
+          "wind": 16.6,
           "weather": 50
         },
         {
           "hour": "2026122620",
-          "temp": 12,
-          "rh": 41,
-          "wind": 14.8,
+          "temp": 10.9,
+          "rh": 40.6,
+          "wind": 15.1,
           "weather": 74
         },
         {
           "hour": "2026122708",
           "temp": 6.7,
           "rh": 42.7,
-          "wind": 13.3,
+          "wind": 13,
           "weather": 50
         },
         {
           "hour": "2026122714",
-          "temp": 15.2,
-          "rh": 30.4,
+          "temp": 15.3,
+          "rh": 30,
           "wind": 11.5,
           "weather": 50
         },
         {
           "hour": "2026122720",
-          "temp": 11.5,
-          "rh": 47.2,
-          "wind": 6.8,
+          "temp": 11.6,
+          "rh": 46.7,
+          "wind": 7.2,
           "weather": 74
         },
         {
           "hour": "2026122808",
           "temp": 9.1,
-          "rh": 58.5,
-          "wind": 5,
+          "rh": 58.3,
+          "wind": 4.7,
           "weather": 50
         },
         {
           "hour": "2026122814",
-          "temp": 17.6,
-          "rh": 45.2,
+          "temp": 17.8,
+          "rh": 46.7,
           "wind": 8.3,
           "weather": 50
         },
         {
           "hour": "2026122820",
-          "temp": 15.5,
-          "rh": 64.8,
-          "wind": 4.7,
-          "weather": 741
+          "temp": 15.4,
+          "rh": 67.4,
+          "wind": 5.4,
+          "weather": 742
         },
         {
           "hour": "2026122908",
           "temp": 14,
-          "rh": 70.6,
+          "rh": 74.8,
           "wind": 4.7,
           "weather": 60
         },
         {
           "hour": "2026122914",
-          "temp": 21.9,
-          "rh": 56.9,
+          "temp": 21.7,
+          "rh": 60.8,
           "wind": 9.4,
           "weather": 60
         },
         {
           "hour": "2026122920",
-          "temp": 18,
-          "rh": 75.4,
+          "temp": 18.1,
+          "rh": 76.2,
           "wind": 5,
           "weather": 60
         },
         {
           "hour": "2026123008",
-          "temp": 16.6,
-          "rh": 87.3,
-          "wind": 4.7,
+          "temp": 17,
+          "rh": 84.5,
+          "wind": 4,
           "weather": 60
         },
         {
           "hour": "2026123014",
-          "temp": 23,
-          "rh": 67.6,
-          "wind": 10.1,
-          "weather": 60
-        },
-        {
-          "hour": "2026123020",
-          "temp": 18.9,
-          "rh": 85.9,
-          "wind": 5.8,
-          "weather": 741
-        },
-        {
-          "hour": "2026123108",
-          "temp": 16.4,
-          "rh": 93.2,
-          "wind": 5,
-          "weather": 52
-        },
-        {
-          "hour": "2026123114",
-          "temp": 24.2,
-          "rh": 67,
-          "wind": 9.7,
-          "weather": 51
-        },
-        {
-          "hour": "2026123120",
-          "temp": 19.9,
-          "rh": 77.4,
-          "wind": 6.1,
-          "weather": 742
-        },
-        {
-          "hour": "2027010108",
-          "temp": 13.5,
-          "rh": 67.9,
+          "temp": 23.5,
+          "rh": 68.4,
           "wind": 10.4,
           "weather": 52
         },
         {
-          "hour": "2027010114",
-          "temp": 21.1,
-          "rh": 50.9,
-          "wind": 12.2,
-          "weather": 51
+          "hour": "2026123020",
+          "temp": 19.2,
+          "rh": 86.9,
+          "wind": 6.5,
+          "weather": 60
         },
         {
-          "hour": "2027010120",
-          "temp": 16,
-          "rh": 58,
-          "wind": 8.6,
-          "weather": 741
+          "hour": "2026123108",
+          "temp": 17.4,
+          "rh": 97.9,
+          "wind": 3.6,
+          "weather": 60
         },
         {
-          "hour": "2027010208",
-          "temp": 12.5,
-          "rh": 58.8,
+          "hour": "2026123114",
+          "temp": 24.8,
+          "rh": 73.1,
           "wind": 9,
           "weather": 52
         },
         {
+          "hour": "2026123120",
+          "temp": 20.9,
+          "rh": 85.8,
+          "wind": 4.7,
+          "weather": 741
+        },
+        {
+          "hour": "2027010108",
+          "temp": 15.9,
+          "rh": 69.5,
+          "wind": 11.2,
+          "weather": 52
+        },
+        {
+          "hour": "2027010114",
+          "temp": 20.9,
+          "rh": 49.6,
+          "wind": 12.6,
+          "weather": 52
+        },
+        {
+          "hour": "2027010120",
+          "temp": 15.6,
+          "rh": 53.6,
+          "wind": 9.7,
+          "weather": 741
+        },
+        {
+          "hour": "2027010208",
+          "temp": 11.8,
+          "rh": 58.8,
+          "wind": 9.4,
+          "weather": 52
+        },
+        {
           "hour": "2027010214",
-          "temp": 20.1,
-          "rh": 42.5,
+          "temp": 19.3,
+          "rh": 43.6,
           "wind": 11.9,
           "weather": 51
         },
         {
           "hour": "2027010220",
-          "temp": 15.4,
-          "rh": 60.1,
-          "wind": 7.9,
+          "temp": 15,
+          "rh": 52.2,
+          "wind": 9.7,
+          "weather": 752
+        },
+        {
+          "hour": "2027010308",
+          "temp": 11.1,
+          "rh": 57.9,
+          "wind": 9,
+          "weather": 50
+        },
+        {
+          "hour": "2027010314",
+          "temp": 19.4,
+          "rh": 39.7,
+          "wind": 11.9,
+          "weather": 50
+        },
+        {
+          "hour": "2027010320",
+          "temp": 15,
+          "rh": 58.5,
+          "wind": 8.3,
           "weather": 75
         }
       ]
@@ -829,269 +829,269 @@
       "name": "沙田",
       "lat": 22.403,
       "lng": 114.21,
-      "modelTime": 2026122400,
-      "lastModified": 20261225043212,
+      "modelTime": 2026122500,
+      "lastModified": 20261226043223,
       "daily": [
-        {
-          "date": "2026-12-25",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 60,
-          "max": 21.5,
-          "min": 12.7
-        },
         {
           "date": "2026-12-26",
           "rainPct": 5,
           "rainLabel": "< 10%",
-          "weather": 51,
-          "max": 14.8,
-          "min": 10.5
+          "weather": 50,
+          "max": 14,
+          "min": 9.5
         },
         {
           "date": "2026-12-27",
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 50,
-          "max": 15,
+          "max": 15.1,
           "min": 7.3
         },
         {
           "date": "2026-12-28",
-          "rainPct": 20,
-          "rainLabel": "20%",
+          "rainPct": 5,
+          "rainLabel": "< 10%",
           "weather": 51,
-          "max": 17,
-          "min": 9.6
+          "max": 17.2,
+          "min": 9.4
         },
         {
           "date": "2026-12-29",
           "rainPct": 60,
           "rainLabel": "60%",
           "weather": 60,
-          "max": 21.3,
-          "min": 14.3
+          "max": 21.1,
+          "min": 14.4
         },
         {
           "date": "2026-12-30",
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 21.9,
-          "min": 17
+          "max": 22.4,
+          "min": 17.5
         },
         {
           "date": "2026-12-31",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 51,
-          "max": 23.4,
-          "min": 16.4
+          "rainPct": 40,
+          "rainLabel": "40%",
+          "weather": 52,
+          "max": 24,
+          "min": 17.5
         },
         {
           "date": "2027-01-01",
           "rainPct": 20,
           "rainLabel": "20%",
           "weather": 52,
-          "max": 20.5,
-          "min": 14.3
+          "max": 20.8,
+          "min": 13.9
         },
         {
           "date": "2027-01-02",
           "rainPct": 20,
           "rainLabel": "20%",
+          "weather": 51,
+          "max": 19,
+          "min": 12.2
+        },
+        {
+          "date": "2027-01-03",
+          "rainPct": 20,
+          "rainLabel": "20%",
           "weather": 50,
-          "max": 19.6,
-          "min": 12.9
+          "max": 19.1,
+          "min": 11.5
         }
       ],
       "hourly": [
         {
-          "hour": "2026122508",
-          "temp": 17.9,
-          "rh": 76.1,
-          "wind": 10.1,
-          "weather": 60
-        },
-        {
-          "hour": "2026122514",
-          "temp": 17,
-          "rh": 66.8,
-          "wind": 11.2,
-          "weather": 60
-        },
-        {
-          "hour": "2026122520",
-          "temp": 13.8,
-          "rh": 64.4,
-          "wind": 11.2,
-          "weather": 60
-        },
-        {
           "hour": "2026122608",
-          "temp": 11.3,
-          "rh": 55,
+          "temp": 11.6,
+          "rh": 54.3,
           "wind": 11.5,
-          "weather": 52
+          "weather": 60
         },
         {
           "hour": "2026122614",
-          "temp": 14.7,
-          "rh": 43.2,
-          "wind": 10.8,
-          "weather": 51
+          "temp": 13.9,
+          "rh": 43.1,
+          "wind": 11.2,
+          "weather": 50
         },
         {
           "hour": "2026122620",
-          "temp": 12.3,
-          "rh": 42.1,
-          "wind": 9.7,
+          "temp": 11.2,
+          "rh": 41.8,
+          "wind": 10.1,
           "weather": 74
         },
         {
           "hour": "2026122708",
           "temp": 7.3,
-          "rh": 42.7,
-          "wind": 8.3,
+          "rh": 42.9,
+          "wind": 8.6,
           "weather": 50
         },
         {
           "hour": "2026122714",
-          "temp": 14.4,
-          "rh": 33.6,
-          "wind": 7.6,
+          "temp": 14.8,
+          "rh": 33.1,
+          "wind": 7.9,
           "weather": 50
         },
         {
           "hour": "2026122720",
           "temp": 12,
-          "rh": 47.5,
-          "wind": 4.3,
+          "rh": 46.5,
+          "wind": 4.7,
           "weather": 74
         },
         {
           "hour": "2026122808",
           "temp": 10.4,
-          "rh": 56.7,
+          "rh": 57.1,
           "wind": 3.6,
           "weather": 50
         },
         {
           "hour": "2026122814",
-          "temp": 16.9,
-          "rh": 48.7,
-          "wind": 5.8,
+          "temp": 17,
+          "rh": 50.8,
+          "wind": 6.1,
           "weather": 50
         },
         {
           "hour": "2026122820",
           "temp": 15.9,
-          "rh": 66.3,
-          "wind": 3.2,
-          "weather": 741
+          "rh": 69.5,
+          "wind": 3.6,
+          "weather": 742
         },
         {
           "hour": "2026122908",
           "temp": 14.8,
-          "rh": 69.6,
+          "rh": 72.6,
           "wind": 4,
-          "weather": 60
+          "weather": 52
         },
         {
           "hour": "2026122914",
-          "temp": 20.9,
-          "rh": 59.8,
-          "wind": 6.1,
+          "temp": 20.6,
+          "rh": 63.8,
+          "wind": 6.8,
           "weather": 60
         },
         {
           "hour": "2026122920",
-          "temp": 18.3,
-          "rh": 75.9,
+          "temp": 18.4,
+          "rh": 75.7,
           "wind": 3.6,
           "weather": 60
         },
         {
           "hour": "2026123008",
-          "temp": 17.4,
-          "rh": 83.6,
+          "temp": 17.8,
+          "rh": 81.8,
           "wind": 4.3,
           "weather": 60
         },
         {
           "hour": "2026123014",
-          "temp": 21.7,
-          "rh": 70.4,
-          "wind": 7.2,
+          "temp": 22,
+          "rh": 72.6,
+          "wind": 7.6,
           "weather": 60
         },
         {
           "hour": "2026123020",
-          "temp": 19.1,
-          "rh": 85.8,
-          "wind": 3.6,
+          "temp": 19.4,
+          "rh": 86.7,
+          "wind": 4,
           "weather": 60
         },
         {
           "hour": "2026123108",
-          "temp": 17,
-          "rh": 89.9,
-          "wind": 4.3,
-          "weather": 52
+          "temp": 19,
+          "rh": 93.8,
+          "wind": 3.2,
+          "weather": 60
         },
         {
           "hour": "2026123114",
-          "temp": 23,
-          "rh": 68.4,
+          "temp": 23.7,
+          "rh": 73.6,
           "wind": 6.1,
-          "weather": 51
-        },
-        {
-          "hour": "2026123120",
-          "temp": 20,
-          "rh": 76.1,
-          "wind": 3.6,
-          "weather": 742
-        },
-        {
-          "hour": "2027010108",
-          "temp": 15.6,
-          "rh": 65.5,
-          "wind": 7.2,
           "weather": 52
         },
         {
+          "hour": "2026123120",
+          "temp": 20.9,
+          "rh": 84.8,
+          "wind": 3.2,
+          "weather": 741
+        },
+        {
+          "hour": "2027010108",
+          "temp": 16.7,
+          "rh": 67.7,
+          "wind": 7.9,
+          "weather": 60
+        },
+        {
           "hour": "2027010114",
-          "temp": 20.5,
-          "rh": 52.6,
-          "wind": 8.3,
-          "weather": 51
+          "temp": 20.8,
+          "rh": 52.9,
+          "wind": 9,
+          "weather": 52
         },
         {
           "hour": "2027010120",
-          "temp": 16.2,
-          "rh": 58,
-          "wind": 5.8,
+          "temp": 16.1,
+          "rh": 54.7,
+          "wind": 6.5,
           "weather": 741
         },
         {
           "hour": "2027010208",
-          "temp": 13.2,
-          "rh": 56.5,
-          "wind": 6.1,
-          "weather": 51
+          "temp": 12.6,
+          "rh": 57.4,
+          "wind": 6.5,
+          "weather": 52
         },
         {
           "hour": "2027010214",
-          "temp": 19.6,
-          "rh": 44.4,
-          "wind": 7.9,
-          "weather": 50
+          "temp": 18.6,
+          "rh": 46.5,
+          "wind": 8.3,
+          "weather": 51
         },
         {
           "hour": "2027010220",
-          "temp": 15.7,
-          "rh": 61.6,
+          "temp": 15.2,
+          "rh": 53.9,
+          "wind": 6.1,
+          "weather": 752
+        },
+        {
+          "hour": "2027010308",
+          "temp": 11.9,
+          "rh": 55.7,
+          "wind": 6.5,
+          "weather": 50
+        },
+        {
+          "hour": "2027010314",
+          "temp": 18.8,
+          "rh": 42.2,
+          "wind": 8.3,
+          "weather": 50
+        },
+        {
+          "hour": "2027010320",
+          "temp": 15.3,
+          "rh": 61.3,
           "wind": 5.4,
           "weather": 75
         }
@@ -1102,31 +1102,23 @@
       "name": "荃灣",
       "lat": 22.3836,
       "lng": 114.108,
-      "modelTime": 2026122400,
-      "lastModified": 20261225043212,
+      "modelTime": 2026122500,
+      "lastModified": 20261226043223,
       "daily": [
-        {
-          "date": "2026-12-25",
-          "rainPct": null,
-          "rainLabel": null,
-          "weather": null,
-          "max": 19.3,
-          "min": 11.7
-        },
         {
           "date": "2026-12-26",
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 14.9,
-          "min": 9.5
+          "max": 14,
+          "min": 8.5
         },
         {
           "date": "2026-12-27",
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 14.9,
+          "max": 15,
           "min": 6.2
         },
         {
@@ -1134,15 +1126,15 @@
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 17.1,
-          "min": 8.5
+          "max": 17.3,
+          "min": 8.4
         },
         {
           "date": "2026-12-29",
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 21.2,
+          "max": 21.1,
           "min": 13.3
         },
         {
@@ -1150,221 +1142,229 @@
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 22.1,
-          "min": 16.1
+          "max": 22.6,
+          "min": 16.4
         },
         {
           "date": "2026-12-31",
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 23.4,
-          "min": 15.6
+          "max": 24,
+          "min": 16.7
         },
         {
           "date": "2027-01-01",
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 20.5,
-          "min": 13.3
+          "max": 20.9,
+          "min": 13
         },
         {
           "date": "2027-01-02",
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 19.4,
-          "min": 11.8
+          "max": 18.6,
+          "min": 11.1
+        },
+        {
+          "date": "2027-01-03",
+          "rainPct": null,
+          "rainLabel": null,
+          "weather": null,
+          "max": 18.8,
+          "min": 10.4
         }
       ],
       "hourly": [
         {
-          "hour": "2026122508",
-          "temp": 16.5,
-          "rh": 82.6,
-          "wind": null,
-          "weather": null
-        },
-        {
-          "hour": "2026122514",
-          "temp": 17.1,
-          "rh": 68.1,
-          "wind": null,
-          "weather": null
-        },
-        {
-          "hour": "2026122520",
-          "temp": 12.9,
-          "rh": 67.6,
-          "wind": null,
-          "weather": null
-        },
-        {
           "hour": "2026122608",
-          "temp": 10.4,
-          "rh": 58.9,
+          "temp": 10,
+          "rh": 55.8,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122614",
-          "temp": 14.9,
-          "rh": 42.3,
+          "temp": 14,
+          "rh": 42.2,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122620",
-          "temp": 11.2,
-          "rh": 42.7,
+          "temp": 10.1,
+          "rh": 42.4,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122708",
           "temp": 6.7,
-          "rh": 45.9,
+          "rh": 46.3,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122714",
-          "temp": 14.9,
-          "rh": 32.9,
+          "temp": 15,
+          "rh": 32.7,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122720",
           "temp": 10.8,
-          "rh": 47.9,
+          "rh": 47.5,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122808",
           "temp": 9.4,
-          "rh": 60.3,
+          "rh": 60.6,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122814",
-          "temp": 17.1,
-          "rh": 48.6,
+          "temp": 17.3,
+          "rh": 50.6,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122820",
-          "temp": 14.7,
-          "rh": 67.5,
+          "temp": 14.6,
+          "rh": 70.7,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122908",
           "temp": 13.9,
-          "rh": 73.7,
+          "rh": 77.4,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122914",
-          "temp": 21.2,
-          "rh": 60.1,
+          "temp": 21.1,
+          "rh": 64,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122920",
-          "temp": 17,
-          "rh": 80,
+          "temp": 17.1,
+          "rh": 79.7,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026123008",
-          "temp": 16.6,
-          "rh": 88.6,
+          "temp": 16.9,
+          "rh": 86.7,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026123014",
-          "temp": 22.1,
-          "rh": 71.4,
+          "temp": 22.6,
+          "rh": 72.8,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026123020",
-          "temp": 17.9,
-          "rh": 90.2,
+          "temp": 18.1,
+          "rh": 91.7,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026123108",
-          "temp": 16.2,
-          "rh": 93.9,
+          "temp": 18.5,
+          "rh": 98.7,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026123114",
-          "temp": 23.4,
-          "rh": 69.6,
+          "temp": 24,
+          "rh": 76.8,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026123120",
-          "temp": 18.6,
-          "rh": 79.8,
+          "temp": 19.6,
+          "rh": 90.5,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2027010108",
-          "temp": 14.6,
-          "rh": 69.1,
+          "temp": 15.4,
+          "rh": 71.1,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2027010114",
-          "temp": 20.5,
-          "rh": 53.2,
+          "temp": 20.9,
+          "rh": 51.9,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2027010120",
-          "temp": 14.7,
-          "rh": 60.1,
+          "temp": 14.8,
+          "rh": 55.2,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2027010208",
-          "temp": 12.3,
-          "rh": 60.3,
+          "temp": 11.6,
+          "rh": 60.4,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2027010214",
-          "temp": 19.4,
-          "rh": 44.7,
+          "temp": 18.6,
+          "rh": 46.1,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2027010220",
-          "temp": 14.5,
-          "rh": 63.2,
+          "temp": 13.9,
+          "rh": 54.3,
+          "wind": null,
+          "weather": null
+        },
+        {
+          "hour": "2027010308",
+          "temp": 10.9,
+          "rh": 59.5,
+          "wind": null,
+          "weather": null
+        },
+        {
+          "hour": "2027010314",
+          "temp": 18.8,
+          "rh": 41.9,
+          "wind": null,
+          "weather": null
+        },
+        {
+          "hour": "2027010320",
+          "temp": 14.1,
+          "rh": 61.2,
           "wind": null,
           "weather": null
         }
@@ -1375,24 +1375,16 @@
       "name": "流浮山",
       "lat": 22.469,
       "lng": 113.984,
-      "modelTime": 2026122400,
-      "lastModified": 20261225043212,
+      "modelTime": 2026122500,
+      "lastModified": 20261226043223,
       "daily": [
-        {
-          "date": "2026-12-25",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 60,
-          "max": 20.9,
-          "min": 12
-        },
         {
           "date": "2026-12-26",
           "rainPct": 5,
           "rainLabel": "< 10%",
-          "weather": 51,
-          "max": 14.8,
-          "min": 9.9
+          "weather": 50,
+          "max": 13.8,
+          "min": 8.9
         },
         {
           "date": "2026-12-27",
@@ -1404,240 +1396,248 @@
         },
         {
           "date": "2026-12-28",
-          "rainPct": 20,
-          "rainLabel": "20%",
+          "rainPct": 5,
+          "rainLabel": "< 10%",
           "weather": 51,
-          "max": 16.8,
-          "min": 8.4
+          "max": 16.9,
+          "min": 8.2
         },
         {
           "date": "2026-12-29",
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 20.9,
-          "min": 13.2
+          "max": 20.8,
+          "min": 13.3
         },
         {
           "date": "2026-12-30",
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 22.1,
-          "min": 15.9
+          "max": 22.5,
+          "min": 16.3
         },
         {
           "date": "2026-12-31",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 51,
-          "max": 23.1,
-          "min": 15.6
+          "rainPct": 40,
+          "rainLabel": "40%",
+          "weather": 52,
+          "max": 23.5,
+          "min": 16.7
         },
         {
           "date": "2027-01-01",
           "rainPct": 20,
           "rainLabel": "20%",
           "weather": 52,
-          "max": 20.3,
-          "min": 13.6
+          "max": 20.4,
+          "min": 13.5
         },
         {
           "date": "2027-01-02",
-          "rainPct": 5,
-          "rainLabel": "< 10%",
+          "rainPct": 20,
+          "rainLabel": "20%",
           "weather": 51,
-          "max": 19.4,
-          "min": 12.1
+          "max": 18.7,
+          "min": 11.7
+        },
+        {
+          "date": "2027-01-03",
+          "rainPct": 20,
+          "rainLabel": "20%",
+          "weather": 50,
+          "max": 18.8,
+          "min": 10.9
         }
       ],
       "hourly": [
         {
-          "hour": "2026122508",
-          "temp": 16.6,
-          "rh": 84.4,
-          "wind": 17.6,
-          "weather": 60
-        },
-        {
-          "hour": "2026122514",
-          "temp": 16.7,
-          "rh": 73.4,
-          "wind": 19.8,
-          "weather": 60
-        },
-        {
-          "hour": "2026122520",
-          "temp": 13.4,
-          "rh": 67.5,
-          "wind": 21.2,
-          "weather": 60
-        },
-        {
           "hour": "2026122608",
-          "temp": 10.7,
-          "rh": 58.2,
-          "wind": 22.3,
+          "temp": 10.9,
+          "rh": 62.2,
+          "wind": 23.4,
           "weather": 52
         },
         {
           "hour": "2026122614",
-          "temp": 14.8,
-          "rh": 45.8,
-          "wind": 18.7,
+          "temp": 13.8,
+          "rh": 46,
+          "wind": 19.4,
           "weather": 50
         },
         {
           "hour": "2026122620",
-          "temp": 11.9,
-          "rh": 43.6,
+          "temp": 10.9,
+          "rh": 43.2,
           "wind": 18.7,
           "weather": 74
         },
         {
           "hour": "2026122708",
           "temp": 6.8,
-          "rh": 45.4,
-          "wind": 18,
+          "rh": 45.6,
+          "wind": 18.4,
           "weather": 50
         },
         {
           "hour": "2026122714",
           "temp": 14.6,
-          "rh": 37,
+          "rh": 36.7,
           "wind": 14.4,
           "weather": 50
         },
         {
           "hour": "2026122720",
-          "temp": 11.5,
-          "rh": 49.2,
+          "temp": 11.6,
+          "rh": 48.8,
           "wind": 12.2,
           "weather": 74
         },
         {
           "hour": "2026122808",
           "temp": 8.8,
-          "rh": 61.6,
-          "wind": 9.4,
+          "rh": 61.8,
+          "wind": 9.7,
           "weather": 50
         },
         {
           "hour": "2026122814",
-          "temp": 16.7,
-          "rh": 51.3,
-          "wind": 10.8,
+          "temp": 16.8,
+          "rh": 53,
+          "wind": 10.4,
           "weather": 50
         },
         {
           "hour": "2026122820",
           "temp": 15.3,
-          "rh": 66.2,
+          "rh": 67.6,
           "wind": 10.1,
-          "weather": 741
+          "weather": 742
         },
         {
           "hour": "2026122908",
           "temp": 13.8,
-          "rh": 72.2,
-          "wind": 9,
+          "rh": 76.7,
+          "wind": 9.4,
           "weather": 60
         },
         {
           "hour": "2026122914",
-          "temp": 20.5,
-          "rh": 63.5,
+          "temp": 20.4,
+          "rh": 67,
           "wind": 12.2,
           "weather": 60
         },
         {
           "hour": "2026122920",
-          "temp": 17.8,
-          "rh": 76.5,
-          "wind": 10.1,
+          "temp": 17.9,
+          "rh": 77.2,
+          "wind": 9.7,
           "weather": 60
         },
         {
           "hour": "2026123008",
-          "temp": 16.4,
-          "rh": 88.9,
-          "wind": 8.3,
+          "temp": 16.8,
+          "rh": 86.2,
+          "wind": 7.9,
           "weather": 60
         },
         {
           "hour": "2026123014",
-          "temp": 21.8,
-          "rh": 73.7,
-          "wind": 12.2,
-          "weather": 60
-        },
-        {
-          "hour": "2026123020",
-          "temp": 18.8,
-          "rh": 87,
-          "wind": 10.8,
-          "weather": 741
-        },
-        {
-          "hour": "2026123108",
-          "temp": 16.3,
-          "rh": 96,
-          "wind": 9,
+          "temp": 22.2,
+          "rh": 74.5,
+          "wind": 12.6,
           "weather": 52
         },
         {
+          "hour": "2026123020",
+          "temp": 18.9,
+          "rh": 87.7,
+          "wind": 11.2,
+          "weather": 60
+        },
+        {
+          "hour": "2026123108",
+          "temp": 17.3,
+          "rh": 100,
+          "wind": 7.9,
+          "weather": 60
+        },
+        {
           "hour": "2026123114",
-          "temp": 22.7,
-          "rh": 74.1,
-          "wind": 12.2,
-          "weather": 51
+          "temp": 23,
+          "rh": 80.5,
+          "wind": 11.5,
+          "weather": 52
         },
         {
           "hour": "2026123120",
-          "temp": 19.6,
-          "rh": 80.8,
-          "wind": 11.5,
-          "weather": 742
+          "temp": 20.5,
+          "rh": 86.9,
+          "wind": 10.1,
+          "weather": 741
         },
         {
           "hour": "2027010108",
-          "temp": 14.1,
-          "rh": 70.6,
-          "wind": 14.4,
+          "temp": 15.8,
+          "rh": 72.9,
+          "wind": 15.8,
           "weather": 52
         },
         {
           "hour": "2027010114",
-          "temp": 19.9,
-          "rh": 58.5,
-          "wind": 15.1,
-          "weather": 51
+          "temp": 20.4,
+          "rh": 57.8,
+          "wind": 15.5,
+          "weather": 52
         },
         {
           "hour": "2027010120",
-          "temp": 16,
-          "rh": 60.2,
-          "wind": 13.7,
+          "temp": 15.8,
+          "rh": 54.8,
+          "wind": 14.4,
           "weather": 741
         },
         {
           "hour": "2027010208",
-          "temp": 12.5,
-          "rh": 61.7,
-          "wind": 13,
+          "temp": 12.2,
+          "rh": 61.1,
+          "wind": 13.7,
           "weather": 52
         },
         {
           "hour": "2027010214",
-          "temp": 19.4,
-          "rh": 49.2,
-          "wind": 14,
+          "temp": 18.7,
+          "rh": 52.3,
+          "wind": 14.8,
           "weather": 51
         },
         {
           "hour": "2027010220",
-          "temp": 15.5,
-          "rh": 60,
+          "temp": 15.1,
+          "rh": 53.7,
+          "wind": 13.7,
+          "weather": 752
+        },
+        {
+          "hour": "2027010308",
+          "temp": 11.4,
+          "rh": 60.5,
+          "wind": 13.7,
+          "weather": 50
+        },
+        {
+          "hour": "2027010314",
+          "temp": 18.8,
+          "rh": 47.6,
+          "wind": 14.4,
+          "weather": 50
+        },
+        {
+          "hour": "2027010320",
+          "temp": 15.1,
+          "rh": 58.4,
           "wind": 13,
           "weather": 75
         }
@@ -1648,31 +1648,23 @@
       "name": "屯門",
       "lat": 22.386,
       "lng": 113.964,
-      "modelTime": 2026122400,
-      "lastModified": 20261225043212,
+      "modelTime": 2026122500,
+      "lastModified": 20261226043223,
       "daily": [
-        {
-          "date": "2026-12-25",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 60,
-          "max": 20.1,
-          "min": 12.6
-        },
         {
           "date": "2026-12-26",
           "rainPct": 5,
           "rainLabel": "< 10%",
-          "weather": 51,
-          "max": 15.1,
-          "min": 10.6
+          "weather": 50,
+          "max": 14.2,
+          "min": 9.6
         },
         {
           "date": "2026-12-27",
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 50,
-          "max": 14.9,
+          "max": 15,
           "min": 7.4
         },
         {
@@ -1680,15 +1672,15 @@
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 51,
-          "max": 17,
-          "min": 9.7
+          "max": 17.3,
+          "min": 9.5
         },
         {
           "date": "2026-12-29",
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 21.1,
+          "max": 21.2,
           "min": 14
         },
         {
@@ -1696,73 +1688,60 @@
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 22.1,
-          "min": 16.7
+          "max": 22.8,
+          "min": 17
         },
         {
           "date": "2026-12-31",
           "rainPct": 20,
           "rainLabel": "20%",
-          "weather": 51,
-          "max": 23.3,
-          "min": 16.4
+          "weather": 52,
+          "max": 23.7,
+          "min": 17.3
         },
         {
           "date": "2027-01-01",
           "rainPct": 20,
           "rainLabel": "20%",
           "weather": 52,
-          "max": 20.6,
-          "min": 14.4
+          "max": 21.2,
+          "min": 14.2
         },
         {
           "date": "2027-01-02",
+          "rainPct": 20,
+          "rainLabel": "20%",
+          "weather": 51,
+          "max": 19,
+          "min": 12.5
+        },
+        {
+          "date": "2027-01-03",
           "rainPct": 5,
           "rainLabel": "< 10%",
-          "weather": 51,
-          "max": 19.6,
-          "min": 12.9
+          "weather": 50,
+          "max": 19.1,
+          "min": 11.7
         }
       ],
       "hourly": [
         {
-          "hour": "2026122508",
-          "temp": 16.7,
-          "rh": 79.9,
-          "wind": 10.1,
-          "weather": 60
-        },
-        {
-          "hour": "2026122514",
-          "temp": 17.2,
-          "rh": 67.4,
-          "wind": 10.8,
-          "weather": 60
-        },
-        {
-          "hour": "2026122520",
-          "temp": 14,
-          "rh": 63.1,
-          "wind": 13,
-          "weather": 60
-        },
-        {
           "hour": "2026122608",
-          "temp": 11,
-          "rh": 52.2,
-          "wind": 14.8,
+          "temp": 11.3,
+          "rh": 52.8,
+          "wind": 13.7,
           "weather": 52
         },
         {
           "hour": "2026122614",
-          "temp": 14.6,
+          "temp": 14.2,
           "rh": 41.5,
           "wind": 10.4,
           "weather": 50
         },
         {
           "hour": "2026122620",
-          "temp": 12.7,
+          "temp": 11.6,
           "rh": 39.6,
           "wind": 11.9,
           "weather": 74
@@ -1770,147 +1749,168 @@
         {
           "hour": "2026122708",
           "temp": 7.4,
-          "rh": 39.4,
+          "rh": 40,
           "wind": 12.2,
           "weather": 50
         },
         {
           "hour": "2026122714",
           "temp": 14.4,
-          "rh": 32.7,
+          "rh": 32.1,
           "wind": 8.3,
           "weather": 50
         },
         {
           "hour": "2026122720",
           "temp": 12.2,
-          "rh": 44.2,
+          "rh": 44.1,
           "wind": 8.3,
           "weather": 74
         },
         {
           "hour": "2026122808",
-          "temp": 10,
-          "rh": 54.1,
+          "temp": 9.9,
+          "rh": 54.5,
           "wind": 6.8,
           "weather": 50
         },
         {
           "hour": "2026122814",
-          "temp": 16.9,
-          "rh": 47.4,
+          "temp": 17.1,
+          "rh": 48.5,
           "wind": 6.8,
           "weather": 50
         },
         {
           "hour": "2026122820",
-          "temp": 15.9,
-          "rh": 61.3,
-          "wind": 7.2,
-          "weather": 741
+          "temp": 15.8,
+          "rh": 63.4,
+          "wind": 7.6,
+          "weather": 742
         },
         {
           "hour": "2026122908",
-          "temp": 14.5,
-          "rh": 66.7,
+          "temp": 14.3,
+          "rh": 71.1,
           "wind": 6.8,
           "weather": 60
         },
         {
           "hour": "2026122914",
-          "temp": 21.1,
-          "rh": 59.6,
+          "temp": 20.6,
+          "rh": 62,
           "wind": 7.6,
           "weather": 60
         },
         {
           "hour": "2026122920",
           "temp": 18.1,
-          "rh": 72.4,
-          "wind": 7.2,
+          "rh": 73.2,
+          "wind": 6.8,
           "weather": 60
         },
         {
           "hour": "2026123008",
-          "temp": 17.1,
-          "rh": 82.7,
-          "wind": 6.8,
+          "temp": 17.5,
+          "rh": 81.2,
+          "wind": 6.1,
           "weather": 60
         },
         {
           "hour": "2026123014",
-          "temp": 22.1,
-          "rh": 70.3,
+          "temp": 22.8,
+          "rh": 70.9,
+          "wind": 7.9,
+          "weather": 52
+        },
+        {
+          "hour": "2026123020",
+          "temp": 19.2,
+          "rh": 84.4,
           "wind": 7.6,
           "weather": 60
         },
         {
-          "hour": "2026123020",
-          "temp": 19,
-          "rh": 83.3,
-          "wind": 7.6,
-          "weather": 741
-        },
-        {
           "hour": "2026123108",
-          "temp": 17,
-          "rh": 89.8,
-          "wind": 6.8,
-          "weather": 52
+          "temp": 18.1,
+          "rh": 94.8,
+          "wind": 5.8,
+          "weather": 60
         },
         {
           "hour": "2026123114",
-          "temp": 23.3,
-          "rh": 69.5,
-          "wind": 7.9,
-          "weather": 51
+          "temp": 23.7,
+          "rh": 76.7,
+          "wind": 7.6,
+          "weather": 52
         },
         {
           "hour": "2026123120",
-          "temp": 19.8,
-          "rh": 76.7,
-          "wind": 7.9,
-          "weather": 742
+          "temp": 20.6,
+          "rh": 84.2,
+          "wind": 7.2,
+          "weather": 741
         },
         {
           "hour": "2027010108",
-          "temp": 14.4,
-          "rh": 64.2,
-          "wind": 10.1,
+          "temp": 16.2,
+          "rh": 66.6,
+          "wind": 10.8,
           "weather": 52
         },
         {
           "hour": "2027010114",
-          "temp": 20.6,
-          "rh": 53.3,
-          "wind": 8.6,
-          "weather": 51
+          "temp": 21.2,
+          "rh": 51.6,
+          "wind": 9,
+          "weather": 52
         },
         {
           "hour": "2027010120",
           "temp": 16.4,
-          "rh": 56.5,
-          "wind": 9,
+          "rh": 52.9,
+          "wind": 9.7,
           "weather": 741
         },
         {
           "hour": "2027010208",
-          "temp": 13.2,
-          "rh": 54.5,
-          "wind": 9.4,
-          "weather": 51
+          "temp": 12.8,
+          "rh": 54.6,
+          "wind": 9.7,
+          "weather": 52
         },
         {
           "hour": "2027010214",
-          "temp": 19.6,
-          "rh": 43.8,
+          "temp": 19,
+          "rh": 46.7,
           "wind": 8.6,
           "weather": 51
         },
         {
           "hour": "2027010220",
-          "temp": 15.9,
-          "rh": 56,
+          "temp": 15.4,
+          "rh": 51,
+          "wind": 9.4,
+          "weather": 752
+        },
+        {
+          "hour": "2027010308",
+          "temp": 12,
+          "rh": 53.8,
+          "wind": 9.7,
+          "weather": 50
+        },
+        {
+          "hour": "2027010314",
+          "temp": 19.1,
+          "rh": 42,
+          "wind": 8.6,
+          "weather": 50
+        },
+        {
+          "hour": "2027010320",
+          "temp": 15.5,
+          "rh": 54.9,
           "wind": 8.6,
           "weather": 75
         }
@@ -1921,24 +1921,16 @@
       "name": "長洲",
       "lat": 22.201,
       "lng": 114.027,
-      "modelTime": 2026122400,
-      "lastModified": 20261225043212,
+      "modelTime": 2026122500,
+      "lastModified": 20261226043223,
       "daily": [
-        {
-          "date": "2026-12-25",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 60,
-          "max": 19.8,
-          "min": 13.1
-        },
         {
           "date": "2026-12-26",
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 51,
-          "max": 14.6,
-          "min": 11.1
+          "max": 13.7,
+          "min": 10.1
         },
         {
           "date": "2026-12-27",
@@ -1946,244 +1938,252 @@
           "rainLabel": "< 10%",
           "weather": 50,
           "max": 14.3,
-          "min": 8.2
+          "min": 8.1
         },
         {
           "date": "2026-12-28",
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 51,
-          "max": 16.6,
-          "min": 11.7
+          "max": 16.7,
+          "min": 11.5
         },
         {
           "date": "2026-12-29",
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 20.6,
-          "min": 15
+          "max": 20.8,
+          "min": 14.8
         },
         {
           "date": "2026-12-30",
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 21.3,
-          "min": 17.6
+          "max": 21.8,
+          "min": 17.9
         },
         {
           "date": "2026-12-31",
           "rainPct": 20,
           "rainLabel": "20%",
           "weather": 52,
-          "max": 22.6,
-          "min": 17.1
+          "max": 22.7,
+          "min": 17.9
         },
         {
           "date": "2027-01-01",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 51,
-          "max": 20.4,
+          "rainPct": 5,
+          "rainLabel": "< 10%",
+          "weather": 52,
+          "max": 21,
           "min": 14.8
         },
         {
           "date": "2027-01-02",
+          "rainPct": 20,
+          "rainLabel": "20%",
+          "weather": 51,
+          "max": 18.3,
+          "min": 12.9
+        },
+        {
+          "date": "2027-01-03",
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 50,
-          "max": 19,
-          "min": 13.7
+          "max": 18.3,
+          "min": 12.4
         }
       ],
       "hourly": [
         {
-          "hour": "2026122508",
-          "temp": 17.2,
-          "rh": 85.3,
-          "wind": 25.6,
-          "weather": 60
-        },
-        {
-          "hour": "2026122514",
-          "temp": 17.6,
-          "rh": 73.9,
-          "wind": 27.7,
-          "weather": 60
-        },
-        {
-          "hour": "2026122520",
-          "temp": 14.5,
-          "rh": 69.2,
-          "wind": 32.4,
-          "weather": 60
-        },
-        {
           "hour": "2026122608",
-          "temp": 11.4,
-          "rh": 62.6,
-          "wind": 35.6,
-          "weather": 60
-        },
-        {
-          "hour": "2026122614",
-          "temp": 14.3,
-          "rh": 51.2,
-          "wind": 24.5,
+          "temp": 11.5,
+          "rh": 60.7,
+          "wind": 44.6,
           "weather": 52
         },
         {
+          "hour": "2026122614",
+          "temp": 13.7,
+          "rh": 51.6,
+          "wind": 25.6,
+          "weather": 51
+        },
+        {
           "hour": "2026122620",
-          "temp": 13.1,
-          "rh": 44.9,
-          "wind": 29.9,
+          "temp": 12,
+          "rh": 45,
+          "wind": 30.2,
           "weather": 74
         },
         {
           "hour": "2026122708",
-          "temp": 8.2,
-          "rh": 50.8,
-          "wind": 28.8,
+          "temp": 8.1,
+          "rh": 51.1,
+          "wind": 29.9,
           "weather": 50
         },
         {
           "hour": "2026122714",
-          "temp": 13.9,
-          "rh": 41,
-          "wind": 15.1,
+          "temp": 13.8,
+          "rh": 40.5,
+          "wind": 15.5,
           "weather": 50
         },
         {
           "hour": "2026122720",
           "temp": 13.2,
-          "rh": 44.2,
-          "wind": 15.8,
+          "rh": 44.5,
+          "wind": 16.2,
           "weather": 74
         },
         {
           "hour": "2026122808",
           "temp": 12,
-          "rh": 61.2,
-          "wind": 16.6,
+          "rh": 63.3,
+          "wind": 17.3,
           "weather": 50
         },
         {
           "hour": "2026122814",
-          "temp": 16.5,
-          "rh": 57.3,
-          "wind": 11.9,
-          "weather": 51
+          "temp": 16.7,
+          "rh": 60.5,
+          "wind": 12.6,
+          "weather": 50
         },
         {
           "hour": "2026122820",
-          "temp": 16.4,
-          "rh": 65.9,
+          "temp": 16.3,
+          "rh": 70.9,
           "wind": 14.8,
-          "weather": 741
+          "weather": 742
         },
         {
           "hour": "2026122908",
-          "temp": 15.7,
-          "rh": 73.9,
+          "temp": 15.3,
+          "rh": 77.6,
           "wind": 17.3,
           "weather": 60
         },
         {
           "hour": "2026122914",
-          "temp": 20.6,
-          "rh": 67.4,
-          "wind": 13,
+          "temp": 20.8,
+          "rh": 69.6,
+          "wind": 13.3,
           "weather": 60
         },
         {
           "hour": "2026122920",
-          "temp": 18.2,
+          "temp": 18.3,
           "rh": 78.3,
-          "wind": 14.4,
+          "wind": 13,
           "weather": 60
         },
         {
           "hour": "2026123008",
-          "temp": 18,
-          "rh": 86.1,
-          "wind": 18.4,
+          "temp": 18.2,
+          "rh": 86.3,
+          "wind": 19.1,
           "weather": 60
         },
         {
           "hour": "2026123014",
-          "temp": 21.1,
-          "rh": 78.4,
-          "wind": 15.5,
-          "weather": 60
-        },
-        {
-          "hour": "2026123020",
-          "temp": 19,
-          "rh": 88.7,
-          "wind": 15.1,
-          "weather": 741
-        },
-        {
-          "hour": "2026123108",
-          "temp": 19,
-          "rh": 93.3,
+          "temp": 21.5,
+          "rh": 80.6,
           "wind": 16.9,
           "weather": 52
         },
         {
+          "hour": "2026123020",
+          "temp": 19.2,
+          "rh": 90.6,
+          "wind": 15.1,
+          "weather": 60
+        },
+        {
+          "hour": "2026123108",
+          "temp": 19.3,
+          "rh": 97.1,
+          "wind": 15.1,
+          "weather": 60
+        },
+        {
           "hour": "2026123114",
-          "temp": 22.2,
-          "rh": 75.7,
-          "wind": 13.7,
+          "temp": 22.3,
+          "rh": 84.4,
+          "wind": 12.2,
           "weather": 52
         },
         {
           "hour": "2026123120",
-          "temp": 18.7,
-          "rh": 81,
-          "wind": 13.7,
+          "temp": 20.2,
+          "rh": 90.2,
+          "wind": 11.2,
           "weather": 742
         },
         {
           "hour": "2027010108",
-          "temp": 14.8,
-          "rh": 70.5,
-          "wind": 24.8,
-          "weather": 52
+          "temp": 16.6,
+          "rh": 73.1,
+          "wind": 26.3,
+          "weather": 60
         },
         {
           "hour": "2027010114",
-          "temp": 20.3,
-          "rh": 59.9,
-          "wind": 18,
-          "weather": 51
+          "temp": 20.5,
+          "rh": 58.6,
+          "wind": 19.1,
+          "weather": 52
         },
         {
           "hour": "2027010120",
           "temp": 16.6,
-          "rh": 60.5,
-          "wind": 19.1,
-          "weather": 742
+          "rh": 56.7,
+          "wind": 20.5,
+          "weather": 741
         },
         {
           "hour": "2027010208",
-          "temp": 14.1,
-          "rh": 60.5,
-          "wind": 23,
-          "weather": 51
+          "temp": 13.3,
+          "rh": 63.2,
+          "wind": 24.8,
+          "weather": 52
         },
         {
           "hour": "2027010214",
-          "temp": 19,
-          "rh": 50.6,
-          "wind": 17.6,
-          "weather": 50
+          "temp": 18.3,
+          "rh": 54,
+          "wind": 18.4,
+          "weather": 51
         },
         {
           "hour": "2027010220",
-          "temp": 16.5,
-          "rh": 61.2,
+          "temp": 15.7,
+          "rh": 55.3,
+          "wind": 20.2,
+          "weather": 752
+        },
+        {
+          "hour": "2027010308",
+          "temp": 12.8,
+          "rh": 61.7,
+          "wind": 24.1,
+          "weather": 50
+        },
+        {
+          "hour": "2027010314",
+          "temp": 18.3,
+          "rh": 50.7,
+          "wind": 18,
+          "weather": 50
+        },
+        {
+          "hour": "2027010320",
+          "temp": 16,
+          "rh": 60.8,
           "wind": 19.1,
           "weather": 75
         }
@@ -2194,32 +2194,24 @@
       "name": "筲箕灣",
       "lat": 22.2817,
       "lng": 114.236,
-      "modelTime": 2026122400,
-      "lastModified": 20261225043212,
+      "modelTime": 2026122500,
+      "lastModified": 20261226043223,
       "daily": [
-        {
-          "date": "2026-12-25",
-          "rainPct": null,
-          "rainLabel": null,
-          "weather": null,
-          "max": 21.8,
-          "min": 13.3
-        },
         {
           "date": "2026-12-26",
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 14.7,
-          "min": 11.4
+          "max": 13.8,
+          "min": 10.4
         },
         {
           "date": "2026-12-27",
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 14.6,
-          "min": 8.5
+          "max": 14.7,
+          "min": 8.6
         },
         {
           "date": "2026-12-28",
@@ -2234,81 +2226,68 @@
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 20.5,
-          "min": 15.3
+          "max": 20.7,
+          "min": 15.4
         },
         {
           "date": "2026-12-30",
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 21,
-          "min": 17.8
+          "max": 21.5,
+          "min": 18.3
         },
         {
           "date": "2026-12-31",
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 22.5,
-          "min": 17.2
+          "max": 22.8,
+          "min": 18.2
         },
         {
           "date": "2027-01-01",
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 20.3,
-          "min": 15
+          "max": 20.7,
+          "min": 14.9
         },
         {
           "date": "2027-01-02",
           "rainPct": null,
           "rainLabel": null,
           "weather": null,
-          "max": 19,
-          "min": 13.9
+          "max": 18.3,
+          "min": 13.3
+        },
+        {
+          "date": "2027-01-03",
+          "rainPct": null,
+          "rainLabel": null,
+          "weather": null,
+          "max": 18.3,
+          "min": 12.9
         }
       ],
       "hourly": [
         {
-          "hour": "2026122508",
-          "temp": 18.4,
-          "rh": 75.7,
-          "wind": null,
-          "weather": null
-        },
-        {
-          "hour": "2026122514",
-          "temp": 17.8,
-          "rh": 66.2,
-          "wind": null,
-          "weather": null
-        },
-        {
-          "hour": "2026122520",
-          "temp": 14.2,
-          "rh": 62.5,
-          "wind": null,
-          "weather": null
-        },
-        {
           "hour": "2026122608",
           "temp": 12.1,
-          "rh": 54,
+          "rh": 56,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122614",
-          "temp": 14.7,
-          "rh": 46.6,
+          "temp": 13.8,
+          "rh": 46.7,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122620",
-          "temp": 12.6,
+          "temp": 11.6,
           "rh": 40.6,
           "wind": null,
           "weather": null
@@ -2316,147 +2295,168 @@
         {
           "hour": "2026122708",
           "temp": 9,
-          "rh": 41,
+          "rh": 41.5,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122714",
-          "temp": 14.6,
-          "rh": 37.3,
+          "temp": 14.4,
+          "rh": 36.6,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122720",
           "temp": 13,
-          "rh": 42.5,
+          "rh": 41.4,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122808",
-          "temp": 12.5,
-          "rh": 53.8,
+          "temp": 12.6,
+          "rh": 55.4,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122814",
           "temp": 16.4,
-          "rh": 54.3,
+          "rh": 57.2,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122820",
-          "temp": 16.1,
-          "rh": 63.6,
+          "temp": 16,
+          "rh": 67.8,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2026122908",
-          "temp": 15.9,
-          "rh": 68.6,
-          "wind": null,
-          "weather": null
-        },
-        {
-          "hour": "2026122914",
-          "temp": 20.5,
-          "rh": 64.5,
-          "wind": null,
-          "weather": null
-        },
-        {
-          "hour": "2026122920",
-          "temp": 18.3,
-          "rh": 75.4,
-          "wind": null,
-          "weather": null
-        },
-        {
-          "hour": "2026123008",
-          "temp": 18.6,
-          "rh": 80.9,
-          "wind": null,
-          "weather": null
-        },
-        {
-          "hour": "2026123014",
-          "temp": 21,
-          "rh": 75.4,
-          "wind": null,
-          "weather": null
-        },
-        {
-          "hour": "2026123020",
-          "temp": 19,
-          "rh": 86.2,
-          "wind": null,
-          "weather": null
-        },
-        {
-          "hour": "2026123108",
-          "temp": 19.3,
-          "rh": 87.3,
-          "wind": null,
-          "weather": null
-        },
-        {
-          "hour": "2026123114",
-          "temp": 22.5,
+          "temp": 16.3,
           "rh": 71.2,
           "wind": null,
           "weather": null
         },
         {
+          "hour": "2026122914",
+          "temp": 20.7,
+          "rh": 66.6,
+          "wind": null,
+          "weather": null
+        },
+        {
+          "hour": "2026122920",
+          "temp": 18.4,
+          "rh": 74.7,
+          "wind": null,
+          "weather": null
+        },
+        {
+          "hour": "2026123008",
+          "temp": 18.9,
+          "rh": 81,
+          "wind": null,
+          "weather": null
+        },
+        {
+          "hour": "2026123014",
+          "temp": 21.5,
+          "rh": 78,
+          "wind": null,
+          "weather": null
+        },
+        {
+          "hour": "2026123020",
+          "temp": 19.2,
+          "rh": 88,
+          "wind": null,
+          "weather": null
+        },
+        {
+          "hour": "2026123108",
+          "temp": 19.7,
+          "rh": 92.5,
+          "wind": null,
+          "weather": null
+        },
+        {
+          "hour": "2026123114",
+          "temp": 22.8,
+          "rh": 79.5,
+          "wind": null,
+          "weather": null
+        },
+        {
           "hour": "2026123120",
-          "temp": 18.7,
-          "rh": 75,
+          "temp": 20.5,
+          "rh": 86.3,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2027010108",
-          "temp": 15.7,
-          "rh": 63.6,
+          "temp": 17.7,
+          "rh": 65.6,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2027010114",
-          "temp": 20.3,
-          "rh": 54.9,
+          "temp": 18.7,
+          "rh": 54.3,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2027010120",
-          "temp": 16.6,
-          "rh": 55.5,
+          "temp": 15.7,
+          "rh": 52.7,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2027010208",
-          "temp": 14.6,
-          "rh": 53.4,
+          "temp": 13.9,
+          "rh": 55.4,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2027010214",
-          "temp": 19,
-          "rh": 46.4,
+          "temp": 18.3,
+          "rh": 49,
           "wind": null,
           "weather": null
         },
         {
           "hour": "2027010220",
-          "temp": 16.3,
-          "rh": 58.8,
+          "temp": 15.5,
+          "rh": 51.4,
+          "wind": null,
+          "weather": null
+        },
+        {
+          "hour": "2027010308",
+          "temp": 13.5,
+          "rh": 52.2,
+          "wind": null,
+          "weather": null
+        },
+        {
+          "hour": "2027010314",
+          "temp": 18.3,
+          "rh": 45.1,
+          "wind": null,
+          "weather": null
+        },
+        {
+          "hour": "2027010320",
+          "temp": 16,
+          "rh": 58.3,
           "wind": null,
           "weather": null
         }
@@ -2467,47 +2467,39 @@
       "name": "黃竹坑",
       "lat": 22.245,
       "lng": 114.174,
-      "modelTime": 2026122400,
-      "lastModified": 20261225043212,
+      "modelTime": 2026122500,
+      "lastModified": 20261226043223,
       "daily": [
-        {
-          "date": "2026-12-25",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 60,
-          "max": 22.1,
-          "min": 14.4
-        },
         {
           "date": "2026-12-26",
           "rainPct": 5,
           "rainLabel": "< 10%",
-          "weather": 52,
-          "max": 16.8,
-          "min": 12.6
+          "weather": 51,
+          "max": 15.9,
+          "min": 11.6
         },
         {
           "date": "2026-12-27",
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 50,
-          "max": 16.6,
+          "max": 16.7,
           "min": 9.8
         },
         {
           "date": "2026-12-28",
-          "rainPct": 5,
-          "rainLabel": "< 10%",
+          "rainPct": 20,
+          "rainLabel": "20%",
           "weather": 51,
-          "max": 18.7,
-          "min": 13.1
+          "max": 18.8,
+          "min": 13
         },
         {
           "date": "2026-12-29",
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 22.6,
+          "max": 22.8,
           "min": 16.2
         },
         {
@@ -2515,73 +2507,60 @@
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 23.2,
-          "min": 18.6
+          "max": 23.7,
+          "min": 18.9
         },
         {
           "date": "2026-12-31",
           "rainPct": 20,
           "rainLabel": "20%",
           "weather": 52,
-          "max": 24.6,
-          "min": 17.9
+          "max": 25,
+          "min": 18.7
         },
         {
           "date": "2027-01-01",
           "rainPct": 20,
           "rainLabel": "20%",
           "weather": 52,
-          "max": 22.4,
-          "min": 15.8
+          "max": 22.9,
+          "min": 15.6
         },
         {
           "date": "2027-01-02",
-          "rainPct": 5,
-          "rainLabel": "< 10%",
+          "rainPct": 20,
+          "rainLabel": "20%",
+          "weather": 51,
+          "max": 20.4,
+          "min": 13.9
+        },
+        {
+          "date": "2027-01-03",
+          "rainPct": 20,
+          "rainLabel": "20%",
           "weather": 50,
-          "max": 21.1,
-          "min": 14.7
+          "max": 20.4,
+          "min": 13.6
         }
       ],
       "hourly": [
         {
-          "hour": "2026122508",
-          "temp": 19,
-          "rh": 77.2,
-          "wind": 7.2,
-          "weather": 60
-        },
-        {
-          "hour": "2026122514",
-          "temp": 20.1,
-          "rh": 61.3,
-          "wind": 9.4,
-          "weather": 60
-        },
-        {
-          "hour": "2026122520",
-          "temp": 15.7,
-          "rh": 60.1,
-          "wind": 10.4,
-          "weather": 60
-        },
-        {
           "hour": "2026122608",
           "temp": 13,
-          "rh": 54.4,
-          "wind": 10.8,
+          "rh": 55.1,
+          "wind": 15.1,
           "weather": 60
         },
         {
           "hour": "2026122614",
-          "temp": 16.4,
-          "rh": 42.3,
-          "wind": 9,
+          "temp": 15.5,
+          "rh": 42.5,
+          "wind": 9.4,
           "weather": 52
         },
         {
           "hour": "2026122620",
-          "temp": 14,
+          "temp": 13,
           "rh": 39.2,
           "wind": 9.7,
           "weather": 74
@@ -2589,148 +2568,169 @@
         {
           "hour": "2026122708",
           "temp": 10.2,
-          "rh": 42.1,
+          "rh": 42.5,
           "wind": 8.6,
           "weather": 50
         },
         {
           "hour": "2026122714",
-          "temp": 16,
-          "rh": 33.4,
-          "wind": 6.8,
+          "temp": 15.9,
+          "rh": 33,
+          "wind": 7.2,
           "weather": 50
         },
         {
           "hour": "2026122720",
-          "temp": 14.4,
-          "rh": 39.6,
-          "wind": 3.6,
+          "temp": 14.3,
+          "rh": 38.8,
+          "wind": 4,
           "weather": 74
         },
         {
           "hour": "2026122808",
           "temp": 13.7,
-          "rh": 54.4,
+          "rh": 56.6,
           "wind": 5,
           "weather": 50
         },
         {
           "hour": "2026122814",
-          "temp": 18.4,
-          "rh": 49.7,
-          "wind": 6.5,
+          "temp": 18.3,
+          "rh": 52.5,
+          "wind": 6.8,
           "weather": 50
         },
         {
           "hour": "2026122820",
           "temp": 17.6,
-          "rh": 61.1,
-          "wind": 3.6,
+          "rh": 64.7,
+          "wind": 4,
           "weather": 741
         },
         {
           "hour": "2026122908",
           "temp": 17.1,
-          "rh": 68.5,
-          "wind": 5,
-          "weather": 60
+          "rh": 71,
+          "wind": 5.4,
+          "weather": 52
         },
         {
           "hour": "2026122914",
-          "temp": 22.3,
-          "rh": 59.7,
+          "temp": 22.2,
+          "rh": 61.6,
           "wind": 6.8,
           "weather": 60
         },
         {
           "hour": "2026122920",
-          "temp": 19.4,
-          "rh": 72.5,
+          "temp": 19.5,
+          "rh": 71.1,
           "wind": 3.6,
           "weather": 60
         },
         {
           "hour": "2026123008",
-          "temp": 19.3,
-          "rh": 80.8,
+          "temp": 19.7,
+          "rh": 81,
           "wind": 5.8,
           "weather": 60
         },
         {
           "hour": "2026123014",
-          "temp": 22.9,
-          "rh": 70,
-          "wind": 7.2,
+          "temp": 23.2,
+          "rh": 72.7,
+          "wind": 7.6,
           "weather": 60
         },
         {
           "hour": "2026123020",
-          "temp": 20.2,
-          "rh": 83,
-          "wind": 3.2,
+          "temp": 20.4,
+          "rh": 84,
+          "wind": 3.6,
           "weather": 60
         },
         {
           "hour": "2026123108",
-          "temp": 20.2,
-          "rh": 86.2,
-          "wind": 5,
+          "temp": 19.9,
+          "rh": 91.8,
+          "wind": 4.3,
           "weather": 60
         },
         {
           "hour": "2026123114",
-          "temp": 24.6,
-          "rh": 66,
-          "wind": 6.5,
+          "temp": 24.5,
+          "rh": 74.5,
+          "wind": 6.1,
           "weather": 52
         },
         {
           "hour": "2026123120",
-          "temp": 19.8,
-          "rh": 71.8,
-          "wind": 2.9,
+          "temp": 21.6,
+          "rh": 83.3,
+          "wind": 2.2,
           "weather": 742
         },
         {
           "hour": "2027010108",
-          "temp": 17.1,
-          "rh": 63.9,
-          "wind": 7.2,
-          "weather": 52
+          "temp": 17.9,
+          "rh": 65.9,
+          "wind": 7.6,
+          "weather": 60
         },
         {
           "hour": "2027010114",
-          "temp": 22.3,
-          "rh": 49.9,
-          "wind": 7.6,
-          "weather": 51
+          "temp": 22.7,
+          "rh": 48.9,
+          "wind": 7.9,
+          "weather": 52
         },
         {
           "hour": "2027010120",
-          "temp": 17.6,
-          "rh": 53.4,
-          "wind": 5.4,
+          "temp": 17.5,
+          "rh": 50.2,
+          "wind": 6.1,
           "weather": 741
         },
         {
           "hour": "2027010208",
-          "temp": 15.2,
-          "rh": 54.3,
-          "wind": 6.8,
-          "weather": 51
+          "temp": 14.4,
+          "rh": 56.3,
+          "wind": 7.6,
+          "weather": 52
         },
         {
           "hour": "2027010214",
-          "temp": 20.7,
-          "rh": 42.6,
+          "temp": 19.9,
+          "rh": 44.3,
+          "wind": 7.9,
+          "weather": 51
+        },
+        {
+          "hour": "2027010220",
+          "temp": 16.4,
+          "rh": 50,
+          "wind": 5.8,
+          "weather": 752
+        },
+        {
+          "hour": "2027010308",
+          "temp": 14.3,
+          "rh": 53.3,
+          "wind": 6.8,
+          "weather": 50
+        },
+        {
+          "hour": "2027010314",
+          "temp": 19.9,
+          "rh": 42,
           "wind": 7.6,
           "weather": 50
         },
         {
-          "hour": "2027010220",
-          "temp": 17.4,
-          "rh": 56,
-          "wind": 5,
+          "hour": "2027010320",
+          "temp": 17.1,
+          "rh": 55.3,
+          "wind": 5.4,
           "weather": 75
         }
       ]
@@ -2740,31 +2740,23 @@
       "name": "將軍澳",
       "lat": 22.316,
       "lng": 114.256,
-      "modelTime": 2026122400,
-      "lastModified": 20261225043212,
+      "modelTime": 2026122500,
+      "lastModified": 20261226043223,
       "daily": [
-        {
-          "date": "2026-12-25",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 60,
-          "max": 20.6,
-          "min": 12.5
-        },
         {
           "date": "2026-12-26",
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 51,
-          "max": 14.6,
-          "min": 10.6
+          "max": 13.7,
+          "min": 9.6
         },
         {
           "date": "2026-12-27",
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 50,
-          "max": 14.7,
+          "max": 14.8,
           "min": 7.7
         },
         {
@@ -2772,8 +2764,8 @@
           "rainPct": 20,
           "rainLabel": "20%",
           "weather": 51,
-          "max": 16.8,
-          "min": 10.7
+          "max": 16.9,
+          "min": 10.6
         },
         {
           "date": "2026-12-29",
@@ -2788,222 +2780,230 @@
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 21.8,
-          "min": 16.9
+          "max": 22.3,
+          "min": 17.2
         },
         {
           "date": "2026-12-31",
-          "rainPct": 20,
-          "rainLabel": "20%",
+          "rainPct": 40,
+          "rainLabel": "40%",
           "weather": 52,
-          "max": 23.4,
-          "min": 16.2
+          "max": 23.9,
+          "min": 17.1
         },
         {
           "date": "2027-01-01",
           "rainPct": 20,
           "rainLabel": "20%",
           "weather": 52,
-          "max": 20.9,
-          "min": 14.1
+          "max": 21.3,
+          "min": 13.8
         },
         {
           "date": "2027-01-02",
-          "rainPct": 5,
-          "rainLabel": "< 10%",
+          "rainPct": 20,
+          "rainLabel": "20%",
           "weather": 51,
-          "max": 19.6,
-          "min": 12.9
+          "max": 18.7,
+          "min": 12.1
+        },
+        {
+          "date": "2027-01-03",
+          "rainPct": 20,
+          "rainLabel": "20%",
+          "weather": 50,
+          "max": 18.9,
+          "min": 11.7
         }
       ],
       "hourly": [
         {
-          "hour": "2026122508",
-          "temp": 17.5,
-          "rh": 86.4,
-          "wind": 7.2,
-          "weather": 60
-        },
-        {
-          "hour": "2026122514",
-          "temp": 18.3,
-          "rh": 67.8,
-          "wind": 10.8,
-          "weather": 60
-        },
-        {
-          "hour": "2026122520",
-          "temp": 13.5,
-          "rh": 68.4,
-          "wind": 10.1,
-          "weather": 60
-        },
-        {
           "hour": "2026122608",
-          "temp": 11.3,
-          "rh": 59.6,
+          "temp": 11.7,
+          "rh": 56.8,
           "wind": 10.8,
           "weather": 60
         },
         {
           "hour": "2026122614",
-          "temp": 14.4,
-          "rh": 48.1,
-          "wind": 10.1,
-          "weather": 52
+          "temp": 13.6,
+          "rh": 48.6,
+          "wind": 10.4,
+          "weather": 51
         },
         {
           "hour": "2026122620",
-          "temp": 11.9,
-          "rh": 45.9,
+          "temp": 10.9,
+          "rh": 46.1,
           "wind": 9.4,
           "weather": 74
         },
         {
           "hour": "2026122708",
-          "temp": 8.1,
-          "rh": 46.7,
+          "temp": 8.4,
+          "rh": 47,
           "wind": 8.6,
           "weather": 50
         },
         {
           "hour": "2026122714",
           "temp": 14.3,
-          "rh": 37.9,
+          "rh": 37.4,
           "wind": 8.3,
           "weather": 50
         },
         {
           "hour": "2026122720",
           "temp": 12.2,
-          "rh": 48.3,
+          "rh": 47.1,
           "wind": 5,
           "weather": 74
         },
         {
           "hour": "2026122808",
           "temp": 11.6,
-          "rh": 60.9,
+          "rh": 62.2,
           "wind": 5,
           "weather": 50
         },
         {
           "hour": "2026122814",
-          "temp": 16.7,
-          "rh": 54.1,
+          "temp": 16.8,
+          "rh": 57.3,
           "wind": 7.6,
           "weather": 50
         },
         {
           "hour": "2026122820",
           "temp": 15.6,
-          "rh": 69.8,
+          "rh": 73.6,
           "wind": 4.7,
           "weather": 741
         },
         {
           "hour": "2026122908",
-          "temp": 15.5,
-          "rh": 74.4,
+          "temp": 15.6,
+          "rh": 76.8,
           "wind": 5.4,
           "weather": 52
         },
         {
           "hour": "2026122914",
-          "temp": 21.3,
-          "rh": 63.6,
+          "temp": 21,
+          "rh": 66.1,
           "wind": 7.9,
-          "weather": 52
+          "weather": 60
         },
         {
           "hour": "2026122920",
-          "temp": 17.5,
-          "rh": 81.6,
+          "temp": 17.7,
+          "rh": 80.4,
           "wind": 4.7,
           "weather": 60
         },
         {
           "hour": "2026123008",
-          "temp": 17.8,
-          "rh": 87.3,
+          "temp": 18.4,
+          "rh": 86.6,
           "wind": 5.8,
           "weather": 60
         },
         {
           "hour": "2026123014",
-          "temp": 21.7,
-          "rh": 74.2,
+          "temp": 21.8,
+          "rh": 77.4,
           "wind": 8.3,
           "weather": 60
         },
         {
           "hour": "2026123020",
-          "temp": 18.2,
-          "rh": 92.9,
-          "wind": 4.3,
+          "temp": 18.5,
+          "rh": 94,
+          "wind": 4.7,
           "weather": 60
         },
         {
           "hour": "2026123108",
-          "temp": 18.6,
-          "rh": 93.1,
-          "wind": 5.4,
-          "weather": 52
+          "temp": 19,
+          "rh": 98.4,
+          "wind": 4.3,
+          "weather": 60
         },
         {
           "hour": "2026123114",
-          "temp": 23.4,
-          "rh": 69.9,
-          "wind": 7.9,
+          "temp": 23.8,
+          "rh": 78.8,
+          "wind": 7.2,
           "weather": 52
         },
         {
           "hour": "2026123120",
-          "temp": 17.9,
-          "rh": 82,
-          "wind": 4.3,
-          "weather": 742
+          "temp": 19.8,
+          "rh": 91.6,
+          "wind": 3.6,
+          "weather": 741
         },
         {
           "hour": "2027010108",
-          "temp": 15.6,
-          "rh": 69.2,
-          "wind": 7.6,
-          "weather": 52
+          "temp": 16.4,
+          "rh": 71.3,
+          "wind": 7.9,
+          "weather": 60
         },
         {
           "hour": "2027010114",
-          "temp": 20.9,
-          "rh": 54.9,
-          "wind": 8.6,
-          "weather": 51
+          "temp": 20.7,
+          "rh": 54.5,
+          "wind": 9,
+          "weather": 52
         },
         {
           "hour": "2027010120",
-          "temp": 15.6,
-          "rh": 61.9,
-          "wind": 6.1,
+          "temp": 15.2,
+          "rh": 60.6,
+          "wind": 6.8,
           "weather": 741
         },
         {
           "hour": "2027010208",
-          "temp": 13.5,
-          "rh": 59.7,
-          "wind": 6.8,
-          "weather": 51
+          "temp": 12.7,
+          "rh": 61.1,
+          "wind": 7.6,
+          "weather": 52
         },
         {
           "hour": "2027010214",
-          "temp": 19.6,
-          "rh": 46.4,
+          "temp": 18.7,
+          "rh": 49.8,
           "wind": 8.6,
           "weather": 51
         },
         {
           "hour": "2027010220",
-          "temp": 15.3,
-          "rh": 64.9,
-          "wind": 5.8,
+          "temp": 14.5,
+          "rh": 58.5,
+          "wind": 6.1,
+          "weather": 752
+        },
+        {
+          "hour": "2027010308",
+          "temp": 12.8,
+          "rh": 58.8,
+          "wind": 7.2,
+          "weather": 50
+        },
+        {
+          "hour": "2027010314",
+          "temp": 18.9,
+          "rh": 46.1,
+          "wind": 8.6,
+          "weather": 50
+        },
+        {
+          "hour": "2027010320",
+          "temp": 15.1,
+          "rh": 64.3,
+          "wind": 6.1,
           "weather": 75
         }
       ]
@@ -3013,24 +3013,16 @@
       "name": "香港天文台",
       "lat": 22.302,
       "lng": 114.174,
-      "modelTime": 2026122400,
-      "lastModified": 20261225043212,
+      "modelTime": 2026122500,
+      "lastModified": 20261226043223,
       "daily": [
-        {
-          "date": "2026-12-25",
-          "rainPct": 20,
-          "rainLabel": "20%",
-          "weather": 60,
-          "max": 22,
-          "min": 14
-        },
         {
           "date": "2026-12-26",
           "rainPct": 5,
           "rainLabel": "< 10%",
           "weather": 51,
-          "max": 15,
-          "min": 12
+          "max": 14,
+          "min": 11
         },
         {
           "date": "2026-12-27",
@@ -3061,221 +3053,229 @@
           "rainPct": 40,
           "rainLabel": "40%",
           "weather": 60,
-          "max": 21.6,
-          "min": 18.6
+          "max": 22,
+          "min": 19
         },
         {
           "date": "2026-12-31",
-          "rainPct": 20,
-          "rainLabel": "20%",
+          "rainPct": 40,
+          "rainLabel": "40%",
           "weather": 52,
-          "max": 23,
-          "min": 18
+          "max": 23.4,
+          "min": 19
         },
         {
           "date": "2027-01-01",
           "rainPct": 20,
           "rainLabel": "20%",
           "weather": 52,
-          "max": 20.6,
-          "min": 15.7
+          "max": 20.8,
+          "min": 15.6
         },
         {
           "date": "2027-01-02",
           "rainPct": 20,
           "rainLabel": "20%",
+          "weather": 51,
+          "max": 18.7,
+          "min": 13.9
+        },
+        {
+          "date": "2027-01-03",
+          "rainPct": 20,
+          "rainLabel": "20%",
           "weather": 50,
-          "max": 19.4,
-          "min": 14.5
+          "max": 18.7,
+          "min": 13.4
         }
       ],
       "hourly": [
         {
-          "hour": "2026122508",
-          "temp": 18.5,
-          "rh": 74.6,
-          "wind": 10.4,
-          "weather": 60
-        },
-        {
-          "hour": "2026122514",
-          "temp": 17.7,
-          "rh": 65.8,
-          "wind": 15.1,
-          "weather": 60
-        },
-        {
-          "hour": "2026122520",
-          "temp": 15.1,
-          "rh": 60.4,
-          "wind": 15.8,
-          "weather": 60
-        },
-        {
           "hour": "2026122608",
-          "temp": 12.6,
-          "rh": 52.8,
-          "wind": 15.1,
+          "temp": 12.5,
+          "rh": 52.5,
+          "wind": 11.5,
           "weather": 60
         },
         {
           "hour": "2026122614",
-          "temp": 14.9,
+          "temp": 14,
           "rh": 45.5,
-          "wind": 14.4,
-          "weather": 52
+          "wind": 14.8,
+          "weather": 51
         },
         {
           "hour": "2026122620",
-          "temp": 13.5,
-          "rh": 39.8,
+          "temp": 12.4,
+          "rh": 40,
           "wind": 14.8,
           "weather": 74
         },
         {
           "hour": "2026122708",
           "temp": 9.3,
-          "rh": 40.1,
-          "wind": 12.2,
+          "rh": 40.4,
+          "wind": 11.5,
           "weather": 50
         },
         {
           "hour": "2026122714",
           "temp": 14.7,
-          "rh": 35.6,
-          "wind": 11.5,
+          "rh": 35.2,
+          "wind": 11.9,
           "weather": 50
         },
         {
           "hour": "2026122720",
-          "temp": 13.7,
-          "rh": 41.7,
-          "wind": 9,
+          "temp": 13.6,
+          "rh": 40.9,
+          "wind": 9.4,
           "weather": 74
         },
         {
           "hour": "2026122808",
-          "temp": 12.6,
-          "rh": 53.3,
-          "wind": 7.9,
+          "temp": 12.7,
+          "rh": 55,
+          "wind": 7.6,
           "weather": 50
         },
         {
           "hour": "2026122814",
           "temp": 16.9,
-          "rh": 52,
+          "rh": 54.9,
           "wind": 10.8,
           "weather": 50
         },
         {
           "hour": "2026122820",
           "temp": 16.9,
-          "rh": 61.2,
-          "wind": 8.6,
+          "rh": 65.3,
+          "wind": 9,
           "weather": 741
         },
         {
           "hour": "2026122908",
-          "temp": 16.3,
-          "rh": 68,
+          "temp": 16.4,
+          "rh": 70.3,
           "wind": 7.9,
-          "weather": 60
+          "weather": 52
         },
         {
           "hour": "2026122914",
-          "temp": 20.7,
-          "rh": 62,
+          "temp": 20.6,
+          "rh": 64.7,
           "wind": 11.2,
           "weather": 60
         },
         {
           "hour": "2026122920",
           "temp": 19.4,
-          "rh": 71.2,
+          "rh": 70.6,
           "wind": 8.6,
           "weather": 60
         },
         {
           "hour": "2026123008",
-          "temp": 18.8,
+          "temp": 19.5,
           "rh": 79.9,
-          "wind": 8.6,
+          "wind": 8.3,
           "weather": 60
         },
         {
           "hour": "2026123014",
-          "temp": 21.4,
-          "rh": 72.2,
-          "wind": 11.5,
+          "temp": 21.9,
+          "rh": 75.1,
+          "wind": 11.9,
           "weather": 60
         },
         {
           "hour": "2026123020",
-          "temp": 20.2,
-          "rh": 81.2,
-          "wind": 9,
+          "temp": 20.3,
+          "rh": 82.8,
+          "wind": 9.4,
           "weather": 60
         },
         {
           "hour": "2026123108",
-          "temp": 18.3,
-          "rh": 85.9,
-          "wind": 8.3,
-          "weather": 52
+          "temp": 19.7,
+          "rh": 91.1,
+          "wind": 6.8,
+          "weather": 60
         },
         {
           "hour": "2026123114",
-          "temp": 22.7,
-          "rh": 69.5,
-          "wind": 11.5,
+          "temp": 23.1,
+          "rh": 76.7,
+          "wind": 10.8,
           "weather": 52
         },
         {
           "hour": "2026123120",
-          "temp": 20.9,
-          "rh": 70.9,
-          "wind": 9,
-          "weather": 742
+          "temp": 21.7,
+          "rh": 80.9,
+          "wind": 8.3,
+          "weather": 741
         },
         {
           "hour": "2027010108",
-          "temp": 16.1,
-          "rh": 61.9,
+          "temp": 17.5,
+          "rh": 64.4,
           "wind": 11.2,
-          "weather": 52
+          "weather": 60
         },
         {
           "hour": "2027010114",
           "temp": 18.8,
-          "rh": 53.3,
-          "wind": 12.2,
-          "weather": 51
+          "rh": 53.6,
+          "wind": 12.6,
+          "weather": 52
         },
         {
           "hour": "2027010120",
-          "temp": 17.5,
-          "rh": 53.1,
-          "wind": 10.4,
+          "temp": 16.6,
+          "rh": 50.1,
+          "wind": 11.5,
           "weather": 741
         },
         {
           "hour": "2027010208",
-          "temp": 14.8,
-          "rh": 52.6,
-          "wind": 10.1,
+          "temp": 14.2,
+          "rh": 53.3,
+          "wind": 10.4,
           "weather": 51
         },
         {
           "hour": "2027010214",
-          "temp": 19.2,
-          "rh": 44.9,
+          "temp": 18.7,
+          "rh": 47.4,
+          "wind": 12.6,
+          "weather": 51
+        },
+        {
+          "hour": "2027010220",
+          "temp": 16.3,
+          "rh": 49.5,
+          "wind": 11.2,
+          "weather": 752
+        },
+        {
+          "hour": "2027010308",
+          "temp": 13.7,
+          "rh": 51.2,
+          "wind": 9.7,
+          "weather": 50
+        },
+        {
+          "hour": "2027010314",
+          "temp": 18.5,
+          "rh": 43.6,
           "wind": 12.2,
           "weather": 50
         },
         {
-          "hour": "2027010220",
-          "temp": 17.2,
-          "rh": 56.8,
+          "hour": "2027010320",
+          "temp": 16.8,
+          "rh": 56.3,
           "wind": 10.4,
           "weather": 75
         }
